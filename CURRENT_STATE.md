@@ -23,6 +23,10 @@ exists, no network was built, no mutation or export occurred.
 - 2026-10-27: Read-only MCP isolation guard run, `passed: true`, no modelling tools
   visible to the orchestrator. `live_inventory_verified: false` (a static check
   cannot prove a running client's already-granted inventory).
+- 2026-10-28: Build parameters settled — `consensus=True` (decision 7) and the two
+  abstract entities represented as explicit manual nodes `Condensate_assembly` and
+  `MT_stabilization` rather than folded into Boolean rules (decision 8), making H1
+  and H3 testable at the cost of two dedicated evidence reports.
 - 2026-10-28: Network-curator dispatch 01 returned `blocked` (no topology). Fault
   diagnosed read-only: server, environment and agent definition are all healthy
   (MCP initialize + tools/list succeeds, 34 tools, 1.17 s, including under the
@@ -104,10 +108,14 @@ _(none)_
   network or must be added as explicitly authorized manual nodes.
 - How the one-polypeptide constraint (A10) and the wild-type-ALK exclusion (A9) are
   enforced in the Boolean rules, once the rules exist.
-- Whether the two abstract MODEL_SPEC entities ("condensate/granule assembly",
-  "microtubule stabilization") are represented at all. They have no OmniPath
-  identifier, so H1 and H3 are untestable in the topology unless they are added
-  later as explicitly authorized manual nodes. Researcher decision required.
+- Whether NeKo's `add_nodes` accepts the two non-gene identifiers
+  `Condensate_assembly` and `MT_stabilization` (decision 8). It documents gene
+  symbols; the orchestrator cannot test this without creating a modelling session.
+  The curator must confirm and report back. If it rejects them, the decision
+  returns to the researcher and is not silently downgraded to folded rules.
+- The candidate evidence reports for both manual nodes and their edges do not yet
+  exist; neither node may enter the accepted topology before those reports are
+  written and approved.
 
 
 ## Next action
@@ -116,9 +124,9 @@ _(none)_
 unchanged (the task text is reusable; nothing it did needs redoing). Before the
 restart, checkpoint via the `checkpoint-model` skill.
 
-`consensus=True` is decided (decision 7); include it in the re-dispatched task.
-Still open and worth resolving before the rebuild: whether the two abstract entities
-(condensate assembly, microtubule stabilization) are represented as explicit nodes.
-See `runs/orchestrator/topology-dispatch-01/blocked.md`.
+Both open build questions are now decided and go into the re-dispatched task:
+`consensus=True` (decision 7), and `Condensate_assembly` / `MT_stabilization` as
+explicit manual nodes added after the gene build, with feasibility to be confirmed
+by the curator (decision 8). See `runs/orchestrator/topology-dispatch-01/blocked.md`.
 
 - Checkpoint 2026-10-28T04:28:36.488379+00:00: `e86b42ced24ba8b085c69e6872af14fe55dfb3b9` — Specification complete (7 decisions, A1-A10 proposed, VC1 pending); topology blocked because the inline neko-agent transport did not attach. Taken before a full client restart. No MCP sessions exist.

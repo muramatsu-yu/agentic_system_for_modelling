@@ -54,15 +54,36 @@ finished node list.
 | Layer | Seed entities |
 |---|---|
 | Fusion | `EML4` and `ALK` as **separate nodes** (see below), `HSP90AA1` |
-| Assembly | condensate/granule assembly, `GRB2`, `SOS1` |
+| Assembly | `GRB2`, `SOS1` (plus the manual node `Condensate_assembly`, see below) |
 | MAPK | `KRAS`/`HRAS`/`NRAS`, `RAF1`/`BRAF`, `MAP2K1`, `MAPK1`/`MAPK3` |
 | PI3K | `PIK3CA`, `PTEN`, `AKT1`, `MTOR`, `RPS6KB1` |
 | JAK/STAT | `JAK2`, `STAT3` |
 | PLCγ | `PLCG1` |
-| NEK axis | `NEK9`, `NEK7`, `KIF11` (Eg5), microtubule stabilization |
+| NEK axis | `NEK9`, `NEK7`, `KIF11` (Eg5) (plus the manual node `MT_stabilization`, see below) |
 | Receptors | `EGFR`, `ERBB2`, `ERBB3`, ligands `EGF`, `NRG1` |
 | Apoptosis | `BCL2L11` (BIM), `BAD`, `BCL2`, `MCL1`, `CASP3` |
 | Cell cycle | `CCND1`, `MYC`, `CDKN1B` |
+
+**Two manual non-gene nodes (decided 2026-10-28).** `Condensate_assembly` and
+`MT_stabilization` are cell states, not molecules, so they have no OmniPath
+identifier and cannot be seeds. They are nevertheless represented as **explicit
+nodes**, not folded into downstream Boolean rules, so that H1 and H3 each have a
+state that can be switched off and tested, and so a later variant-3 sibling model
+can differ by an input value rather than a rewritten rule.
+
+Consequences:
+
+- Both are added **after** the gene network is built, and both carry
+  `manual-literature` provenance — never `database-default`.
+- Each node and each of its edges needs its own candidate evidence report with
+  supporting PMIDs and a sign/direction assessment, approved before it enters the
+  accepted topology. None of those reports exists yet.
+- **Feasibility is unconfirmed.** NeKo's `add_nodes` takes *gene symbols*; whether
+  it accepts a non-gene identifier has not been tested, and the orchestrator cannot
+  test it without creating a modelling session. The curator must confirm this and
+  report back rather than inventing a workaround. If `add_nodes` rejects them, this
+  decision returns to the researcher — it is not silently downgraded to the
+  folded-rule option.
 
 **Fusion representation (decided 2026-10-28).** The V1 fusion is represented by two
 separate nodes rather than one fusion species:
