@@ -120,3 +120,5 @@ restart, checkpoint via the `checkpoint-model` skill.
 Still open and worth resolving before the rebuild: whether the two abstract entities
 (condensate assembly, microtubule stabilization) are represented as explicit nodes.
 See `runs/orchestrator/topology-dispatch-01/blocked.md`.
+
+- Checkpoint 2026-10-28T04:28:36.488379+00:00: `e86b42ced24ba8b085c69e6872af14fe55dfb3b9` — Specification complete (7 decisions, A1-A10 proposed, VC1 pending); topology blocked because the inline neko-agent transport did not attach. Taken before a full client restart. No MCP sessions exist.

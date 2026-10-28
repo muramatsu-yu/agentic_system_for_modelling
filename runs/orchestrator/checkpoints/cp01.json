@@ -1,0 +1,4 @@
+{
+  "commit": "e86b42ced24ba8b085c69e6872af14fe55dfb3b9",
+  "summary": "Specification complete (7 decisions, A1-A10 proposed, VC1 pending); topology blocked because the inline neko-agent transport did not attach. Taken before a full client restart. No MCP sessions exist."
+}
