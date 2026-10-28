@@ -50,7 +50,7 @@ exists, no network was built, no mutation or export occurred.
 ## Current artifacts and handoffs
 
 Orchestrator specification inputs: `runs/orchestrator/specification/` (the JSON
-request files for the six decisions and the declared criterion).
+request files for the eight decisions and the declared criterion).
 
 No specialist artifacts, no MCP sessions and no handoffs exist. The blocked
 network-curator attempt created no session, so it has no registry row; its technical
