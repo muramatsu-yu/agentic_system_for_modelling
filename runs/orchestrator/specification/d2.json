@@ -1,0 +1,7 @@
+{
+  "Decision": "Network topology is built with NeKo from OmniPath, retaining unsigned interactions rather than filtering to signed-only; every unsigned edge retained in the final topology must have its sign assigned by a dedicated PubMed evidence report before it is used in a Boolean rule.",
+  "Alternatives considered": "SIGNOR only, for hand-curated signed causal edges with a smaller review burden but likely sparse coverage of the NEK9/NEK7/Eg5 and condensate layers; let the curator build from both and report coverage differences before committing; restrict to signed interactions only.",
+  "Rationale": "OmniPath aggregates SIGNOR, SignaLink, Reactome and others and gives the best coverage of the receptor and microtubule layers this model requires. The researcher chose to retain unsigned edges and resolve their direction by literature rather than discard them, accepting a substantially larger evidence-review workload in exchange for a more complete network. An unsigned edge cannot be turned into Boolean logic without an assumption, so sign assignment is deferred to evidence review and not inferred.",
+  "Evidence": "No researcher-supplied inputs; database choice is a methodological decision, not a literature claim.",
+  "Approved by": "researcher"
+}

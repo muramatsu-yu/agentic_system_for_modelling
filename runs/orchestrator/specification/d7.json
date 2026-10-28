@@ -1,0 +1,7 @@
+{
+  "Decision": "NeKo network construction uses consensus=True: where OmniPath sign records conflict or are missing, the interaction is assigned an undefined sign rather than a sign taken from any single record. Because unsigned interactions are retained (only_signed=False), these undefined edges stay in the network and become candidates for the bounded literature review.",
+  "Alternatives considered": "consensus=False, which accepts a sign from any single OmniPath sign record, giving fewer unsigned edges and a smaller literature-review queue but assigning signs on weaker grounds than the stated rule that no sign is inferred from database membership.",
+  "Rationale": "Researcher direction on 2026-10-28: prefer the more conservative option even at the cost of more literature review, because this run is partly a test of the workflow. consensus=True does not commit to a sign the database does not agree on. Consequence: more edges are undefined, so the important-reactions subset chosen under the 2026-10-28 bounded-review decision is more consequential, and undefined edges outside that subset cannot become Boolean rules without a further decision.",
+  "Evidence": "Researcher direction; a methodological choice, not a literature claim. Option analysis surfaced by the blocked network-curator dispatch, runs/orchestrator/topology-dispatch-01/blocked.md.",
+  "Approved by": "researcher"
+}

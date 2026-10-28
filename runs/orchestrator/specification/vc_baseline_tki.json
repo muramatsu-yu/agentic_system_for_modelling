@@ -1,0 +1,5 @@
+{
+  "Criterion": "VC1-baseline-tki-response",
+  "Method": "MaBoSS asynchronous stochastic simulation of the approved V1 Boolean model in two conditions over identical initial states, rates and seeds: (a) untreated, inputs EML4_ALK_V1=ON, ALK_TKI=OFF, EGF=OFF, NRG1=OFF; (b) treated, identical except ALK_TKI=ON. Compare steady-state probabilities of the ERK, AKT and STAT3 pathway-activity nodes and of the Proliferation and Apoptosis readouts between conditions.",
+  "Required evidence": "Untreated condition: ERK, AKT and STAT3 active and Proliferation active with Apoptosis inactive. Treated condition: ERK, AKT and STAT3 inactive, Proliferation inactive and Apoptosis active. Thresholds, the exact node names and the summary-readout definitions are declared at the Boolean-dynamics stage before the criterion is evaluated; this declaration fixes the qualitative direction only. Supporting literature context: ALK-positive EML4-ALK lung cancer cells are highly sensitive to ALK inhibitors (PMID 22553343)."
+}

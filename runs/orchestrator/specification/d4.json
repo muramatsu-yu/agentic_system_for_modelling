@@ -1,0 +1,7 @@
+{
+  "Decision": "VC1-baseline-tki-response is the only declared validation criterion for this model. EGF-bypass, HRG-bypass and the variant-1 low-migration behaviour were offered as criteria and not selected; EGF and HRG remain simulable perturbations with no declared pass/fail criterion.",
+  "Alternatives considered": "Additionally declaring: ALK TKI plus EGF reactivates ERK and AKT and restores survival relative to TKI alone; ALK TKI plus HRG sustains AKT through ERBB3/ERBB2; the EMT/migration readout stays inactive in variant 1 and is not relieved by ALK TKI.",
+  "Rationale": "The researcher selected only the baseline and TKI-response criterion. Consequence: the model will be accepted or rejected solely on its untreated and ALK-inhibited behaviour, so its growth-factor-stimulated predictions and its migration prediction are unvalidated outputs rather than tested claims, and hypothesis H3 in MODEL_SPEC is left untested. Further criteria may be declared later without invalidating this one.",
+  "Evidence": "Supporting literature for the undeclared alternatives, recorded so the choice is reconstructible: PMID 22553343 (EGFR-ligand bypass), PMID 26719536 and PMID 28656214 (NRG1/ERBB3), PMID 32184261 (V3-specific microtubule migration axis).",
+  "Approved by": "researcher"
+}

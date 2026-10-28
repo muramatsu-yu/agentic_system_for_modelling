@@ -1,0 +1,7 @@
+{
+  "Decision": "Model scope is EML4-ALK variant 1 only, in a generic ALK-positive NSCLC context, as an asynchronous stochastic Boolean model. Variants 2 and 3 and non-EML4 ALK fusion partners are excluded from this branch and will be built as separate models elsewhere.",
+  "Alternatives considered": "Encode all fusion species in one shared network with a clamped structural input layer (microtubule binding, condensate assembly, HSP90 dependence) and compare by simulation; or build four separate models in this branch (V1, V2, V3 and a named non-EML4 partner); or build V1 first and derive the siblings from its validated core.",
+  "Rationale": "The researcher's long-term aim is a cross-variant comparison but chose one model per fusion species and then restricted the present work to V1, with other species to be built in other branches or sessions. Partner-derived structural properties are nevertheless kept as explicit named nodes so later sibling models remain commensurable. Cross-model comparison is only valid if the siblings share this core topology, which nothing in this branch enforces.",
+  "Evidence": "No researcher-supplied inputs. Scope-framing literature: EML4-ALK variant biology and TKI response review (PMID 37149843); V3-specific microtubule NEK9/NEK7 axis (PMID 32184261).",
+  "Approved by": "researcher"
+}
