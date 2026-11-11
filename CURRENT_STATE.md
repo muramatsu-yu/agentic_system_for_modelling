@@ -168,3 +168,5 @@ Prior trust/transport remediation is complete; see `runs/orchestrator/topology-d
 - Checkpoint 2026-10-28T04:28:36.488379+00:00: `e86b42ced24ba8b085c69e6872af14fe55dfb3b9` — Specification complete (7 decisions, A1-A10 proposed, VC1 pending); topology blocked because the inline neko-agent transport did not attach. Taken before a full client restart. No MCP sessions exist.
 
 - Checkpoint 2026-11-11T01:25:59.599399+00:00: `bf9e59df49f089a33f8e220ec627687834b1b378` — Exploration under decision 10 done; max_len=1 base (d11); SIF manual-node route (d12); BNET temp deleted (d13); 19 candidate reports for intermediate-node shortlist; isolation restored. Taken before merging upstream release 1.0.3. No active MCP sessions in memory; candidate 21c26abe registered pending.
+
+- Checkpoint 2026-11-11T02:26:59.603888+00:00: `718f1e8d7c9d1cd38fb13d8fa4718344ac21f342` — Backend 2.5.2 (release 1.0.3) merged and verified; critical ambiguous edges reviewed (ALK->GRB2 stimulation, PIK3CA->AKT1 activation); decision 14: no intermediate nodes, PTPN11/SHC1/GSK3B/FOXO3 deferred; candidate 21c26abe superseded. Edge curation not started; no active MCP session.

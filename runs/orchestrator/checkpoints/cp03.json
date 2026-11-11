@@ -1,0 +1,4 @@
+{
+  "commit": "718f1e8d7c9d1cd38fb13d8fa4718344ac21f342",
+  "summary": "Backend 2.5.2 (release 1.0.3) merged and verified; critical ambiguous edges reviewed (ALK->GRB2 stimulation, PIK3CA->AKT1 activation); decision 14: no intermediate nodes, PTPN11/SHC1/GSK3B/FOXO3 deferred; candidate 21c26abe superseded. Edge curation not started; no active MCP session."
+}
