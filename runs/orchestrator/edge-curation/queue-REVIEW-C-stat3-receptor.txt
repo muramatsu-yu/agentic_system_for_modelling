@@ -1,0 +1,11 @@
+- ["AKT1", "undefined", "EGFR"] linked PMIDs (5 total; curated-source first, up to 10 shown): 18662999, 24658140, 25402006, 31980649, 35512704
+- ["AKT1", "undefined", "PLCG1"] linked PMIDs (2 total; curated-source first, up to 10 shown): 1370476, 16525023
+- ["EGF", "undefined", "ERBB3"] linked PMIDs (1 total; curated-source first, up to 10 shown): 12093292
+- ["EGFR", "undefined", "JAK2"] linked PMIDs (6 total; curated-source first, up to 10 shown): 16273093, 10358079, 10635327, 15284024, 23838182, 9363897
+- ["ERBB2", "undefined", "STAT3"] linked PMIDs (4 total; curated-source first, up to 10 shown): 16273093, 11940572, 19372587, 20876300
+- ["JAK2", "undefined", "MAPK1"] linked PMIDs (8 total; curated-source first, up to 10 shown): 11971971, 1378617, 15592455, 15935618, 15972258, 16094384, 16153436, 91184134
+- ["JAK2", "undefined", "MAPK3"] linked PMIDs (7 total; curated-source first, up to 10 shown): 11971971, 15466476, 16464493, 17081983, 7687743, 7867743, 8626767
+- ["MAPK1", "bimodal", "STAT3"] linked PMIDs (23 total; curated-source first, up to 10 shown): 9872331, 11780390, 12681450, 18448488, 10446219, 10521505, 11350938, 12576423, 12763138, 14551213
+- ["MAPK3", "bimodal", "STAT3"] linked PMIDs (25 total; curated-source first, up to 10 shown): 14551213, 19723038, 10417333, 10446219, 10521505, 11350938, 12576423, 12763138, 18988627, 23331499
+- ["NRG1", "undefined", "EGFR"] linked PMIDs (5 total; curated-source first, up to 10 shown): 24658140, 25402006, 30813222, 32251632, 7730382
+- ["RAF1", "undefined", "MYC"] linked PMIDs (1 total; curated-source first, up to 10 shown): 9315742

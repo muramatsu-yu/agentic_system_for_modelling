@@ -1,0 +1,1505 @@
+[
+  {
+    "type": "tool_use",
+    "id": "toolu_011J39fBLQ2ZJ1huTRy6zx4i",
+    "name": "ToolSearch",
+    "input": {
+      "query": "select:mcp__neko-agent__create_session,mcp__neko-agent__create_network,mcp__neko-agent__analyze_gene_set,mcp__neko-agent__status,mcp__neko-agent__list_genes_and_interactions,mcp__neko-agent__edit_interactions,mcp__neko-agent__remove_undefined_interactions,mcp__neko-agent__remove_bimodal_interactions,mcp__neko-agent__remove_interaction,mcp__neko-agent__analyze_connectivity,mcp__neko-agent__export_network,mcp__neko-agent__filter_interactions",
+      "max_results": 12
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_011J39fBLQ2ZJ1huTRy6zx4i",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_gene_set"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__status"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_genes_and_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__edit_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_undefined_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_bimodal_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_interaction"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_connectivity"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__filter_interactions"
+      }
+    ]
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_011J39fBLQ2ZJ1huTRy6zx4i",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_gene_set"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__status"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_genes_and_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__edit_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_undefined_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_bimodal_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_interaction"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_connectivity"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__filter_interactions"
+      }
+    ]
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_012w4bSix35Jz9WH38E9w3FG",
+    "name": "mcp__neko-agent__create_session",
+    "input": {
+      "label": "CANDIDATE topology curation of 37-seed max_len=1 base (decisions 15-18)"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_012w4bSix35Jz9WH38E9w3FG",
+    "type": "tool_result",
+    "content": "{\"result\":\"Created session: a04af94a-5f64-4857-913d-6d4ca69d2626 (CANDIDATE topology curation of 37-seed max_len=1 base (decisions 15-18))\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_017gi8aY7rQuFcqHmVYPwJ4y",
+    "name": "mcp__neko-agent__create_network",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "list_of_initial_genes": [
+        "EML4",
+        "ALK",
+        "HSP90AA1",
+        "GRB2",
+        "SOS1",
+        "KRAS",
+        "HRAS",
+        "NRAS",
+        "RAF1",
+        "BRAF",
+        "MAP2K1",
+        "MAPK1",
+        "MAPK3",
+        "PIK3CA",
+        "PTEN",
+        "AKT1",
+        "MTOR",
+        "RPS6KB1",
+        "JAK2",
+        "STAT3",
+        "PLCG1",
+        "NEK9",
+        "NEK7",
+        "KIF11",
+        "EGFR",
+        "ERBB2",
+        "ERBB3",
+        "EGF",
+        "NRG1",
+        "BCL2L11",
+        "BAD",
+        "BCL2",
+        "MCL1",
+        "CASP3",
+        "CCND1",
+        "MYC",
+        "CDKN1B"
+      ],
+      "database": "omnipath",
+      "only_signed": false,
+      "consensus": true,
+      "max_len": 1,
+      "path_policy": "one_shortest",
+      "reuse_policy": "discovered_paths",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_017gi8aY7rQuFcqHmVYPwJ4y",
+    "type": "tool_result",
+    "content": "{\"result\":\"Seed construction with connection completion. Network created: session=a04af94a-5f64-4857-913d-6d4ca69d2626 nodes=37 edges=326. Check connectivity via analyze_connectivity(). Set verbosity='preview' or 'full' for more details.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01GQAnkufHYQNfXha1NDUaj5",
+    "name": "mcp__neko-agent__analyze_gene_set",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "genes": [
+        "EML4",
+        "ALK",
+        "HSP90AA1",
+        "GRB2",
+        "SOS1",
+        "KRAS",
+        "HRAS",
+        "NRAS",
+        "RAF1",
+        "BRAF",
+        "MAP2K1",
+        "MAPK1",
+        "MAPK3",
+        "PIK3CA",
+        "PTEN",
+        "AKT1",
+        "MTOR",
+        "RPS6KB1",
+        "JAK2",
+        "STAT3",
+        "PLCG1",
+        "NEK9",
+        "NEK7",
+        "KIF11",
+        "EGFR",
+        "ERBB2",
+        "ERBB3",
+        "EGF",
+        "NRG1",
+        "BCL2L11",
+        "BAD",
+        "BCL2",
+        "MCL1",
+        "CASP3",
+        "CCND1",
+        "MYC",
+        "CDKN1B"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01BLwAcrM444d9WMiDJad48t",
+    "name": "mcp__neko-agent__status",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_011yAqZpaTfFQq5qSYxPkTag",
+    "name": "mcp__neko-agent__list_genes_and_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01GQAnkufHYQNfXha1NDUaj5",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"connectivity\":\"weak\",\"requested_genes\":[\"EML4\",\"ALK\",\"HSP90AA1\",\"GRB2\",\"SOS1\",\"KRAS\",\"HRAS\",\"NRAS\",\"RAF1\",\"BRAF\",\"MAP2K1\",\"MAPK1\",\"MAPK3\",\"PIK3CA\",\"PTEN\",\"AKT1\",\"MTOR\",\"RPS6KB1\",\"JAK2\",\"STAT3\",\"PLCG1\",\"NEK9\",\"NEK7\",\"KIF11\",\"EGFR\",\"ERBB2\",\"ERBB3\",\"EGF\",\"NRG1\",\"BCL2L11\",\"BAD\",\"BCL2\",\"MCL1\",\"CASP3\",\"CCND1\",\"MYC\",\"CDKN1B\"],\"resolved_genes\":[\"EML4\",\"ALK\",\"HSP90AA1\",\"GRB2\",\"SOS1\",\"KRAS\",\"HRAS\",\"NRAS\",\"RAF1\",\"BRAF\",\"MAP2K1\",\"MAPK1\",\"MAPK3\",\"PIK3CA\",\"PTEN\",\"AKT1\",\"MTOR\",\"RPS6KB1\",\"JAK2\",\"STAT3\",\"PLCG1\",\"NEK9\",\"NEK7\",\"KIF11\",\"EGFR\",\"ERBB2\",\"ERBB3\",\"EGF\",\"NRG1\",\"BCL2L11\",\"BAD\",\"BCL2\",\"MCL1\",\"CASP3\",\"CCND1\",\"MYC\",\"CDKN1B\"],\"missing_genes\":[],\"requested_count\":37,\"resolved_count\":37,\"missing_count\":0,\"internal_edge_count\":326,\"boundary_edge_count\":0,\"induced_isolate_count\":0,\"induced_isolates\":[],\"component_count\":1,\"largest_component_size\":37,\"components\":[{\"component_id\":0,\"size\":37,\"genes\":[\"AKT1\",\"ALK\",\"BAD\",\"BCL2\",\"BCL2L11\",\"BRAF\",\"CASP3\",\"CCND1\",\"CDKN1B\",\"EGF\",\"EGFR\",\"EML4\",\"ERBB2\",\"ERBB3\",\"GRB2\",\"HRAS\",\"HSP90AA1\",\"JAK2\",\"KIF11\",\"KRAS\",\"MAP2K1\",\"MAPK1\",\"MAPK3\",\"MCL1\",\"MTOR\",\"MYC\",\"NEK7\",\"NEK9\",\"NRAS\",\"NRG1\",\"PIK3CA\",\"PLCG1\",\"PTEN\",\"RAF1\",\"RPS6KB1\",\"SOS1\",\"STAT3\"]}],\"returned_internal_edge_count\":0,\"returned_boundary_edge_count\":0,\"truncated\":true,\"internal_edges\":[],\"boundary_edges\":[]}"
+  },
+  {
+    "tool_use_id": "toolu_01BLwAcrM444d9WMiDJad48t",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"has_network\":true,\"node_count\":37,\"interaction_count\":326,\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":1,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_011yAqZpaTfFQq5qSYxPkTag",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"total_node_count\":37,\"total_interaction_count\":326,\"returned_node_count\":0,\"returned_interaction_count\":0,\"truncated\":true,\"nodes\":[],\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":1,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_011ssHHnyCnxpombbbfkx727",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "stimulation"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_015sK2BvbqPRE9j6y97jMqVJ",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "inhibition"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01WGrVjtYwiEBdumLwF1GU1g",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "undefined"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_0129THqBhadF9Rk5JZc8QrjP",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "bimodal"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_011ssHHnyCnxpombbbfkx727",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":[\"stimulation\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":183,\"returned_count\":0,\"truncated\":true,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":1,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_015sK2BvbqPRE9j6y97jMqVJ",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":[\"inhibition\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":48,\"returned_count\":0,\"truncated\":true,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":1,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01WGrVjtYwiEBdumLwF1GU1g",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":[\"undefined\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":73,\"returned_count\":0,\"truncated\":true,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":1,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_0129THqBhadF9Rk5JZc8QrjP",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":[\"bimodal\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":22,\"returned_count\":0,\"truncated\":true,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":1,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01D2GuwRTgoq9GTV82ECpnQx",
+    "name": "mcp__neko-agent__edit_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "expected_network_id": "83ebb101-d410-4c48-b70c-2440f800a23f",
+      "expected_state_id": 1,
+      "edits": [
+        {
+          "operation": "add",
+          "source": "EML4",
+          "target": "ALK",
+          "effect": "stimulation",
+          "rationale": "EML4 coiled-coil oligomerisation drives constitutive kinase activation of the fused ALK moiety (one-polypeptide coupling, assumption A10). Provenance: manual-literature (researcher decision 18).",
+          "evidence": {
+            "summary": "Manual-literature edge per evidence report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md.",
+            "pmids": [
+              "17625570",
+              "18593892",
+              "25740311",
+              "32300555",
+              "40875402",
+              "33976114",
+              "41556582"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md"
+            ]
+          }
+        },
+        {
+          "operation": "add",
+          "source": "HSP90AA1",
+          "target": "EML4",
+          "effect": "stimulation",
+          "rationale": "HSP90 stabilises the EML4-ALK fusion; dependence linked to the partial/truncated EML4 TAPE domain (hypothesis H2); routed through EML4 by researcher decision 18. Provenance: manual-literature.",
+          "evidence": {
+            "summary": "Manual-literature edge per evidence report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md.",
+            "pmids": [
+              "24706829",
+              "22912387",
+              "11888936"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md"
+            ]
+          }
+        }
+      ]
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01D2GuwRTgoq9GTV82ECpnQx",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"changed\":true,\"previous_state_id\":1,\"state_id\":2,\"unchanged_count\":0,\"changes\":[{\"operation\":\"add\",\"source\":\"Q9HC35\",\"target\":\"Q9UM73\",\"before_effect\":null,\"after_effect\":\"stimulation\",\"origin\":\"manual\",\"edit_origin\":\"manual\"},{\"operation\":\"add\",\"source\":\"P07900\",\"target\":\"Q9HC35\",\"before_effect\":null,\"after_effect\":\"stimulation\",\"origin\":\"manual\",\"edit_origin\":\"manual\"}],\"details_uri\":\"neko://session/a04af94a-5f64-4857-913d-6d4ca69d2626/history/83ebb101-d410-4c48-b70c-2440f800a23f/2\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01XZh7JxS756uiCDdYi8UCTQ",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "bimodal"
+      ],
+      "verbosity": "full",
+      "format": "json",
+      "max_rows": 500
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01EhFK4ujL9uxq2fQWsc7B7P",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "undefined"
+      ],
+      "verbosity": "full",
+      "format": "json",
+      "max_rows": 500
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01XZh7JxS756uiCDdYi8UCTQ",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"full\",\"effect_filter\":[\"bimodal\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":22,\"returned_count\":22,\"truncated\":false,\"interactions\":[{\"source\":\"NEK7\",\"target\":\"EML4\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ProtMapper:31409757;SIGNOR:31409757\"},\"edits\":[]}},{\"source\":\"HSP90AA1\",\"target\":\"AKT1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"SPIKE_LC:18266962;BioGRID:25714412;ACSN:12176997;HINT:22504172;SPIKE_LC:16189514;NetPath:15843522;InnateDB:15843522;HPRD:19356729;HINT:10995457;InnateDB:12586360;InnateDB:10995457;IntAct:35512704;SPIKE:18266962;HPRD:10995457;HINT:32707033\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"SOS1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"phosphoELM:8816480;Adhesome:8626428;SignaLink3:9922370;SignaLink3:8816480;KEA:8816480;PhosphoSite:8816480;HPRD-phos:8816480;HPRD:8816480;SignaLink3:23331499;ProtMapper:8816480;Adhesome:8816480;SIGNOR:10197981;SIGNOR:8816480\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"SOS1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"SignaLink3:9922370;SIGNOR:7478566;SignaLink3:29145629;KEA:17570479;SignaLink3:7739560;ProtMapper:8816480;SIGNOR:8816480;SignaLink3:23331499;SignaLink3:8816480\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"RAF1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD-phos:18691976;SignaLink3:9922370;HPRD-phos:19651622;ProtMapper:16407412;dbPTM:19690332;dbPTM:18691976;SIGNOR:15664191;dbPTM:8349614;InnateDB:11409918;HINT:15849194;SIGNOR:9922370;ACSN:8388392;SignaLink3:15664191;ACSN:18775330;ProtMapper:18767875;ProtMapper:19651622;KEA:17081983;SignaLink3:11409918;ProtMapper:19541618;dbPTM:10801873;HPRD:15664191;ProtMapper:20068231;SignaLink3:23180781;SignaLink3:23331499;HPRD-phos:18669648;ProtMapper:18691976;ProtMapper:18669648;KEA:15664191;SignaLink3:15849194;dbPTM:21917714;SignaLink3:18988627;HPRD-phos:20068231;HINT:19058874;dbPTM:18669648;InnateDB:15849194;InnateDB:15664191;ProtMapper:14654779;HPRD-phos:18767875;ProtMapper:15664191;HPRD-phos:15664191;ACSN:9604935;HINT:15664191;dbPTM:17081983;ACSN:8226933;HINT:16093354;ProtMapper:19933846\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"RAF1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"KEA:18691976;SIGNOR:9922370;SignaLink3:9922370;ProtMapper:14654779;ProtMapper:16407412;KEA:15664191;ProtMapper:15664191;SIGNOR:16407412;ProtMapper:19541618;SignaLink3:9446616;SignaLink3:18988627;SIGNOR:15664191;HPRD:9446616;SignaLink3:23331499;ProtMapper:19933846\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"RAF1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD-phos:18691976;KEA:12801936;SPIKE_LC:10576742;HPRD-phos:20230923;Lit-BM-17:19197339;IntAct:35512704;KEA:17570479;ProtMapper:11971957;HINT:19197339;ELM:19058874;HINT:10576742;ProtMapper:21745501;ProtMapper:18767875;HPRD:19058874;SPIKE_LC:19197339;ProtMapper:10576742;KEA:11997508;HINT:12087097;KEA:11971957;CA1:10576742;ProtMapper:10576741;HPRD-phos:18669648;IntAct:25241761;ProtMapper:20068231;SPIKE_LC:12048182;ProtMapper:18669648;HPRD-phos:10576742;CancerCellMap:10576742;Lit-BM-17:10576742;SPIKE:10576742;SPIKE_LC:10618391;HPRD-phos:20068231;HPRD:10576742;ProtMapper:20688159;SIGNOR:16854453;ProtMapper:20230923;InnateDB:12087097;Lit-BM-17:19058874;ProtMapper:11997508;HPRD-phos:11971957;SIGNOR:22798428;HPRD-phos:18767875;SPIKE_LC:16189514;ProtMapper:16854453;Lit-BM-17:25241761;SIGNOR:10576741;SPIKE:12048182;ProtMapper:12048182;HPRD-phos:11997508;IntAct:19197339;SPIKE:10618391;ProtMapper:18691976;KEA:10576742;ProtMapper:31180221\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"BAD\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ACSN:8929532;KEA:11983683;ACSN:19565474;ACSN:12444011;SIGNOR:15849194;KEA:15849194;ProtMapper:25632266;SIGNOR:17535812;KEA:17242355;ProtMapper:22096607;Lit-BM-17:23397142;HINT:15849194;ACSN:16931767;KEA:10880354;KEA:16103085;HPRD:8929532;KEA:9381178;ACSN:9069260;ProtMapper:19165420;CA1:8929532;ACSN:12107820;ProtMapper:17535812;KEA:10949026;HINT:19667065;ACSN:21540285;ACSN:19289794;Lit-BM-17:19667065;ACSN:19030972;InnateDB:15849194;ACSN:12175651;ACSN:12767520;HPRD:8929531;Lit-BM-17:25241761;ACSN:10826997;Lit-BM-17:15849194;ProtMapper:23162742;ProtMapper:15849194\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"MAP2K1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"Lit-BM-17:21336309;Lit-BM-17:17255949;HPRD:11134045;HINT:11134045;Lit-BM-17:11352917;HINT:11279118;HINT:11266467;HINT:23241949;Lit-BM-17:11823456;ProtMapper:10567369;SPIKE_LC:17255949;ProtMapper:14993270;CancerCellMap:11251083;KEA:8157000;Lit-BM-17:24623782;Lit-BM-17:12788955;HINT:17255949;IntAct:17255949;ProtMapper:17928366;NetPath:11823456;ProtMapper:17254543;HINT:12697810;ProtMapper:19541618;HINT:10757792;HPRD:12594221;HINT:11352917;HINT:21675959;Lit-BM-17:10757792;ProtMapper:12594221;Lit-BM-17:11266467;ProtMapper:19219045;HINT:12788955;HINT:27884160;HPRD:11741894;SIGNOR:14993270;SPIKE:17255949;CancerCellMap:8226933;HINT:11741894;ProtMapper:8013650;HPRD:8157000;SIGNOR:10567369;Lit-BM-17:21675959;Lit-BM-17:23241949;HPRD-phos:12594221;CancerCellMap:12644307;HINT:11823456;Lit-BM-17:11279118;NetPath:8670897;ProtMapper:8157000;Lit-BM-17:19058874;phosphoELM:10567369;IntAct:23241949;KEA:10567369;Lit-BM-17:12697810;SPIKE:8670897;HINT:8157000;HPRD-phos:8157000;SPIKE_LC:8670897;HPRD:11823456;KEA:12594221;HINT:12594221;KEA:9351825;HPRD:11352917\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"STAT3\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD-phos:18691976;HPRD-phos:9872331;ProtMapper:19413330;SPIKE:11780390;KEA:11335711;SPIKE_LC:11780390;KEA:11350938;HPRD:12763138;KEA:15465816;HPRD-phos:19413330;HPRD-phos:12763138;ProtMapper:12763138;ProtMapper:18491316;ProtMapper:33809036;HPRD:11350938;HINT:26733474;Adhesome:15979846;HPRD-phos:14551213;KEA:10446219;HPRD-phos:9343414;InnateDB:15979846;HPRD:10521505;HPRD-phos:20058876;HPRD:10446219;ProtMapper:11350938;HPRD:14551213;SPIKE:18448488;KEA:12763138;NetPath:11780390;ProtMapper:20068231;KEA:14551213;HPRD-phos:18669648;HPRD-phos:12576423;SPIKE_LC:18448488;ProtMapper:18669648;HINT:15979846;ProtMapper:11404481;HPRD:9343414;ProtMapper:10446219;SPIKE_LC:12681450;HPRD-phos:20068231;HPRD-phos:18491316;KEA:10521505;KEA:9343414;KEA:12576423;HPRD-phos:11350938;ProtMapper:12576423;HPRD:9872331;KEA:9872331;ProtMapper:9343414;SIGNOR:9872331;ProtMapper:14551213;ProtMapper:20058876;ProtMapper:9872331;HPRD-phos:10446219;SPIKE:12681450;HPRD:12576423;ProtMapper:10521505;ProtMapper:18691976;HPRD-phos:10521505\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"EGFR\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"NetPath:12556561;CancerCellMap:12556561;KEA:2543683;KEA:91332050;KEA:1939237;SIGNOR:1651322;KEA:3138233;KEA:2115882;ProtMapper:1651322;KEA:17192257;phosphoELM:1939237;KEA:17081983;HPRD:12556561;SPIKE_LC:12556561;SPIKE:12556561;KEA:15901825;KEA:15302935;KEA:1651323\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"BCL2\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"KEA:12039864;KEA:10567572;SIGNOR:10677502;ACSN:10677502;SPIKE:10677502;ProtMapper:10677502;ACSN:11323415;ProtMapper:12039864;ACSN:9115213;HPRD:10567572;HPRD-phos:15225643;ProtMapper:23272207;SPIKE_LC:15225643;HPRD:15225643;HPRD:12039864;ProtMapper:10567572;ACSN:9738012;ProtMapper:15225643;SPIKE_LC:10677502;InnateDB:15225643;ProtMapper:21785723;SIGNOR:10669763;HPRD-phos:10567572;ProtMapper:11337027;HPRD-phos:12039864;KEA:15225643;ProtMapper:10669763\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"STAT3\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD-phos:18691976;HPRD-phos:9872331;ProtMapper:19413330;SIGNOR:19723038;KEA:11335711;SPIKE:11780390;SPIKE_LC:11780390;KEA:11350938;HPRD:12763138;KEA:15465816;SignaLink3:14551213;HPRD-phos:19413330;HPRD-phos:12763138;ProtMapper:12763138;ProtMapper:18491316;ProtMapper:32167126;SignaLink3:10417333;HPRD:11350938;SignaLink3:12576423;HPRD-phos:14551213;KEA:10446219;HPRD-phos:9343414;HPRD:10521505;HPRD-phos:20058876;ProtMapper:19723038;HPRD:10446219;ProtMapper:11350938;HPRD:14551213;SPIKE:18448488;KEA:12763138;ProtMapper:20068231;SignaLink3:12763138;SignaLink3:23331499;KEA:14551213;HPRD-phos:18669648;HPRD-phos:12576423;SPIKE:9343414;SPIKE_LC:18448488;ProtMapper:18669648;ProtMapper:11404481;HPRD:9343414;ProtMapper:10446219;SPIKE_LC:12681450;HPRD-phos:20068231;SignaLink3:18988627;HPRD-phos:18491316;KEA:10521505;SignaLink3:9343414;SignaLink3:9872331;KEA:9343414;SIGNOR:14551213;SignaLink3:11350938;KEA:12576423;HPRD-phos:11350938;ProtMapper:12576423;SignaLink3:10521505;HPRD:9872331;KEA:9872331;ProtMapper:9343414;ProtMapper:14551213;ProtMapper:20058876;ProtMapper:9872331;HPRD-phos:10446219;SPIKE:12681450;HPRD:12576423;ProtMapper:10521505;SPIKE_LC:9343414;SignaLink3:10446219;ProtMapper:18691976;HPRD-phos:10521505\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"EGFR\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"PhosphoSite:2543683;KEA:3138233;phosphoELM:1939237;PhosphoSite:1939237;PhosphoSite:2115882;KEA:17570479;SIGNOR:1651322;KEA:1939237;PhosphoSite:16785992;PhosphoSite:34086370;KEA:17081983;KEA:15302935;KEA:1651323;KEA:2115882;KEA:15901825;ProtMapper:1651322;KEA:2543683;KEA:91332050;KEA:17192257;PhosphoSite:27531070\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"BCL2\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ACSN:11323415;HPRD:10677502;PhosphoSite:9735392;ACSN:9115213;ProtMapper:21785723;ACSN:9738012;SIGNOR:10669763;SPIKE_LC:10677502;PhosphoSite:23272207;ACSN:10677502;SPIKE:10677502;PhosphoSite:25826088;ProtMapper:10677502;ProtMapper:10669763\"},\"edits\":[]}},{\"source\":\"PIK3CA\",\"target\":\"AKT1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"Lit-BM-17:21041639;ProtMapper:16787925;HINT:25793261;Lit-BM-17:19117013;Lit-BM-17:21816939;BioGRID:25793261;HINT:21041639;BioGRID:21041639\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"BAD\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"Lit-BM-17:23085457;HINT:11994280;KEA:17570479;ACSN:16931767;Lit-BM-17:15998799;ACSN:10611223;ACSN:9812896;ProtMapper:10082559;KEA:16403219;ProtMapper:18385666;ProtMapper:9651683;Lit-BM-17:15722337;SPIKE:9651683;ACSN:20138985;ACSN:15169778;HPRD-phos:10521512;Lit-BM-17:19667065;dbPTM:18669648;ACSN:12767520;dbPTM:18220336;ProtMapper:20166139;Lit-BM-17:25241761;ACSN:8929531;SPIKE:9381178;ACSN:10826997;HINT:11500364;ProtMapper:10490655;ACSN:17270021;HINT:15998799;ACSN:20398329;ACSN:18570873;KEA:11983683;ACSN:20832730;dbPTM:19690332;ACSN:9381178;ACSN:12954615;KEA:10880354;ACSN:10837486;Lit-BM-17:15784622;ProtMapper:19052636;HINT:15722337;BioGRID:11994280;KEA:15972258;ProtMapper:11544290;ACSN:21303971;HPRD-phos:10880354;ACSN:16697215;ProtMapper:9381178;ProtMapper:19703413;HINT:19667065;ProtMapper:12832477;ACSN:21540285;HPRD-phos:9381178;ACSN:12175651;SPIKE_LC:16341064;ProtMapper:10949026;ACSN:18218901;ACSN:20028971;ACSN:11882383;ACSN:20214616;dbPTM:10926925;ACSN:22094462;ProtMapper:18046313;ProtMapper:31767884;ACSN:12444011;ProtMapper:10837486;ProtMapper:19121340;KEA:10521512;ACSN:10558990;HPRD-phos:10949026;HPRD-phos:18707149;CA1:9381178;ACSN:15808505;ACSN:18636226;SIGNOR:9381178;ACSN:10949026;ACSN:21506126;Lit-BM-17:11994280;ACSN:15280015;KEA:9381178;SPIKE:14737178;SPIKE_LC:9651683;HPRD-phos:18669648;ACSN:11756412;ACSN:17052453;HPRD-phos:10837486;ACSN:10722653;CA1:9346240;HPRD-phos:20166139;ACSN:19030972;HPRD-phos:19664994;HINT:10358075;ProtMapper:10201527;ACSN:11715018;HPRD-phos:9651683;KEA:10837486;HPRD:9381178;ProtMapper:18707149;SPIKE:16341064;Macrophage:11714830;ACSN:11923280;ACSN:9346240;ProtMapper:21998731;KEA:16044149;Lit-BM-17:11500364;ProtMapper:11312610;ACSN:10230394;ProtMapper:25653146;InnateDB:15998799;ACSN:18372248;SIGNOR:9346240;SPIKE_LC:9346240;SPIKE_LC:14737178;ACSN:17680028;ProtMapper:19664994;ProtMapper:10516287;Macrophage:11254732;ACSN:12040186;KEA:11020382;ProtMapper:12897128;KEA:15226424;Lit-BM-17:10358075;KEA:9651683;CA1:10383455;ProtMapper:15452053;ProtMapper:18669648;KEA:15037618;NetPath:9651683;ProtMapper:10521512;KEA:10949026;ProtMapper:9580112;ACSN:11493700;KEA:12897128;ProtMapper:17555943;KEA:11577096;ProtMapper:9346240;SPIKE:9346240;ProtMapper:10880354;SPIKE_LC:9381178;ProtMapper:11438654;HPRD-phos:12897128\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"BCL2\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ACSN:20398329;ACSN:21303971;ACSN:22094462;ACSN:17680028;ACSN:21506126;ACSN:18218901;ACSN:20028971;ACSN:11882383;ACSN:20214616;ACSN:12040186\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"MYC\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ACSN:17942906;ACSN:9804616\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"CDKN1B\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ProtMapper:16780593;ACSN:20398329;ACSN:18570873;ProtMapper:24651496;ACSN:18372248;ACSN:20832730;ProtMapper:12042314;ProtMapper:18570873;SIGNOR:18570873;SPIKE:22119715;ACSN:17680028;SPIKE:19377290;ProtMapper:12244301;SIGNOR:14967450;ACSN:12851486;HPRD-phos:12244301;IntAct:35512704;KEA:17570479;ProtMapper:26053093;SIGNOR:23400686;SPIKE:12244301;SPIKE:19829074;SPIKE_LC:19377290;ACSN:15808505;ProtMapper:12244302;dbPTM:12244303;SPIKE_LC:22119715;ACSN:18636226;InnateDB:16780593;ACSN:18593906;ACSN:9812896;ProtMapper:18710949;ACSN:10949026;SPIKE_LC:12244301;dbPTM:18593906;HINT:14504289;dbPTM:12244301;Lit-BM-17:12042314;HPRD:12244301;IntAct:25241761;ACSN:20138985;ProtMapper:12244303;InnateDB:12042314;ACSN:11756412;ACSN:15169778;ACSN:16697215;ACSN:17052453;ELM:12244301;SPIKE:16288292;ProtMapper:23576547;SPIKE_LC:19829074;HINT:12042314;IntAct:12042314;ACSN:10722653;ProtMapper:20688159;SIGNOR:12042314;SPIKE_LC:12042314;BioGRID:16780593;ACSN:11715018;SPIKE_LC:16288292;dbPTM:12042314;HINT:16780593;InnateDB:14504289;KEA:12244301;Lit-BM-17:25241761;ACSN:11923280;Lit-BM-17:16780593;ACSN:20214616;dbPTM:16209941\"},\"edits\":[]}},{\"source\":\"BAD\",\"target\":\"BCL2\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD:11483855;IntAct:17446862;Lit-BM-17:15990872;HINT:15574335;HPRD:16697956;Lit-BM-17:15694340;HINT:10611223;HINT:15990872;ELM:9305851;HINT:15849194;SPIKE:9463381;Lit-BM-17:20603619;HPRD:19168699;HPRD:7834748;HPRD:9463381;HINT:9305851;IntAct:9388232;SPIKE_LC:9463381;NetPath:8929531;SPIKE_LC:11483855;CA1:7834748;HINT:9130713;SPIKE_LC:11583631;HINT:9388232;SPIKE_LC:17145710;SPIKE:11483855;HINT:7834748;Lit-BM-17:9463381;IntAct:9463381;Lit-BM-17:17446862;IntAct:15694340;InnateDB:15849194;CA1:9388232;SPIKE:7834748;HINT:17446862;SPIKE_LC:7834748;SIGNOR:15694340;HINT:33961781;Lit-BM-17:7834748;HINT:15694340;Lit-BM-17:15849194;Lit-BM-17:9388232;SPIKE:11583631;Lit-BM-17:9305851;HINT:9463381\"},\"edits\":[]}},{\"source\":\"MCL1\",\"target\":\"BAD\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD:10579309;SPIKE:11571294;HPRD:11483855;SPIKE_LC:11571294;SPIKE_LC:10579309;HPRD:10837489;SPIKE:10579309\"},\"edits\":[]}}],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":2,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01EhFK4ujL9uxq2fQWsc7B7P",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"full\",\"effect_filter\":[\"undefined\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":73,\"returned_count\":73,\"truncated\":false,\"interactions\":[{\"source\":\"EGF\",\"target\":\"EML4\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:17081983\"},\"edits\":[]}},{\"source\":\"ALK\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"ALK\",\"target\":\"GRB2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:20554525;SPIKE_LC:17145710;SIGNOR:20554525\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16093354;Lit-BM-17:8408024;Lit-BM-17:17699868;Lit-BM-17:20039095;BioGRID:16504566;Lit-BM-17:25036637;HINT:32707033;Lit-BM-17:15618521;Lit-BM-17:17409432;BioGRID:8962087;Lit-BM-17:20159553;Lit-BM-17:22939624;Lit-BM-17:19011619;IntAct:25036637;HPRD:8408024;BioGRID:8408024;BioGRID:17409432;Lit-BM-17:23118896;Lit-BM-17:24462205;HPRD:16093354;Lit-BM-17:16330544;SPIKE_LC:16189514;HINT:15618521;Lit-BM-17:8962087;HINT:37045861\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:11748628\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:24189400;HINT:24658140;HINT:25402006;IntAct:20029029;BioGRID:16024644;Lit-BM-17:12471035;HINT:20029029;Lit-BM-17:25402006;IntAct:31980649;Lit-BM-17:12006493;Lit-BM-17:16024644;Lit-BM-17:23956138;Lit-BM-17:20029029;IntAct:24658140;IntAct:35512704;HINT:12471035;Lit-BM-17:16849543;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"HSP90AA1\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:12471035;HINT:20029029;talklr:18199556;Lit-BM-17:20029029;IntAct:35512704;Lit-BM-17:16849543;Lit-BM-17:24658140;Lit-BM-17:16024644;connectomeDB2020:18199556;Lit-BM-17:24189400;HINT:24658140;HINT:25402006;BioGRID:16024644;Lit-BM-17:25402006;CellTalkDB:18199556;Lit-BM-17:23956138;IntAct:24658140;HINT:12471035;Ramilowski2015:18199556;IntAct:20029029;IntAct:31980649;Lit-BM-17:12006493;LRdb:18199556\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:18655187;HINT:23995768;Lit-BM-17:25036637;Lit-BM-17:24658140;Lit-BM-17:26804907;HPRD:11071886;Lit-BM-17:20159553;BioGRID:11071886;BioGRID:16144943;IntAct:23995768;Lit-BM-17:22939624;IntAct:25036637;Lit-BM-17:24189400;HINT:24658140;Lit-BM-17:16144943;Lit-BM-17:21503962;BioGRID:18655187;IntAct:24658140;IntAct:20558745;Lit-BM-17:20558745;Lit-BM-17:22315411;Lit-BM-17:12006493;Lit-BM-17:17239458;Lit-BM-17:11071886\"},\"edits\":[]}},{\"source\":\"HSP90AA1\",\"target\":\"ERBB2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:18655187;HINT:23995768;Lit-BM-17:25036637;Lit-BM-17:24658140;Lit-BM-17:26804907;HPRD:11071886;Lit-BM-17:20159553;BioGRID:11071886;BioGRID:16144943;CellTalkDB:32196115;IntAct:23995768;Lit-BM-17:22939624;IntAct:25036637;Lit-BM-17:24189400;HINT:24658140;Lit-BM-17:16144943;Lit-BM-17:21503962;BioGRID:18655187;IntAct:24658140;IntAct:20558745;Lit-BM-17:20558745;Lit-BM-17:22315411;Cellinker:15632176;Lit-BM-17:12006493;Lit-BM-17:17239458;Lit-BM-17:11071886\"},\"edits\":[]}},{\"source\":\"GRB2\",\"target\":\"RAF1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:21745501\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"KRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16093354;HINT:33608534;HINT:38354232;HINT:32414921;Lit-BM-17:26721396;IntAct:20080631;BioGRID:19029954;Lit-BM-17:25852190;Lit-BM-17:19029954;HINT:20080631;NetPath:9516156;HINT:10783161;IntAct:20802526;Lit-BM-17:10882715;BioGRID:8307946;SPIKE:9516156;SPIKE_LC:9516156;HPRD:9446616;HINT:19029954;Lit-BM-17:10783161;HINT:25852190;Lit-BM-17:10958680;HINT:37268708;InnateDB:10783161;HINT:34526658;Lit-BM-17:23153539;HINT:32591521;IntAct:31980649;DIP:20080631;Lit-BM-17:16041367\"},\"edits\":[]}},{\"source\":\"KRAS\",\"target\":\"RPS6KB1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:12515720\"},\"edits\":[]}},{\"source\":\"KRAS\",\"target\":\"STAT3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:24312439\"},\"edits\":[]}},{\"source\":\"KRAS\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30003124\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"HRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:16301319;Lit-BM-17:7862125;Lit-BM-17:9523700;BioGRID:10887184;HINT:8332187;IntAct:15688026;IntAct:20080631;HPRD:8911690;HINT:20080631;HINT:10783161;BioGRID:25684575;Lit-BM-17:14654780;Lit-BM-17:8628317;InnateDB:16041367;IntAct:8332187;NetPath:11313862;InnateDB:12379659;BioGRID:16803888;HINT:10922060;Lit-BM-17:19222999;HINT:7862125;Lit-BM-17:10783161;IntAct:24929361;IntAct:19063885;Lit-BM-17:7969158;HPRD:15688026;HINT:19063885;Lit-BM-17:18273062;Lit-BM-17:8332187;DIP:24929361;DOMINO:19222999;HINT:16916524;HINT:10887184;HINT:20133694;HPRD:8332195;SPIKE:8332187;HINT:32086379;Lit-BM-17:10922060;HPRD:9261098;HINT:30639242;Lit-BM-17:10369681;IntAct:19696784;HINT:25684575;NetPath:19914712;Lit-BM-17:15031288;Lit-BM-17:15664191;IntAct:12620389;HINT:8332195;IntAct:25684575;HINT:14654780;Lit-BM-17:8530446;HINT:34591642;Lit-BM-17:9154803;HPRD:9154803;Lit-BM-17:12379659;InnateDB:10922060;HINT:20361980;IntAct:18073111;SPIKE_LC:17145710;CancerCellMap:12173045;HINT:22169110;HINT:18073111;SPIKE_LC:8332187;HPRD:8332187;HINT:12620389;IntAct:20133694;NetPath:7523381;SPIKE:17145710;BioGRID:7969158;HINT:19696784;HINT:9144171;DIP:18073111;HINT:20178605;Lit-BM-17:19063885;DIP:9261098;Lit-BM-17:19696784;IntAct:8332195;IntAct:9144171;Lit-BM-17:22169110;InnateDB:10545207;HINT:9261098;HPRD:8530446;Lit-BM-17:9261098;HINT:12379659;HINT:22605333;HINT:15031288;IntAct:8670882;HINT:15705808;Lit-BM-17:9144171;HINT:9150145;Lit-BM-17:8332195;Lit-BM-17:9150145;BioGRID:16916524;Lit-BM-17:18073111;InnateDB:10783161;HINT:19222999;HINT:10545207;Lit-BM-17:12620389;Lit-BM-17:14724584;HINT:8530446;IntAct:20178605;SPIKE:7523381;HINT:8670882;HINT:12391160;Lit-BM-17:26721396;HINT:8628317;HINT:24929361;HPRD:8035810;InnateDB:11733498;DIP:20133694;HINT:34356620;HINT:34591612;HINT:30481304;Lit-BM-17:10882715;HINT:14724584;HINT:9154803;HINT:16214894;SPIKE_LC:7523381;HINT:9523700;DOMINO:18273062;HINT:7969158;DIP:25684575;HINT:16041367;Lit-BM-17:16803888;HINT:18273062;HINT:15688026;IntAct:18273062;HINT:10369681;CancerCellMap:7523381;HINT:11733498;HINT:16573649;Lit-BM-17:15688026;Lit-BM-17:8670882;DIP:20080631;InnateDB:12391160;IntAct:19222999;HPRD:9099670;HPRD:7730360\"},\"edits\":[]}},{\"source\":\"BRAF\",\"target\":\"HRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:8668348;IntAct:24441586;HINT:16803888;IntAct:35512704;InnateDB:10545207;IntAct:26165597;HINT:22605333;HINT:9154803;HPRD:7706312;DIP:24441586;HINT:34591642;Lit-BM-17:9154803;DIP:8668348;HPRD:9154803;HINT:7706312;HPRD:16803888;SPIKE_LC:17145710;DIP:26165597;Lit-BM-17:8668348;Lit-BM-17:7706312;InnateDB:16803888;BioGRID:7706312;HINT:10545207;HINT:24441586;HINT:26165597;HINT:33961781\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"HRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:7969158\"},\"edits\":[]}},{\"source\":\"HRAS\",\"target\":\"MAPK3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:17922028\"},\"edits\":[]}},{\"source\":\"HRAS\",\"target\":\"STAT3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:24312439;ProtMapper:19182994\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"NRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"BioGRID:7766599;HINT:21478863;HINT:15705808;IntAct:18641128;DIP:8876196;DIP:21478863;IntAct:20080631;HINT:18641128;DIP:20080631;IntAct:32296183;DIP:18641128;IntAct:21478863;HINT:7766599;HINT:34591642;HINT:20080631;HPRD:9488663\"},\"edits\":[]}},{\"source\":\"NRAS\",\"target\":\"RPS6KB1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:12515720\"},\"edits\":[]}},{\"source\":\"BRAF\",\"target\":\"RAF1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"IntAct:22510884;IntAct:37045861;IntAct:35512704;HINT:16803888;HINT:20141835;HINT:23680146;HINT:20130576;DIP:23934108;IntAct:20141835;IntAct:22169110;IntAct:25155755;IntAct:20130576;HPRD:16803888;HINT:16364920;IntAct:23680146;IntAct:23934108;HINT:22169110;ProtMapper:25155755;InnateDB:16803888;NetPath:1971006;HINT:22510884;HINT:15035987;HPRD:11325826;HINT:23934108;HINT:37045861;HINT:25155755;DIP:20130576;DIP:26466569;IntAct:26466569;HINT:33961781\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"BRAF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"IntAct:22510884;IntAct:37045861;IntAct:35512704;HINT:16803888;HINT:20141835;HINT:23680146;HINT:20130576;DIP:23934108;IntAct:20141835;IntAct:22169110;ProtMapper:16093354;IntAct:25155755;IntAct:20130576;HPRD:16803888;HINT:16364920;IntAct:23680146;IntAct:23934108;HINT:22169110;InnateDB:16803888;NetPath:1971006;HINT:22510884;HINT:15035987;HPRD:11325826;HINT:23934108;HINT:37045861;HINT:25155755;DIP:20130576;DIP:26466569;IntAct:26466569;HINT:33961781\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"RAF1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:18465753;ProtMapper:17081983;ProtMapper:10712905;ProtMapper:27104980;ProtMapper:11316611\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"BCL2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:15849194;Lit-BM-17:9194558;InnateDB:15849194;Lit-BM-17:8929532;Lit-BM-17:12488548;HPRD:8929532;HPRD:8910675;Lit-BM-17:15849194;HINT:8929532;BioGRID:12488548\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"BioGRID:9315742;HPRD:9315742;PhosphoSite:9315742;HINT:9315742;dbPTM:9315742\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"BRAF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:8394352;Lit-BM-17:25600339;InnateDB:15485920;Lit-BM-17:16888650;IntAct:25437913;HINT:19371126;HINT:24746704;HINT:31581174;IntAct:35512704;Lit-BM-17:17979178;HINT:8621729;HINT:25437913;HINT:32707033;HINT:31988522;HINT:34470822;HINT:35078985;HINT:35271311;DIP:23934108;HPRD:8621729;HINT:25600339;HINT:20212043;HINT:31015455;HPRD:7731720;Lit-BM-17:20212043;IntAct:25600339;HINT:26496610;IntAct:25155755;HPRD:16810323;HPRD:8157000;Lit-BM-17:18332145;IntAct:23934108;IntAct:24746704;HINT:16810323;Lit-BM-17:16810323;Lit-BM-17:26496610;HINT:15485920;DIP:25437913;Lit-BM-17:24746704;HINT:23934108;HINT:25155755;HINT:37516774;HINT:9733801;Lit-BM-17:25155755;HINT:33961781\"},\"edits\":[]}},{\"source\":\"JAK2\",\"target\":\"BRAF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"BRAF\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:29986755\"},\"edits\":[]}},{\"source\":\"BRAF\",\"target\":\"BAD\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"PhosphoSite:15105836;PhosphoSite:25681438;PhosphoSite:25770209;PhosphoSite:21849418;PhosphoSite:16109716;PhosphoSite:14729617;PhosphoSite:15705582;PhosphoSite:21187157;PhosphoSite:18071308;PhosphoSite:17670745;PhosphoSite:19667065;PhosphoSite:10976111;PhosphoSite:22096607;PhosphoSite:15226424;PhosphoSite:19483729;PhosphoSite:19154409;PhosphoSite:14678993;PhosphoSite:26387536;PhosphoSite:15121878;PhosphoSite:34681659;PhosphoSite:24909179;PhosphoSite:16540661;PhosphoSite:15972258;PhosphoSite:15695406;PhosphoSite:12566304;PhosphoSite:21317286;PhosphoSite:21444773;PhosphoSite:18775810;PhosphoSite:34138895;PhosphoSite:21262926;PhosphoSite:21419810;PhosphoSite:16818649\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"JAK2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:16705159\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"NetPath:12556561;CancerCellMap:12556561;HPRD:12556561;SPIKE_LC:12556561;SPIKE:12556561\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:7957875\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16424009;Lit-BM-17:19058874;ProtMapper:23637826;Lit-BM-17:23602568;InnateDB:12975377;IntAct:23397142;Lit-BM-17:23397142;HINT:32707033;HINT:33961781\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30908701\"},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:33252196\"},\"edits\":[]}},{\"source\":\"RPS6KB1\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:11279232;HPRD:12054624\"},\"edits\":[]}},{\"source\":\"JAK2\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"KEA:16153436;KEA:91184134;KEA:11971971;KEA:15935618;KEA:1378617;KEA:15972258;KEA:16094384;KEA:15592455\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"ERBB2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"JAK2\",\"target\":\"MAPK3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"KEA:15466476;KEA:7687743;KEA:11971971;KEA:17081983;KEA:8626767;KEA:16464493;KEA:7867743\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"ERBB2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"PhosphoSite:30115691;PhosphoSite:28632938\"},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"PTEN\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:33039560\"},\"edits\":[]}},{\"source\":\"PTEN\",\"target\":\"BAD\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:29176544;ProtMapper:19566895\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"PLCG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Adhesome:16525023;DOMINO:16525023;PhosphoSite:1370476;IntAct:16525023\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:24658140;HINT:25402006;Lit-BM-17:25402006;IntAct:31980649;IntAct:35512704;IntAct:24658140;NetPath:18662999;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:17825284;ProtMapper:10908564;ACSN:17496910;ProtMapper:18579759\"},\"edits\":[]}},{\"source\":\"NRG1\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:26500786;ProtMapper:20520724\"},\"edits\":[]}},{\"source\":\"BAD\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:23085457;HINT:15998799;Lit-BM-17:11500364;InnateDB:15998799;HINT:11994280;ProtMapper:22388478;Lit-BM-17:15998799;Lit-BM-17:10358075;Lit-BM-17:15784622;HINT:15722337;BioGRID:11994280;Lit-BM-17:11994280;Lit-BM-17:15722337;SPIKE:9651683;SPIKE_LC:9651683;NetPath:9651683;HINT:19667065;Lit-BM-17:19667065;HINT:10358075;HPRD:9381178;Lit-BM-17:25241761;HINT:11500364\"},\"edits\":[]}},{\"source\":\"CCND1\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:32937140\"},\"edits\":[]}},{\"source\":\"MYC\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30940166\"},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"CDKN1B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:23430223;ProtMapper:20966355\"},\"edits\":[]}},{\"source\":\"NEK7\",\"target\":\"RPS6KB1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:25093993\"},\"edits\":[]}},{\"source\":\"STAT3\",\"target\":\"JAK2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"SPIKE:15156153;InnateDB:15284024;HPRD:11940572;HINT:15284024;HPRD:11350938;HPRD:12244095;HINT:27351213;HPRD:12626508;BioGRID:9211920;HINT:30413785;HPRD:11294897;NetPath:15156153;SPIKE_LC:15156153;HPRD:14551213;NetPath:16306356;BioGRID:27351213;NetPath:15284024;HPRD:10918587;HPRD:10925297;HPRD:8626374;ProtMapper:11970898;CancerCellMap:15156153;BioGRID:34707127;HINT:23838182;HPRD:12576423;CancerCellMap:15284024\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"JAK2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16273093;Lit-BM-17:10358079;Lit-BM-17:23838182;HINT:15284024;HPRD:9363897;HINT:23838182;SPIKE_LC:16273093;InnateDB:15284024;DOMINO:16273093;HPRD:10635327\"},\"edits\":[]}},{\"source\":\"PLCG1\",\"target\":\"STAT3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:29464031\"},\"edits\":[]}},{\"source\":\"STAT3\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"BioGRID:20145033;HINT:15657067;CancerCellMap:12070153;HINT:24135280;HINT:14966128;InnateDB:15284024;Lit-BM-17:14966128;BioGRID:18258752;HPRD:12873986;IntAct:35512704;HINT:15284024;Lit-BM-17:24658140;HINT:15950906;Lit-BM-17:10358079;Lit-BM-17:9756944;HINT:12873986;Lit-BM-17:15657067;HINT:24189400;IntAct:24135280;IntAct:25241761;HINT:24658140;Lit-BM-17:24189400;HINT:25402006;Lit-BM-17:15485908;Lit-BM-17:15950906;Lit-BM-17:25402006;Lit-BM-17:23956138;ProtMapper:29560131;SPIKE_LC:17145710;IntAct:24658140;Lit-BM-17:15284024;InnateDB:15950906;Lit-BM-17:24135280;IntAct:14966128;Lit-BM-17:18258752;Lit-BM-17:21573184;InnateDB:12873986;InnateDB:14963038;IntAct:31980649;Lit-BM-17:25241761;NetPath:20032199\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"STAT3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16273093;Lit-BM-17:11940572;Lit-BM-17:20876300;IntAct:16273093;IntAct:20876300;SPIKE_LC:16273093;HINT:19372587;IntAct:11940572;DOMINO:16273093;HINT:11940572\"},\"edits\":[]}},{\"source\":\"NEK7\",\"target\":\"NEK9\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:20562859;HPRD:12840024;HINT:12840024;HINT:32707033;HINT:33961781\"},\"edits\":[]}},{\"source\":\"NRG1\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:7730382;HINT:24658140;HINT:25402006;Cellinker:30813222;BioGRID:7730382;Lit-BM-17:25402006;CellTalkDB:32251632;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"NRG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:7730382;HINT:24658140;HINT:25402006;BioGRID:7730382;Lit-BM-17:25402006;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"BCL2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30118375\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"MCL1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:32081857\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"CDKN1B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:22178131\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"EGF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"NRG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPMR:1350381\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"ERBB3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292;ConnectomeDB2025:12093292;Baccin2019:12093292;LRdb:12093292;Cellinker:12093292;ICELLNET:12093292;connectomeDB2020:12093292;CellTalkDB:12093292\"},\"edits\":[]}},{\"source\":\"ERBB3\",\"target\":\"EGF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292\"},\"edits\":[]}},{\"source\":\"ERBB3\",\"target\":\"NRG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:9565587;HINT:11555649;HINT:10970856;HINT:37398436;HPRD:8702572;HPRD:11555649;HINT:9168115;HINT:34759323;IntAct:7592681;DIP:17697999;HINT:30523157;Lit-BM-17:10970856;HINT:10913256;Lit-BM-17:9168115;HINT:7592681;Lit-BM-17:17697999;HINT:11389077;BioGRID:7592681;SPIKE_LC:16189514;Lit-BM-17:11555649;HPRD:7592681;Lit-BM-17:7592681;HINT:33961781\"},\"edits\":[]}},{\"source\":\"ERBB3\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:26745281\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"BAD\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:20179209;ProtMapper:24339759;ProtMapper:17149703\"},\"edits\":[]}},{\"source\":\"NRG1\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:26745281\"},\"edits\":[]}},{\"source\":\"MCL1\",\"target\":\"BCL2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:7937747;ProtMapper:26589495;DIP:7937747;HINT:21139567\"},\"edits\":[]}}],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":2,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_018sygqwatpbxZEZhjopYsqd",
+    "name": "mcp__neko-agent__status",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_018sygqwatpbxZEZhjopYsqd",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"has_network\":true,\"node_count\":37,\"interaction_count\":328,\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":2,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01Vh6k28WCwh8rhC4WoDY8mi",
+    "name": "mcp__neko-agent__edit_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "expected_network_id": "83ebb101-d410-4c48-b70c-2440f800a23f",
+      "expected_state_id": 2,
+      "edits": [
+        {
+          "operation": "set_effect",
+          "source": "AKT1",
+          "target": "BAD",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__BAD.md (decisions 15-17).",
+            "pmids": [
+              "9346240",
+              "9381178",
+              "9651683",
+              "10383455"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__BAD.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "AKT1",
+          "target": "CDKN1B",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__CDKN1B.md (decisions 15-17).",
+            "pmids": [
+              "12042314",
+              "12244301",
+              "12244302",
+              "12244303",
+              "12851486"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__CDKN1B.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "AKT1",
+          "target": "RAF1",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__RAF1.md (decisions 15-17).",
+            "pmids": [
+              "10576742",
+              "10576741",
+              "12048182",
+              "11971957"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__RAF1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "BAD",
+          "target": "BCL2",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BAD__BCL2.md (decisions 15-17).",
+            "pmids": [
+              "8929531",
+              "9305851",
+              "9388232",
+              "15694340",
+              "7834748",
+              "11483855",
+              "10611223"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BAD__BCL2.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "BRAF",
+          "target": "BAD",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database undefined -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__BAD.md (decisions 15-17).",
+            "pmids": [
+              "21317286",
+              "14678993",
+              "12566304",
+              "15121878"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__BAD.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK1",
+          "target": "EGFR",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__EGFR.md (decisions 15-17).",
+            "pmids": [
+              "1651322",
+              "1939237",
+              "23822636",
+              "36184515",
+              "33096081",
+              "38598298",
+              "27531070",
+              "19687304",
+              "2115882",
+              "7688742"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__EGFR.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK1",
+          "target": "MAP2K1",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__MAP2K1.md (decisions 15-17).",
+            "pmids": [
+              "14993270",
+              "10567369",
+              "17254543",
+              "17928366",
+              "8226933"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__MAP2K1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK1",
+          "target": "RAF1",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__RAF1.md (decisions 15-17).",
+            "pmids": [
+              "15664191",
+              "16407412",
+              "19933846"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__RAF1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK1",
+          "target": "SOS1",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__SOS1.md (decisions 15-17).",
+            "pmids": [
+              "8816480",
+              "8626428",
+              "7739560",
+              "7478566"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__SOS1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK3",
+          "target": "EGFR",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__EGFR.md (decisions 15-17).",
+            "pmids": [
+              "1651322",
+              "1939237",
+              "27531070",
+              "23822636",
+              "36184515",
+              "33096081",
+              "38598298",
+              "19687304",
+              "2115882",
+              "7688742"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__EGFR.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK3",
+          "target": "RAF1",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__RAF1.md (decisions 15-17).",
+            "pmids": [
+              "15664191",
+              "16407412",
+              "19933846"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__RAF1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK3",
+          "target": "SOS1",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__SOS1.md (decisions 15-17).",
+            "pmids": [
+              "7478566",
+              "8816480",
+              "7739560",
+              "8626428"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__SOS1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "RAF1",
+          "target": "BAD",
+          "effect": "inhibition",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> inhibition per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RAF1__BAD.md (decisions 15-17).",
+            "pmids": [
+              "15849194",
+              "8929532",
+              "17535812"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RAF1__BAD.md"
+            ]
+          }
+        }
+      ]
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01Vh6k28WCwh8rhC4WoDY8mi",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"changed\":true,\"previous_state_id\":2,\"state_id\":3,\"unchanged_count\":0,\"changes\":[{\"operation\":\"set_effect\",\"source\":\"P31749\",\"target\":\"Q92934\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P31749\",\"target\":\"P46527\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P31749\",\"target\":\"P04049\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"Q92934\",\"target\":\"P10415\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P15056\",\"target\":\"Q92934\",\"before_effect\":\"undefined\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P28482\",\"target\":\"P00533\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P28482\",\"target\":\"Q02750\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P28482\",\"target\":\"P04049\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P28482\",\"target\":\"Q07889\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P27361\",\"target\":\"P00533\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P27361\",\"target\":\"P04049\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P27361\",\"target\":\"Q07889\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P04049\",\"target\":\"Q92934\",\"before_effect\":\"bimodal\",\"after_effect\":\"inhibition\",\"origin\":\"resource\",\"edit_origin\":\"manual\"}],\"details_uri\":\"neko://session/a04af94a-5f64-4857-913d-6d4ca69d2626/history/83ebb101-d410-4c48-b70c-2440f800a23f/3\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01GtzmUPZp7RcUJKTEuEwZxB",
+    "name": "mcp__neko-agent__status",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01GtzmUPZp7RcUJKTEuEwZxB",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"has_network\":true,\"node_count\":37,\"interaction_count\":328,\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":3,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01XK7zZVn1AmcieY1Zbh9ifY",
+    "name": "mcp__neko-agent__edit_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "expected_network_id": "83ebb101-d410-4c48-b70c-2440f800a23f",
+      "expected_state_id": 3,
+      "edits": [
+        {
+          "operation": "set_effect",
+          "source": "AKT1",
+          "target": "MYC",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__MYC.md (decisions 15-17).",
+            "pmids": [
+              "36476848",
+              "35468223",
+              "34832894",
+              "36674871",
+              "38282581"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__MYC.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "ALK",
+          "target": "GRB2",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database undefined -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ALK__GRB2.md (decisions 15-17).",
+            "pmids": [
+              "20554525",
+              "33848463",
+              "39488530"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ALK__GRB2.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "BRAF",
+          "target": "RAF1",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database undefined -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__RAF1.md (decisions 15-17).",
+            "pmids": [
+              "16364920",
+              "15035987",
+              "20141835",
+              "22510884",
+              "11325826"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__RAF1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "EGFR",
+          "target": "JAK2",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database undefined -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/EGFR__JAK2.md (decisions 15-17).",
+            "pmids": [
+              "10358079",
+              "15284024",
+              "16788692",
+              "9363897",
+              "23838182"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/EGFR__JAK2.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "ERBB2",
+          "target": "STAT3",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database undefined -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ERBB2__STAT3.md (decisions 15-17).",
+            "pmids": [
+              "11940572",
+              "19372587",
+              "20876300"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ERBB2__STAT3.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "HSP90AA1",
+          "target": "AKT1",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__AKT1.md (decisions 15-17).",
+            "pmids": [
+              "12176997",
+              "10995457",
+              "12586360"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__AKT1.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "HSP90AA1",
+          "target": "EGFR",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database undefined -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__EGFR.md (decisions 15-17).",
+            "pmids": [
+              "16024644",
+              "18199556",
+              "16849543",
+              "12471035",
+              "24952482",
+              "11071886"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__EGFR.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "HSP90AA1",
+          "target": "ERBB2",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database undefined -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__ERBB2.md (decisions 15-17).",
+            "pmids": [
+              "11071886",
+              "12006493",
+              "16144943",
+              "18655187",
+              "17239458",
+              "21503962",
+              "15632176",
+              "20558745"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__ERBB2.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK1",
+          "target": "BCL2",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__BCL2.md (decisions 15-17).",
+            "pmids": [
+              "10677502",
+              "10669763",
+              "23272207",
+              "25826088",
+              "11323415",
+              "15225643"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__BCL2.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "MAPK3",
+          "target": "BCL2",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__BCL2.md (decisions 15-17).",
+            "pmids": [
+              "10677502",
+              "10669763",
+              "11323415",
+              "25826088",
+              "15225643"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__BCL2.md"
+            ]
+          }
+        },
+        {
+          "operation": "set_effect",
+          "source": "PIK3CA",
+          "target": "AKT1",
+          "effect": "stimulation",
+          "rationale": "literature-derived sign from dedicated edge review",
+          "evidence": {
+            "summary": "Database bimodal -> stimulation per dedicated edge review evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__AKT1.md (decisions 15-17).",
+            "pmids": [
+              "16787925",
+              "19117013",
+              "21041639",
+              "34130229"
+            ],
+            "citations": [
+              "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__AKT1.md"
+            ]
+          }
+        }
+      ]
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01XK7zZVn1AmcieY1Zbh9ifY",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"changed\":true,\"previous_state_id\":3,\"state_id\":4,\"unchanged_count\":0,\"changes\":[{\"operation\":\"set_effect\",\"source\":\"P31749\",\"target\":\"P01106\",\"before_effect\":\"bimodal\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"Q9UM73\",\"target\":\"P62993\",\"before_effect\":\"undefined\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P15056\",\"target\":\"P04049\",\"before_effect\":\"undefined\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P00533\",\"target\":\"O60674\",\"before_effect\":\"undefined\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P04626\",\"target\":\"P40763\",\"before_effect\":\"undefined\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P07900\",\"target\":\"P31749\",\"before_effect\":\"bimodal\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P07900\",\"target\":\"P00533\",\"before_effect\":\"undefined\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P07900\",\"target\":\"P04626\",\"before_effect\":\"undefined\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P28482\",\"target\":\"P10415\",\"before_effect\":\"bimodal\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P27361\",\"target\":\"P10415\",\"before_effect\":\"bimodal\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"},{\"operation\":\"set_effect\",\"source\":\"P42336\",\"target\":\"P31749\",\"before_effect\":\"bimodal\",\"after_effect\":\"stimulation\",\"origin\":\"resource\",\"edit_origin\":\"manual\"}],\"details_uri\":\"neko://session/a04af94a-5f64-4857-913d-6d4ca69d2626/history/83ebb101-d410-4c48-b70c-2440f800a23f/4\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01DBprnsEri6h1wdPfgJhhgH",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "bimodal"
+      ],
+      "verbosity": "preview",
+      "format": "markdown",
+      "max_rows": 500
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01UyVxoejrrTK8VfvSvjRSpa",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "undefined"
+      ],
+      "verbosity": "preview",
+      "format": "markdown",
+      "max_rows": 500
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_016ejmG8vk1mxHzbj6Uv2SwY",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "target": "EGF",
+      "verbosity": "preview",
+      "format": "markdown"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_012YXiTEckhuDJUpTDgBfa2a",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "target": "ALK",
+      "verbosity": "preview",
+      "format": "markdown"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01DBprnsEri6h1wdPfgJhhgH",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"preview\",\"effect_filter\":[\"bimodal\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":5,\"returned_count\":5,\"truncated\":false,\"interactions\":[{\"source\":\"NEK7\",\"target\":\"EML4\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ProtMapper:31409757;SIGNOR:31409757\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"STAT3\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD-phos:18691976;HPRD-phos:9872331;ProtMapper:19413330;SPIKE:11780390;KEA:11335711;SPIKE_LC:11780390;KEA:11350938;HPRD:12763138;KEA:15465816;HPRD-phos:19413330;HPRD-phos:12763138;ProtMapper:12763138;ProtMapper:18491316;ProtMapper:33809036;HPRD:11350938;HINT:26733474;Adhesome:15979846;HPRD-phos:14551213;KEA:10446219;HPRD-phos:9343414;InnateDB:15979846;HPRD:10521505;HPRD-phos:20058876;HPRD:10446219;ProtMapper:11350938;HPRD:14551213;SPIKE:18448488;KEA:12763138;NetPath:11780390;ProtMapper:20068231;KEA:14551213;HPRD-phos:18669648;HPRD-phos:12576423;SPIKE_LC:18448488;ProtMapper:18669648;HINT:15979846;ProtMapper:11404481;HPRD:9343414;ProtMapper:10446219;SPIKE_LC:12681450;HPRD-phos:20068231;HPRD-phos:18491316;KEA:10521505;KEA:9343414;KEA:12576423;HPRD-phos:11350938;ProtMapper:12576423;HPRD:9872331;KEA:9872331;ProtMapper:9343414;SIGNOR:9872331;ProtMapper:14551213;ProtMapper:20058876;ProtMapper:9872331;HPRD-phos:10446219;SPIKE:12681450;HPRD:12576423;ProtMapper:10521505;ProtMapper:18691976;HPRD-phos:10521505\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"STAT3\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD-phos:18691976;HPRD-phos:9872331;ProtMapper:19413330;SIGNOR:19723038;KEA:11335711;SPIKE:11780390;SPIKE_LC:11780390;KEA:11350938;HPRD:12763138;KEA:15465816;SignaLink3:14551213;HPRD-phos:19413330;HPRD-phos:12763138;ProtMapper:12763138;ProtMapper:18491316;ProtMapper:32167126;SignaLink3:10417333;HPRD:11350938;SignaLink3:12576423;HPRD-phos:14551213;KEA:10446219;HPRD-phos:9343414;HPRD:10521505;HPRD-phos:20058876;ProtMapper:19723038;HPRD:10446219;ProtMapper:11350938;HPRD:14551213;SPIKE:18448488;KEA:12763138;ProtMapper:20068231;SignaLink3:12763138;SignaLink3:23331499;KEA:14551213;HPRD-phos:18669648;HPRD-phos:12576423;SPIKE:9343414;SPIKE_LC:18448488;ProtMapper:18669648;ProtMapper:11404481;HPRD:9343414;ProtMapper:10446219;SPIKE_LC:12681450;HPRD-phos:20068231;SignaLink3:18988627;HPRD-phos:18491316;KEA:10521505;SignaLink3:9343414;SignaLink3:9872331;KEA:9343414;SIGNOR:14551213;SignaLink3:11350938;KEA:12576423;HPRD-phos:11350938;ProtMapper:12576423;SignaLink3:10521505;HPRD:9872331;KEA:9872331;ProtMapper:9343414;ProtMapper:14551213;ProtMapper:20058876;ProtMapper:9872331;HPRD-phos:10446219;SPIKE:12681450;HPRD:12576423;ProtMapper:10521505;SPIKE_LC:9343414;SignaLink3:10446219;ProtMapper:18691976;HPRD-phos:10521505\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"BCL2\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ACSN:20398329;ACSN:21303971;ACSN:22094462;ACSN:17680028;ACSN:21506126;ACSN:18218901;ACSN:20028971;ACSN:11882383;ACSN:20214616;ACSN:12040186\"},\"edits\":[]}},{\"source\":\"MCL1\",\"target\":\"BAD\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD:10579309;SPIKE:11571294;HPRD:11483855;SPIKE_LC:11571294;SPIKE_LC:10579309;HPRD:10837489;SPIKE:10579309\"},\"edits\":[]}}],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":4,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01UyVxoejrrTK8VfvSvjRSpa",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"preview\",\"effect_filter\":[\"undefined\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":66,\"returned_count\":66,\"truncated\":false,\"interactions\":[{\"source\":\"EGF\",\"target\":\"EML4\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:17081983\"},\"edits\":[]}},{\"source\":\"ALK\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16093354;Lit-BM-17:8408024;Lit-BM-17:17699868;Lit-BM-17:20039095;BioGRID:16504566;Lit-BM-17:25036637;HINT:32707033;Lit-BM-17:15618521;Lit-BM-17:17409432;BioGRID:8962087;Lit-BM-17:20159553;Lit-BM-17:22939624;Lit-BM-17:19011619;IntAct:25036637;HPRD:8408024;BioGRID:8408024;BioGRID:17409432;Lit-BM-17:23118896;Lit-BM-17:24462205;HPRD:16093354;Lit-BM-17:16330544;SPIKE_LC:16189514;HINT:15618521;Lit-BM-17:8962087;HINT:37045861\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:11748628\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:24189400;HINT:24658140;HINT:25402006;IntAct:20029029;BioGRID:16024644;Lit-BM-17:12471035;HINT:20029029;Lit-BM-17:25402006;IntAct:31980649;Lit-BM-17:12006493;Lit-BM-17:16024644;Lit-BM-17:23956138;Lit-BM-17:20029029;IntAct:24658140;IntAct:35512704;HINT:12471035;Lit-BM-17:16849543;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:18655187;HINT:23995768;Lit-BM-17:25036637;Lit-BM-17:24658140;Lit-BM-17:26804907;HPRD:11071886;Lit-BM-17:20159553;BioGRID:11071886;BioGRID:16144943;IntAct:23995768;Lit-BM-17:22939624;IntAct:25036637;Lit-BM-17:24189400;HINT:24658140;Lit-BM-17:16144943;Lit-BM-17:21503962;BioGRID:18655187;IntAct:24658140;IntAct:20558745;Lit-BM-17:20558745;Lit-BM-17:22315411;Lit-BM-17:12006493;Lit-BM-17:17239458;Lit-BM-17:11071886\"},\"edits\":[]}},{\"source\":\"GRB2\",\"target\":\"RAF1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:21745501\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"KRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16093354;HINT:33608534;HINT:38354232;HINT:32414921;Lit-BM-17:26721396;IntAct:20080631;BioGRID:19029954;Lit-BM-17:25852190;Lit-BM-17:19029954;HINT:20080631;NetPath:9516156;HINT:10783161;IntAct:20802526;Lit-BM-17:10882715;BioGRID:8307946;SPIKE:9516156;SPIKE_LC:9516156;HPRD:9446616;HINT:19029954;Lit-BM-17:10783161;HINT:25852190;Lit-BM-17:10958680;HINT:37268708;InnateDB:10783161;HINT:34526658;Lit-BM-17:23153539;HINT:32591521;IntAct:31980649;DIP:20080631;Lit-BM-17:16041367\"},\"edits\":[]}},{\"source\":\"KRAS\",\"target\":\"RPS6KB1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:12515720\"},\"edits\":[]}},{\"source\":\"KRAS\",\"target\":\"STAT3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:24312439\"},\"edits\":[]}},{\"source\":\"KRAS\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30003124\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"HRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:16301319;Lit-BM-17:7862125;Lit-BM-17:9523700;BioGRID:10887184;HINT:8332187;IntAct:15688026;IntAct:20080631;HPRD:8911690;HINT:20080631;HINT:10783161;BioGRID:25684575;Lit-BM-17:14654780;Lit-BM-17:8628317;InnateDB:16041367;IntAct:8332187;NetPath:11313862;InnateDB:12379659;BioGRID:16803888;HINT:10922060;Lit-BM-17:19222999;HINT:7862125;Lit-BM-17:10783161;IntAct:24929361;IntAct:19063885;Lit-BM-17:7969158;HPRD:15688026;HINT:19063885;Lit-BM-17:18273062;Lit-BM-17:8332187;DIP:24929361;DOMINO:19222999;HINT:16916524;HINT:10887184;HINT:20133694;HPRD:8332195;SPIKE:8332187;HINT:32086379;Lit-BM-17:10922060;HPRD:9261098;HINT:30639242;Lit-BM-17:10369681;IntAct:19696784;HINT:25684575;NetPath:19914712;Lit-BM-17:15031288;Lit-BM-17:15664191;IntAct:12620389;HINT:8332195;IntAct:25684575;HINT:14654780;Lit-BM-17:8530446;HINT:34591642;Lit-BM-17:9154803;HPRD:9154803;Lit-BM-17:12379659;InnateDB:10922060;HINT:20361980;IntAct:18073111;SPIKE_LC:17145710;CancerCellMap:12173045;HINT:22169110;HINT:18073111;SPIKE_LC:8332187;HPRD:8332187;HINT:12620389;IntAct:20133694;NetPath:7523381;SPIKE:17145710;BioGRID:7969158;HINT:19696784;HINT:9144171;DIP:18073111;HINT:20178605;Lit-BM-17:19063885;DIP:9261098;Lit-BM-17:19696784;IntAct:8332195;IntAct:9144171;Lit-BM-17:22169110;InnateDB:10545207;HINT:9261098;HPRD:8530446;Lit-BM-17:9261098;HINT:12379659;HINT:22605333;HINT:15031288;IntAct:8670882;HINT:15705808;Lit-BM-17:9144171;HINT:9150145;Lit-BM-17:8332195;Lit-BM-17:9150145;BioGRID:16916524;Lit-BM-17:18073111;InnateDB:10783161;HINT:19222999;HINT:10545207;Lit-BM-17:12620389;Lit-BM-17:14724584;HINT:8530446;IntAct:20178605;SPIKE:7523381;HINT:8670882;HINT:12391160;Lit-BM-17:26721396;HINT:8628317;HINT:24929361;HPRD:8035810;InnateDB:11733498;DIP:20133694;HINT:34356620;HINT:34591612;HINT:30481304;Lit-BM-17:10882715;HINT:14724584;HINT:9154803;HINT:16214894;SPIKE_LC:7523381;HINT:9523700;DOMINO:18273062;HINT:7969158;DIP:25684575;HINT:16041367;Lit-BM-17:16803888;HINT:18273062;HINT:15688026;IntAct:18273062;HINT:10369681;CancerCellMap:7523381;HINT:11733498;HINT:16573649;Lit-BM-17:15688026;Lit-BM-17:8670882;DIP:20080631;InnateDB:12391160;IntAct:19222999;HPRD:9099670;HPRD:7730360\"},\"edits\":[]}},{\"source\":\"BRAF\",\"target\":\"HRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:8668348;IntAct:24441586;HINT:16803888;IntAct:35512704;InnateDB:10545207;IntAct:26165597;HINT:22605333;HINT:9154803;HPRD:7706312;DIP:24441586;HINT:34591642;Lit-BM-17:9154803;DIP:8668348;HPRD:9154803;HINT:7706312;HPRD:16803888;SPIKE_LC:17145710;DIP:26165597;Lit-BM-17:8668348;Lit-BM-17:7706312;InnateDB:16803888;BioGRID:7706312;HINT:10545207;HINT:24441586;HINT:26165597;HINT:33961781\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"HRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:7969158\"},\"edits\":[]}},{\"source\":\"HRAS\",\"target\":\"MAPK3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:17922028\"},\"edits\":[]}},{\"source\":\"HRAS\",\"target\":\"STAT3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:24312439;ProtMapper:19182994\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"NRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"BioGRID:7766599;HINT:21478863;HINT:15705808;IntAct:18641128;DIP:8876196;DIP:21478863;IntAct:20080631;HINT:18641128;DIP:20080631;IntAct:32296183;DIP:18641128;IntAct:21478863;HINT:7766599;HINT:34591642;HINT:20080631;HPRD:9488663\"},\"edits\":[]}},{\"source\":\"NRAS\",\"target\":\"RPS6KB1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:12515720\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"BRAF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"IntAct:22510884;IntAct:37045861;IntAct:35512704;HINT:16803888;HINT:20141835;HINT:23680146;HINT:20130576;DIP:23934108;IntAct:20141835;IntAct:22169110;ProtMapper:16093354;IntAct:25155755;IntAct:20130576;HPRD:16803888;HINT:16364920;IntAct:23680146;IntAct:23934108;HINT:22169110;InnateDB:16803888;NetPath:1971006;HINT:22510884;HINT:15035987;HPRD:11325826;HINT:23934108;HINT:37045861;HINT:25155755;DIP:20130576;DIP:26466569;IntAct:26466569;HINT:33961781\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"RAF1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:18465753;ProtMapper:17081983;ProtMapper:10712905;ProtMapper:27104980;ProtMapper:11316611\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"BCL2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:15849194;Lit-BM-17:9194558;InnateDB:15849194;Lit-BM-17:8929532;Lit-BM-17:12488548;HPRD:8929532;HPRD:8910675;Lit-BM-17:15849194;HINT:8929532;BioGRID:12488548\"},\"edits\":[]}},{\"source\":\"RAF1\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"BioGRID:9315742;HPRD:9315742;PhosphoSite:9315742;HINT:9315742;dbPTM:9315742\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"BRAF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:8394352;Lit-BM-17:25600339;InnateDB:15485920;Lit-BM-17:16888650;IntAct:25437913;HINT:19371126;HINT:24746704;HINT:31581174;IntAct:35512704;Lit-BM-17:17979178;HINT:8621729;HINT:25437913;HINT:32707033;HINT:31988522;HINT:34470822;HINT:35078985;HINT:35271311;DIP:23934108;HPRD:8621729;HINT:25600339;HINT:20212043;HINT:31015455;HPRD:7731720;Lit-BM-17:20212043;IntAct:25600339;HINT:26496610;IntAct:25155755;HPRD:16810323;HPRD:8157000;Lit-BM-17:18332145;IntAct:23934108;IntAct:24746704;HINT:16810323;Lit-BM-17:16810323;Lit-BM-17:26496610;HINT:15485920;DIP:25437913;Lit-BM-17:24746704;HINT:23934108;HINT:25155755;HINT:37516774;HINT:9733801;Lit-BM-17:25155755;HINT:33961781\"},\"edits\":[]}},{\"source\":\"JAK2\",\"target\":\"BRAF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"BRAF\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:29986755\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"JAK2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:16705159\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"NetPath:12556561;CancerCellMap:12556561;HPRD:12556561;SPIKE_LC:12556561;SPIKE:12556561\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:7957875\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:16424009;Lit-BM-17:19058874;ProtMapper:23637826;Lit-BM-17:23602568;InnateDB:12975377;IntAct:23397142;Lit-BM-17:23397142;HINT:32707033;HINT:33961781\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30908701\"},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:33252196\"},\"edits\":[]}},{\"source\":\"RPS6KB1\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:11279232;HPRD:12054624\"},\"edits\":[]}},{\"source\":\"JAK2\",\"target\":\"MAPK1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"KEA:16153436;KEA:91184134;KEA:11971971;KEA:15935618;KEA:1378617;KEA:15972258;KEA:16094384;KEA:15592455\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"ERBB2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"JAK2\",\"target\":\"MAPK3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"KEA:15466476;KEA:7687743;KEA:11971971;KEA:17081983;KEA:8626767;KEA:16464493;KEA:7867743\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"ERBB2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"PhosphoSite:30115691;PhosphoSite:28632938\"},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"PTEN\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:33039560\"},\"edits\":[]}},{\"source\":\"PTEN\",\"target\":\"BAD\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:29176544;ProtMapper:19566895\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"PLCG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Adhesome:16525023;DOMINO:16525023;PhosphoSite:1370476;IntAct:16525023\"},\"edits\":[]}},{\"source\":\"AKT1\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:24658140;HINT:25402006;Lit-BM-17:25402006;IntAct:31980649;IntAct:35512704;IntAct:24658140;NetPath:18662999;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:17825284;ProtMapper:10908564;ACSN:17496910;ProtMapper:18579759\"},\"edits\":[]}},{\"source\":\"NRG1\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:26500786;ProtMapper:20520724\"},\"edits\":[]}},{\"source\":\"BAD\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:23085457;HINT:15998799;Lit-BM-17:11500364;InnateDB:15998799;HINT:11994280;ProtMapper:22388478;Lit-BM-17:15998799;Lit-BM-17:10358075;Lit-BM-17:15784622;HINT:15722337;BioGRID:11994280;Lit-BM-17:11994280;Lit-BM-17:15722337;SPIKE:9651683;SPIKE_LC:9651683;NetPath:9651683;HINT:19667065;Lit-BM-17:19667065;HINT:10358075;HPRD:9381178;Lit-BM-17:25241761;HINT:11500364\"},\"edits\":[]}},{\"source\":\"CCND1\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:32937140\"},\"edits\":[]}},{\"source\":\"MYC\",\"target\":\"AKT1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30940166\"},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":null},\"edits\":[]}},{\"source\":\"MTOR\",\"target\":\"CDKN1B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:23430223;ProtMapper:20966355\"},\"edits\":[]}},{\"source\":\"NEK7\",\"target\":\"RPS6KB1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:25093993\"},\"edits\":[]}},{\"source\":\"STAT3\",\"target\":\"JAK2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"SPIKE:15156153;InnateDB:15284024;HPRD:11940572;HINT:15284024;HPRD:11350938;HPRD:12244095;HINT:27351213;HPRD:12626508;BioGRID:9211920;HINT:30413785;HPRD:11294897;NetPath:15156153;SPIKE_LC:15156153;HPRD:14551213;NetPath:16306356;BioGRID:27351213;NetPath:15284024;HPRD:10918587;HPRD:10925297;HPRD:8626374;ProtMapper:11970898;CancerCellMap:15156153;BioGRID:34707127;HINT:23838182;HPRD:12576423;CancerCellMap:15284024\"},\"edits\":[]}},{\"source\":\"PLCG1\",\"target\":\"STAT3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:29464031\"},\"edits\":[]}},{\"source\":\"STAT3\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"BioGRID:20145033;HINT:15657067;CancerCellMap:12070153;HINT:24135280;HINT:14966128;InnateDB:15284024;Lit-BM-17:14966128;BioGRID:18258752;HPRD:12873986;IntAct:35512704;HINT:15284024;Lit-BM-17:24658140;HINT:15950906;Lit-BM-17:10358079;Lit-BM-17:9756944;HINT:12873986;Lit-BM-17:15657067;HINT:24189400;IntAct:24135280;IntAct:25241761;HINT:24658140;Lit-BM-17:24189400;HINT:25402006;Lit-BM-17:15485908;Lit-BM-17:15950906;Lit-BM-17:25402006;Lit-BM-17:23956138;ProtMapper:29560131;SPIKE_LC:17145710;IntAct:24658140;Lit-BM-17:15284024;InnateDB:15950906;Lit-BM-17:24135280;IntAct:14966128;Lit-BM-17:18258752;Lit-BM-17:21573184;InnateDB:12873986;InnateDB:14963038;IntAct:31980649;Lit-BM-17:25241761;NetPath:20032199\"},\"edits\":[]}},{\"source\":\"NEK7\",\"target\":\"NEK9\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:20562859;HPRD:12840024;HINT:12840024;HINT:32707033;HINT:33961781\"},\"edits\":[]}},{\"source\":\"NRG1\",\"target\":\"EGFR\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:7730382;HINT:24658140;HINT:25402006;Cellinker:30813222;BioGRID:7730382;Lit-BM-17:25402006;CellTalkDB:32251632;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"NRG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:7730382;HINT:24658140;HINT:25402006;BioGRID:7730382;Lit-BM-17:25402006;Lit-BM-17:24658140\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"BCL2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:30118375\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"MCL1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:32081857\"},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"CDKN1B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:22178131\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"EGF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"NRG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPMR:1350381\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"ERBB3\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292;ConnectomeDB2025:12093292;Baccin2019:12093292;LRdb:12093292;Cellinker:12093292;ICELLNET:12093292;connectomeDB2020:12093292;CellTalkDB:12093292\"},\"edits\":[]}},{\"source\":\"ERBB3\",\"target\":\"EGF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292\"},\"edits\":[]}},{\"source\":\"ERBB3\",\"target\":\"NRG1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:9565587;HINT:11555649;HINT:10970856;HINT:37398436;HPRD:8702572;HPRD:11555649;HINT:9168115;HINT:34759323;IntAct:7592681;DIP:17697999;HINT:30523157;Lit-BM-17:10970856;HINT:10913256;Lit-BM-17:9168115;HINT:7592681;Lit-BM-17:17697999;HINT:11389077;BioGRID:7592681;SPIKE_LC:16189514;Lit-BM-17:11555649;HPRD:7592681;Lit-BM-17:7592681;HINT:33961781\"},\"edits\":[]}},{\"source\":\"ERBB3\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:26745281\"},\"edits\":[]}},{\"source\":\"EGF\",\"target\":\"BAD\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:20179209;ProtMapper:24339759;ProtMapper:17149703\"},\"edits\":[]}},{\"source\":\"NRG1\",\"target\":\"MYC\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:26745281\"},\"edits\":[]}},{\"source\":\"MCL1\",\"target\":\"BCL2\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:7937747;ProtMapper:26589495;DIP:7937747;HINT:21139567\"},\"edits\":[]}}],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":4,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_016ejmG8vk1mxHzbj6Uv2SwY",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"preview\",\"effect_filter\":null,\"source_filter\":null,\"target_filter\":\"EGF\",\"node_filter\":null,\"node_scope\":null,\"total_match_count\":6,\"returned_count\":6,\"truncated\":false,\"interactions\":[{\"source\":\"GRB2\",\"target\":\"EGF\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"ACSN:17673906;NetPath:19531499;HPRD:10973965\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"EGF\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"EGF\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"EGFR\",\"target\":\"EGF\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"HINT:35232398;HINT:10970856;HPRD:16274239;SPIKE:12297050;HINT:28988771;Lit-BM-17:25080504;DIP:17697999;SPIKE_LC:12297050;IntAct:9135143;IntAct:26280537;HINT:15837620;HINT:9725626;BioGRID:12093292;Lit-BM-17:25241761;HINT:17697999;CancerCellMap:3494473;NetPath:19531499;HPRD:15620700;DIP:21822280;Lit-BM-17:2790960;Lit-BM-17:23597562;HINT:21439278;Lit-BM-17:10085134;IntAct:12297050;IntAct:17697999;HINT:34846302;SPIKE_LC:17145710;Lit-BM-17:8663535;DIP:10085134;DIP:18427122;SPIKE:17145710;Lit-BM-17:12093292;HINT:20837704;DIP:11684674;Lit-BM-17:19531499;Lit-BM-17:12620237;HINT:12093292;HINT:8420971;Lit-BM-17:12297050;DIP:26280537;Lit-BM-17:10970856;Lit-BM-17:25453753;IntAct:21439278;NetPath:3494473;Lit-BM-17:21439278;IntAct:25241761;SPIKE:3494473;DIP:8663535;HINT:25453753;BioGRID:26280537;DIP:10970856;IntAct:2790960;HPRD:12620237;IntAct:28988771;IntAct:21822280;HINT:10085134;HINT:8413296;HINT:21822280;HPRD:12093292;HINT:26280537;IntAct:12620237;HINT:36781849;SPIKE_LC:3494473;Lit-BM-17:18427122;HPMR:6289330;Lit-BM-17:26280537;HINT:15950906;Lit-BM-17:11684674;HPRD:12297050;IntAct:30083275;HINT:2790960;HINT:12297050;Lit-BM-17:17697999;HINT:12620237;HINT:23597562;Lit-BM-17:18271526;HPRD:10788520;AlzPathway:18270696\"},\"edits\":[]}},{\"source\":\"ERBB2\",\"target\":\"EGF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292\"},\"edits\":[]}},{\"source\":\"ERBB3\",\"target\":\"EGF\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HPRD:12093292\"},\"edits\":[]}}],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":4,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_012YXiTEckhuDJUpTDgBfa2a",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"preview\",\"effect_filter\":null,\"source_filter\":null,\"target_filter\":\"ALK\",\"node_filter\":null,\"node_scope\":null,\"total_match_count\":2,\"returned_count\":2,\"truncated\":false,\"interactions\":[{\"source\":\"STAT3\",\"target\":\"ALK\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SPIKE_LC:17145710\"},\"edits\":[]}},{\"source\":\"EML4\",\"target\":\"ALK\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"manual\",\"original\":{\"origin\":\"manual\",\"database_name\":null,\"effect\":\"stimulation\",\"references\":\"17625570;18593892;25740311;32300555;40875402;33976114;41556582\"},\"edits\":[{\"operation\":\"add\",\"origin\":\"manual\",\"state_id\":2,\"before_effect\":null,\"after_effect\":\"stimulation\",\"rationale\":\"EML4 coiled-coil oligomerisation drives constitutive kinase activation of the fused ALK moiety (one-polypeptide coupling, assumption A10). Provenance: manual-literature (researcher decision 18).\",\"evidence\":{\"summary\":\"Manual-literature edge per evidence report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md.\",\"pmids\":[\"17625570\",\"18593892\",\"25740311\",\"32300555\",\"40875402\",\"33976114\",\"41556582\"],\"citations\":[\"evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md\"]}}]}}],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":4,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01U2bUb3zZm66LKjpjVwewwG",
+    "name": "mcp__neko-agent__remove_undefined_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01U2bUb3zZm66LKjpjVwewwG",
+    "type": "tool_result",
+    "content": "{\"result\":\"Removed 66 undefined interactions from the network.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01ErX3Wf188CYes35G557hkC",
+    "name": "mcp__neko-agent__status",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01ErX3Wf188CYes35G557hkC",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"has_network\":true,\"node_count\":37,\"interaction_count\":262,\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":5,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01SRysahaHAT2sH3DEdgHVco",
+    "name": "mcp__neko-agent__remove_bimodal_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01SRysahaHAT2sH3DEdgHVco",
+    "type": "tool_result",
+    "content": "{\"result\":\"Removed 5 bimodal interactions from the network.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01Se2A3oiWj7bcwgyYGrV5Ww",
+    "name": "mcp__neko-agent__status",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01Se2A3oiWj7bcwgyYGrV5Ww",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"has_network\":true,\"node_count\":37,\"interaction_count\":257,\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":6,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01R4CTKVMVrAc1zrffDgYfJV",
+    "name": "mcp__neko-agent__remove_interaction",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "node_A": "EGFR",
+      "node_B": "EGF"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01R4CTKVMVrAc1zrffDgYfJV",
+    "type": "tool_result",
+    "content": "{\"result\":\"Interaction removed: EGFR->EGF.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01XYFtJVBmJacLhtbTTMfNPC",
+    "name": "mcp__neko-agent__remove_interaction",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "node_A": "GRB2",
+      "node_B": "EGF"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01XYFtJVBmJacLhtbTTMfNPC",
+    "type": "tool_result",
+    "content": "{\"result\":\"Interaction removed: GRB2->EGF.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01LFG3sSnfhMKjNZWBTPF3FX",
+    "name": "mcp__neko-agent__remove_interaction",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "node_A": "MAPK1",
+      "node_B": "EGF"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01LFG3sSnfhMKjNZWBTPF3FX",
+    "type": "tool_result",
+    "content": "{\"result\":\"Interaction removed: MAPK1->EGF.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01W9fWR3rerbyDGfK7RqR1sz",
+    "name": "mcp__neko-agent__remove_interaction",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "node_A": "MAPK3",
+      "node_B": "EGF"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01W9fWR3rerbyDGfK7RqR1sz",
+    "type": "tool_result",
+    "content": "{\"result\":\"Interaction removed: MAPK3->EGF.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01Jk9zU4Wzbed17EgaEfu8c3",
+    "name": "mcp__neko-agent__remove_interaction",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "node_A": "STAT3",
+      "node_B": "ALK"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01Jk9zU4Wzbed17EgaEfu8c3",
+    "type": "tool_result",
+    "content": "{\"result\":\"Interaction removed: STAT3->ALK.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_014fhC5EC1KoNZu31xxn5co4",
+    "name": "mcp__neko-agent__status",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_012b26HuJR5MVgFGN1didvGk",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "stimulation"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01DAuis9fNZdZoP5pt6PudAH",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "inhibition"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01QqdzSxBvex3UCeDaAXTEET",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "effect": [
+        "undefined",
+        "bimodal"
+      ],
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01NXxXMQ3CPNtpg7h7du5iV1",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "nodes": [
+        "EML4"
+      ],
+      "node_scope": "incident",
+      "verbosity": "preview",
+      "format": "markdown"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01Xf1tG5DpBep3we5SuQek71",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "target": "ALK",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01AaAqBAZ9DyDzPqBgVURBaU",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "target": "EGF",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01SS5g1HZMd9LQTV7kuqaypB",
+    "name": "mcp__neko-agent__filter_interactions",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "target": "NRG1",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01UwwPAyGRtcR1ao1pHQeP38",
+    "name": "mcp__neko-agent__analyze_connectivity",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "verbosity": "preview",
+      "format": "json"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_014fhC5EC1KoNZu31xxn5co4",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"has_network\":true,\"node_count\":37,\"interaction_count\":252,\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_012b26HuJR5MVgFGN1didvGk",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":[\"stimulation\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":191,\"returned_count\":0,\"truncated\":true,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01DAuis9fNZdZoP5pt6PudAH",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":[\"inhibition\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":61,\"returned_count\":0,\"truncated\":true,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01QqdzSxBvex3UCeDaAXTEET",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":[\"undefined\",\"bimodal\"],\"source_filter\":null,\"target_filter\":null,\"node_filter\":null,\"node_scope\":null,\"total_match_count\":0,\"returned_count\":0,\"truncated\":false,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01AaAqBAZ9DyDzPqBgVURBaU",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":null,\"source_filter\":null,\"target_filter\":\"EGF\",\"node_filter\":null,\"node_scope\":null,\"total_match_count\":0,\"returned_count\":0,\"truncated\":false,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01SS5g1HZMd9LQTV7kuqaypB",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":null,\"source_filter\":null,\"target_filter\":\"NRG1\",\"node_filter\":null,\"node_scope\":null,\"total_match_count\":0,\"returned_count\":0,\"truncated\":false,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01UwwPAyGRtcR1ao1pHQeP38",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"total_node_count\":37,\"disconnected_count\":0,\"all_nodes_have_interactions\":true,\"disconnected_nodes\":[],\"component_count\":1,\"largest_component_size\":37,\"components\":[{\"component_id\":0,\"size\":37,\"average_degree\":13.62,\"nodes\":[{\"gene_symbol\":\"BCL2\",\"uniprot\":\"P10415\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"CASP3\",\"uniprot\":\"P42574\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PTEN\",\"uniprot\":\"P60484\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"SOS1\",\"uniprot\":\"Q07889\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"ERBB2\",\"uniprot\":\"P04626\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NRG1\",\"uniprot\":\"Q02297\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"KRAS\",\"uniprot\":\"P01116\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"RAF1\",\"uniprot\":\"P04049\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"BRAF\",\"uniprot\":\"P15056\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"CDKN1B\",\"uniprot\":\"P46527\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"JAK2\",\"uniprot\":\"O60674\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NRAS\",\"uniprot\":\"P01111\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"ERBB3\",\"uniprot\":\"P21860\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PLCG1\",\"uniprot\":\"P19174\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"ALK\",\"uniprot\":\"Q9UM73\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"EML4\",\"uniprot\":\"Q9HC35\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"HRAS\",\"uniprot\":\"P01112\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"EGF\",\"uniprot\":\"P01133\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PIK3CA\",\"uniprot\":\"P42336\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"RPS6KB1\",\"uniprot\":\"P23443\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"EGFR\",\"uniprot\":\"P00533\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"GRB2\",\"uniprot\":\"P62993\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"KIF11\",\"uniprot\":\"P52732\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NEK7\",\"uniprot\":\"Q8TDX7\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NEK9\",\"uniprot\":\"Q8TD19\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MCL1\",\"uniprot\":\"Q07820\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"AKT1\",\"uniprot\":\"P31749\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MAPK3\",\"uniprot\":\"P27361\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"BAD\",\"uniprot\":\"Q92934\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MAPK1\",\"uniprot\":\"P28482\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"HSP90AA1\",\"uniprot\":\"P07900\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MYC\",\"uniprot\":\"P01106\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"CCND1\",\"uniprot\":\"P24385\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"STAT3\",\"uniprot\":\"P40763\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MAP2K1\",\"uniprot\":\"Q02750\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MTOR\",\"uniprot\":\"P42345\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"BCL2L11\",\"uniprot\":\"O43521\",\"node_type\":\"NaN\"}]}]}"
+  },
+  {
+    "tool_use_id": "toolu_01NXxXMQ3CPNtpg7h7du5iV1",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"preview\",\"effect_filter\":null,\"source_filter\":null,\"target_filter\":null,\"node_filter\":[\"EML4\"],\"node_scope\":\"incident\",\"total_match_count\":2,\"returned_count\":2,\"truncated\":false,\"interactions\":[{\"source\":\"EML4\",\"target\":\"ALK\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"manual\",\"original\":{\"origin\":\"manual\",\"database_name\":null,\"effect\":\"stimulation\",\"references\":\"17625570;18593892;25740311;32300555;40875402;33976114;41556582\"},\"edits\":[{\"operation\":\"add\",\"origin\":\"manual\",\"state_id\":2,\"before_effect\":null,\"after_effect\":\"stimulation\",\"rationale\":\"EML4 coiled-coil oligomerisation drives constitutive kinase activation of the fused ALK moiety (one-polypeptide coupling, assumption A10). Provenance: manual-literature (researcher decision 18).\",\"evidence\":{\"summary\":\"Manual-literature edge per evidence report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md.\",\"pmids\":[\"17625570\",\"18593892\",\"25740311\",\"32300555\",\"40875402\",\"33976114\",\"41556582\"],\"citations\":[\"evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md\"]}}]}},{\"source\":\"HSP90AA1\",\"target\":\"EML4\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"manual\",\"original\":{\"origin\":\"manual\",\"database_name\":null,\"effect\":\"stimulation\",\"references\":\"24706829;22912387;11888936\"},\"edits\":[{\"operation\":\"add\",\"origin\":\"manual\",\"state_id\":2,\"before_effect\":null,\"after_effect\":\"stimulation\",\"rationale\":\"HSP90 stabilises the EML4-ALK fusion; dependence linked to the partial/truncated EML4 TAPE domain (hypothesis H2); routed through EML4 by researcher decision 18. Provenance: manual-literature.\",\"evidence\":{\"summary\":\"Manual-literature edge per evidence report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md.\",\"pmids\":[\"24706829\",\"22912387\",\"11888936\"],\"citations\":[\"evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md\"]}}]}}],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_01Xf1tG5DpBep3we5SuQek71",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"verbosity\":\"summary\",\"effect_filter\":null,\"source_filter\":null,\"target_filter\":\"ALK\",\"node_filter\":null,\"node_scope\":null,\"total_match_count\":1,\"returned_count\":0,\"truncated\":true,\"interactions\":[],\"network_id\":\"83ebb101-d410-4c48-b70c-2440f800a23f\",\"state_id\":11,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01SfUJTD3kTfWZqm9WS4Fz3T",
+    "name": "mcp__neko-agent__export_network",
+    "input": {
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "format": "sif",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01SfUJTD3kTfWZqm9WS4Fz3T",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"format\":\"sif\",\"file\":{\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"name\":\"Network.sif\",\"path\":\"/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.sif\",\"suffix\":\".sif\",\"media_type\":\"text/tab-separated-values\",\"size_bytes\":236880},\"renamed_nodes\":[],\"duplicate_rules_removed\":[],\"curation_file\":{\"session_id\":\"a04af94a-5f64-4857-913d-6d4ca69d2626\",\"name\":\"Network.b81d79ec068c4546ba463a4d0c1a10ea.history.json\",\"path\":\"/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.b81d79ec068c4546ba463a4d0c1a10ea.history.json\",\"suffix\":\".json\",\"media_type\":\"application/json\",\"size_bytes\":3684136}}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01PEWyr2N6rTPpwZKJnHrNQb",
+    "name": "Glob",
+    "input": {
+      "pattern": "*",
+      "path": "/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01PEWyr2N6rTPpwZKJnHrNQb",
+    "type": "tool_result",
+    "content": "/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/session_meta.json\n/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.sif\n/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.sif.neko.json\n/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.b81d79ec068c4546ba463a4d0c1a10ea.history.json\n/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.sif.lineage.json"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01SQ6M1CuKdtUWDAetqHh2cQ",
+    "name": "Write",
+    "input": {
+      "file_path": "/home/cyoko/agentic_system_for_modelling/runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/report.md",
+      "content": "# network-curator report: CANDIDATE topology curation (decisions 11, 14-18)\n\n- NeKo session: a04af94a-5f64-4857-913d-6d4ca69d2626\n- Label: \"CANDIDATE topology curation of 37-seed max_len=1 base (decisions 15-18)\"\n- network_id: 83ebb101-d410-4c48-b70c-2440f800a23f\n- Database: OmniPath\n- Stage: topology (CANDIDATE, not approved)\n- Instruction source: orchestrator bounded invocation citing researcher decisions 11, 14, 15, 16, 17, 18 (DECISIONS.md, 2026-11-11)\n- Status: completed; every check matched exactly. No failures.\n\n## Effective inference policies (create_network, passed explicitly)\n\ndatabase=omnipath, only_signed=false, consensus=true, max_len=1, path_policy=one_shortest,\nreuse_policy=discovered_paths, verbosity=summary. No connection, bridging or node-adding tool was run after construction.\n\n## State lineage\n\n| State | Operation | Nodes | Edges |\n|---|---|---|---|\n| 1 | create_network (seed build, 37 genes) | 37 | 326 |\n| 2 | edit_interactions add x2 (manual-literature, decision 18) | 37 | 328 |\n| 3 | edit_interactions set_effect x13 (inhibition) | 37 | 328 |\n| 4 | edit_interactions set_effect x11 (stimulation) | 37 | 328 |\n| 5 | remove_undefined_interactions (66 removed) | 37 | 262 |\n| 6 | remove_bimodal_interactions (5 removed) | 37 | 257 |\n| 7-11 | remove_interaction x5 (EGFR->EGF, GRB2->EGF, MAPK1->EGF, MAPK3->EGF, STAT3->ALK) | 37 | 252 (final, state 11) |\n\nStates 7-10 were not read individually; status after the 5th removal returned state_id 11 (5 removals from state 6).\n\n## Step 1 checks (build state 1)\n- analyze_gene_set: requested 37, resolved 37, missing [] (none); 326 internal edges, 0 boundary edges, 1 component of 37.\n- 37 nodes, 326 edges; stimulation 183, inhibition 48, undefined 73, bimodal 22. MATCH.\n\n## Step 2 result (state 1 -> 2)\n- add EML4 (Q9HC35) -> ALK (Q9UM73), stimulation, origin manual; PMIDs 17625570, 18593892, 25740311, 32300555, 40875402, 33976114, 41556582; citation evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md\n- add HSP90AA1 (P07900) -> EML4 (Q9HC35), stimulation, origin manual; PMIDs 24706829, 22912387, 11888936; citation evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md\n- unchanged_count 0. History URI: neko://session/a04af94a-5f64-4857-913d-6d4ca69d2626/history/83ebb101-d410-4c48-b70c-2440f800a23f/2\n\n## Step 3 results\nPre-check at state 2: all 24 listed edges existed with the stated database effect (17 bimodal, 7 undefined).\nRationale on every edit: \"literature-derived sign from dedicated edge review\"; evidence summary names the report path; citations = report path; PMIDs exactly as instructed.\n\nCall 1 (state 2 -> 3), 13 edits, unchanged_count 0, all before->after as instructed:\nAKT1->BAD, AKT1->CDKN1B, AKT1->RAF1, BAD->BCL2, MAPK1->EGFR, MAPK1->MAP2K1, MAPK1->RAF1, MAPK1->SOS1, MAPK3->EGFR, MAPK3->RAF1, MAPK3->SOS1, RAF1->BAD (bimodal -> inhibition); BRAF->BAD (undefined -> inhibition).\nURI: neko://session/a04af94a-5f64-4857-913d-6d4ca69d2626/history/83ebb101-d410-4c48-b70c-2440f800a23f/3\n\nCall 2 (state 3 -> 4), 11 edits, unchanged_count 0:\nAKT1->MYC, HSP90AA1->AKT1, MAPK1->BCL2, MAPK3->BCL2, PIK3CA->AKT1 (bimodal -> stimulation); ALK->GRB2, BRAF->RAF1, EGFR->JAK2, ERBB2->STAT3, HSP90AA1->EGFR, HSP90AA1->ERBB2 (undefined -> stimulation).\nURI: neko://session/a04af94a-5f64-4857-913d-6d4ca69d2626/history/83ebb101-d410-4c48-b70c-2440f800a23f/4\n\n## Step 4 checks and results\n- At state 4: undefined = 66, bimodal = 5; the full listed set compared edge by edge with the 71-edge removal list: EXACT MATCH (no extra, no missing).\n- The 5 signed edges existed as stimulation at state 4: EGFR->EGF, GRB2->EGF, MAPK1->EGF, MAPK3->EGF, STAT3->ALK.\n- remove_undefined_interactions: \"Removed 66 undefined interactions from the network.\" (state 5, 262 edges)\n- remove_bimodal_interactions: \"Removed 5 bimodal interactions from the network.\" (state 6, 257 edges)\n- remove_interaction x5: each returned \"Interaction removed: <A>-><B>.\" (final state 11, 252 edges)\n\n## Step 5 final checks (state 11)\n- 37 nodes, 252 edges. MATCH.\n- stimulation 191, inhibition 61, undefined+bimodal 0. MATCH.\n- EML4 incident edges exactly 2: HSP90AA1 stimulation EML4; EML4 stimulation ALK. MATCH.\n- ALK incoming edges: 1 (EML4). MATCH.\n- EGF incoming: 0; NRG1 incoming: 0. MATCH.\n- analyze_connectivity: component_count 1 (size 37), disconnected/isolated nodes 0, all_nodes_have_interactions true, average degree 13.62.\n\n## Exports (server paths; not yet captured into repository)\n- FINAL SIF: /home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.sif (236880 bytes)\n- curation_file (history companion): /home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.b81d79ec068c4546ba463a4d0c1a10ea.history.json (3684136 bytes)\n- Sidecars present: Network.sif.neko.json, Network.sif.lineage.json, session_meta.json (same directory)\n- renamed_nodes: []; duplicate_rules_removed: []\n\n## Not performed\n- No BNET export, no typed handoff, no handoff bundle (topology not approved; pending researcher sign-off).\n- No nodes added, no connection/bridging tools, no edits beyond those listed.\n\n## Warnings\nNone returned by the server.\n\n## Literature evidence queue\nNo new items generated in this invocation; all edges edited were pre-reviewed per the cited evidence reports.\n"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "content": "<tool_use_error>Subagents should return findings as text, not write report files. Include this content in your final response instead.</tool_use_error>",
+    "is_error": true,
+    "tool_use_id": "toolu_01SQ6M1CuKdtUWDAetqHh2cQ"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01C2Dpg8vGYyHUuMJcTbKqyT",
+    "name": "SubagentHandback",
+    "input": {
+      "message": "## NeKo CANDIDATE topology curation: done, every check matched exactly\n\nEvery step ran as specified with no server warnings or failures. The network was not exported to BNET and no typed handoff or bundle was made. That export still needs topology approval.\n\nGuarded Write rejected the immutable report at `runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/report.md` with: \"Subagents should return findings as text, not write report files.\" Nothing was written there. The full report is this message.\n\n**Identifiers**\n- Full session ID: a04af94a-5f64-4857-913d-6d4ca69d2626\n- Session label: \"CANDIDATE topology curation of 37-seed max_len=1 base (decisions 15-18)\"\n- network_id: 83ebb101-d410-4c48-b70c-2440f800a23f (OmniPath)\n- State IDs:\n  - After the build: 1\n  - After the Step 2 add: 2\n  - After the Step 3 call 1: 3\n  - After the Step 3 call 2: 4\n  - After `remove_undefined_interactions`: 5\n  - After `remove_bimodal_interactions`: 6\n  - Final, after the 5 single removals: 11. I did not read states 7\u201310 individually; `status` returned 11 after the 5th removal.\n\n**Policies used** (passed explicitly to `create_network`): database=omnipath, only_signed=false, consensus=true, max_len=1, path_policy=one_shortest, reuse_policy=discovered_paths, verbosity=summary. I ran no connection, bridging or node-adding tools.\n\n### Step 1: build (state 1)\n- `analyze_gene_set`: 37 requested, 37 resolved, missing none. 326 internal edges, 0 boundary edges, 1 component of 37.\n- 37 nodes and 326 edges: stimulation 183, inhibition 48, undefined 73, bimodal 22. **Matches.**\n\n### Step 2: one `edit_interactions` add call (state 1 \u2192 2)\n- `unchanged_count` 0. History URI: `neko://session/a04af94a-5f64-4857-913d-6d4ca69d2626/history/83ebb101-d410-4c48-b70c-2440f800a23f/2`\n- EML4 (Q9HC35) \u2192 ALK (Q9UM73), stimulation, origin manual.\n  - PMIDs: 17625570, 18593892, 25740311, 32300555, 40875402, 33976114, 41556582\n  - Citation: `evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md`\n- HSP90AA1 (P07900) \u2192 EML4 (Q9HC35), stimulation, origin manual.\n  - PMIDs: 24706829, 22912387, 11888936\n  - Citation: `evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md`\n- Both rationales were recorded exactly as given, with \"Provenance: manual-literature\" appended.\n\n### Step 3: two `set_effect` calls (status re-read before each)\n- Pre-check at state 2: all 24 edges existed with the stated database effect (17 bimodal, 7 undefined).\n- Every edit records the rationale \"literature-derived sign from dedicated edge review\", the exact PMIDs you gave, and the report path as both citation and summary reference.\n- **Call 1** (state 2 \u2192 3): 13 edits, `unchanged_count` 0. URI ends `/3`.\n  - Bimodal \u2192 inhibition: AKT1\u2192BAD, AKT1\u2192CDKN1B, AKT1\u2192RAF1, BAD\u2192BCL2, MAPK1\u2192EGFR, MAPK1\u2192MAP2K1, MAPK1\u2192RAF1, MAPK1\u2192SOS1, MAPK3\u2192EGFR, MAPK3\u2192RAF1, MAPK3\u2192SOS1, RAF1\u2192BAD\n  - Undefined \u2192 inhibition: BRAF\u2192BAD\n- **Call 2** (state 3 \u2192 4): 11 edits, `unchanged_count` 0. URI ends `/4`.\n  - Bimodal \u2192 stimulation: AKT1\u2192MYC, HSP90AA1\u2192AKT1, MAPK1\u2192BCL2, MAPK3\u2192BCL2, PIK3CA\u2192AKT1\n  - Undefined \u2192 stimulation: ALK\u2192GRB2, BRAF\u2192RAF1, EGFR\u2192JAK2, ERBB2\u2192STAT3, HSP90AA1\u2192EGFR, HSP90AA1\u2192ERBB2\n- The server's canonical endpoints are UniProt IDs, and the returned before/after effects match the instruction.\n\n### Step 4: removals\n- **Verification at state 4:** 66 undefined and 5 bimodal edges. I compared the full listing edge by edge with the 71-edge list: exact match, nothing extra or missing.\n- The 5 signed edges existed as stimulation: EGFR\u2192EGF, GRB2\u2192EGF, MAPK1\u2192EGF, MAPK3\u2192EGF, STAT3\u2192ALK.\n- `remove_undefined_interactions`: \"Removed 66 undefined interactions from the network.\" (state 5, 262 edges)\n- `remove_bimodal_interactions`: \"Removed 5 bimodal interactions from the network.\" (state 6, 257 edges)\n- `remove_interaction` returned \"Interaction removed: EGFR->EGF.\", then the same for GRB2->EGF, MAPK1->EGF, MAPK3->EGF and STAT3->ALK.\n\n### Step 5: final checks (state 11)\n| Check | Result |\n|---|---|\n| Nodes / edges | 37 / 252 |\n| Stimulation / inhibition | 191 / 61 |\n| Undefined / bimodal | 0 / 0 |\n| EML4 edges | exactly [HSP90AA1 stimulation EML4] and [EML4 stimulation ALK] |\n| ALK incoming edges | 1 (EML4) |\n| EGF incoming / NRG1 incoming | 0 / 0 |\n| `analyze_connectivity` | 1 component of 37 nodes, 0 isolated nodes, all nodes have interactions, average degree 13.62 |\n\nAll match.\n\n### Final SIF export\nThese are server paths and have not been captured into the repository yet:\n- Final SIF (236880 bytes): `/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.sif`\n- `curation_file` history companion (3684136 bytes): `/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.b81d79ec068c4546ba463a4d0c1a10ea.history.json`\n- Sidecars in the same directory: `Network.sif.neko.json`, `Network.sif.lineage.json`, `session_meta.json`\n- The export reported `renamed_nodes` [] and `duplicate_rules_removed` [].\n\n### Other items\n- **Topology changes:** only those listed above, all under this invocation's explicit instruction (decisions 11 and 14\u201318).\n- **Workflow recommendations not acted on:** none.\n- **`clarification_required`:** none.\n- **Literature queue:** no new items; every edited edge already has the evidence report you cited.\n\n**Next decision:** capture and hash the final SIF with its history companion and sidecars. Then send the candidate topology at state 11 for independent review and researcher approval. The BNET export and MaBoSS handoff need explicit sign-off for this exact session and state."
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01C2Dpg8vGYyHUuMJcTbKqyT",
+    "type": "tool_result",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"message\":\"Report delivered to your caller.\"}"
+      }
+    ]
+  }
+]

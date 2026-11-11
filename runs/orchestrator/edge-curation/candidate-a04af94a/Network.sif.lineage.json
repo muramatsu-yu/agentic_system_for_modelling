@@ -1,0 +1,28 @@
+{
+  "schema_name": "mcp-biomodelling-source-lineage",
+  "schema_version": "2.1",
+  "created_at": "2026-11-11T04:57:15.519963Z",
+  "artifact": {
+    "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+    "name": "Network.sif",
+    "path": "/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.sif",
+    "suffix": ".sif",
+    "media_type": "text/tab-separated-values",
+    "size_bytes": 236880,
+    "server": "NeKo",
+    "role": "neko_sif",
+    "sha256": "df9222cab994b1e877ca9608365e9f3acbd91705503d75b4bb2e84228ac01afc"
+  },
+  "imports": [],
+  "curation_file": {
+    "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+    "name": "Network.b81d79ec068c4546ba463a4d0c1a10ea.history.json",
+    "path": "/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/a04af94a-5f64-4857-913d-6d4ca69d2626/Network.b81d79ec068c4546ba463a4d0c1a10ea.history.json",
+    "suffix": ".json",
+    "media_type": "application/json",
+    "size_bytes": 3684136,
+    "server": "NeKo",
+    "role": "neko_history",
+    "sha256": "4588288e325d5001a0b60d458102616c15444988d9ae22fb2ca57835fca3f965"
+  }
+}

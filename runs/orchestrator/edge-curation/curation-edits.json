@@ -1,0 +1,851 @@
+{
+ "add": [
+  {
+   "op": "add",
+   "source": "EML4",
+   "target": "ALK",
+   "effect": "stimulation",
+   "pmids": [
+    "17625570",
+    "18593892",
+    "25740311",
+    "32300555",
+    "40875402",
+    "33976114",
+    "41556582"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md"
+  },
+  {
+   "op": "add",
+   "source": "HSP90AA1",
+   "target": "EML4",
+   "effect": "stimulation",
+   "pmids": [
+    "24706829",
+    "22912387",
+    "11888936"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md"
+  }
+ ],
+ "set_effect": [
+  {
+   "op": "set_effect",
+   "source": "AKT1",
+   "target": "BAD",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "9346240",
+    "9381178",
+    "9651683",
+    "10383455"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__BAD.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "AKT1",
+   "target": "CDKN1B",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "12042314",
+    "12244301",
+    "12244302",
+    "12244303",
+    "12851486"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__CDKN1B.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "AKT1",
+   "target": "RAF1",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "10576742",
+    "10576741",
+    "12048182",
+    "11971957"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__RAF1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "BAD",
+   "target": "BCL2",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "8929531",
+    "9305851",
+    "9388232",
+    "15694340",
+    "7834748",
+    "11483855",
+    "10611223"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BAD__BCL2.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "BRAF",
+   "target": "BAD",
+   "db_effect": "undefined",
+   "effect": "inhibition",
+   "pmids": [
+    "21317286",
+    "14678993",
+    "12566304",
+    "15121878"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__BAD.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK1",
+   "target": "EGFR",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "1651322",
+    "1939237",
+    "23822636",
+    "36184515",
+    "33096081",
+    "38598298",
+    "27531070",
+    "19687304",
+    "2115882",
+    "7688742"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__EGFR.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK1",
+   "target": "MAP2K1",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "14993270",
+    "10567369",
+    "17254543",
+    "17928366",
+    "8226933"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__MAP2K1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK1",
+   "target": "RAF1",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "15664191",
+    "16407412",
+    "19933846"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__RAF1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK1",
+   "target": "SOS1",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "8816480",
+    "8626428",
+    "7739560",
+    "7478566"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__SOS1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK3",
+   "target": "EGFR",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "1651322",
+    "1939237",
+    "27531070",
+    "23822636",
+    "36184515",
+    "33096081",
+    "38598298",
+    "19687304",
+    "2115882",
+    "7688742"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__EGFR.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK3",
+   "target": "RAF1",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "15664191",
+    "16407412",
+    "19933846"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__RAF1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK3",
+   "target": "SOS1",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "7478566",
+    "8816480",
+    "7739560",
+    "8626428"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__SOS1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "RAF1",
+   "target": "BAD",
+   "db_effect": "bimodal",
+   "effect": "inhibition",
+   "pmids": [
+    "15849194",
+    "8929532",
+    "17535812"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RAF1__BAD.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "AKT1",
+   "target": "MYC",
+   "db_effect": "bimodal",
+   "effect": "stimulation",
+   "pmids": [
+    "36476848",
+    "35468223",
+    "34832894",
+    "36674871",
+    "38282581"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__MYC.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "ALK",
+   "target": "GRB2",
+   "db_effect": "undefined",
+   "effect": "stimulation",
+   "pmids": [
+    "20554525",
+    "33848463",
+    "39488530"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ALK__GRB2.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "BRAF",
+   "target": "RAF1",
+   "db_effect": "undefined",
+   "effect": "stimulation",
+   "pmids": [
+    "16364920",
+    "15035987",
+    "20141835",
+    "22510884",
+    "11325826"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__RAF1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "EGFR",
+   "target": "JAK2",
+   "db_effect": "undefined",
+   "effect": "stimulation",
+   "pmids": [
+    "10358079",
+    "15284024",
+    "16788692",
+    "9363897",
+    "23838182"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/EGFR__JAK2.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "ERBB2",
+   "target": "STAT3",
+   "db_effect": "undefined",
+   "effect": "stimulation",
+   "pmids": [
+    "11940572",
+    "19372587",
+    "20876300"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ERBB2__STAT3.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "HSP90AA1",
+   "target": "AKT1",
+   "db_effect": "bimodal",
+   "effect": "stimulation",
+   "pmids": [
+    "12176997",
+    "10995457",
+    "12586360"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__AKT1.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "HSP90AA1",
+   "target": "EGFR",
+   "db_effect": "undefined",
+   "effect": "stimulation",
+   "pmids": [
+    "16024644",
+    "18199556",
+    "16849543",
+    "12471035",
+    "24952482",
+    "11071886"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__EGFR.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "HSP90AA1",
+   "target": "ERBB2",
+   "db_effect": "undefined",
+   "effect": "stimulation",
+   "pmids": [
+    "11071886",
+    "12006493",
+    "16144943",
+    "18655187",
+    "17239458",
+    "21503962",
+    "15632176",
+    "20558745"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__ERBB2.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK1",
+   "target": "BCL2",
+   "db_effect": "bimodal",
+   "effect": "stimulation",
+   "pmids": [
+    "10677502",
+    "10669763",
+    "23272207",
+    "25826088",
+    "11323415",
+    "15225643"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__BCL2.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK3",
+   "target": "BCL2",
+   "db_effect": "bimodal",
+   "effect": "stimulation",
+   "pmids": [
+    "10677502",
+    "10669763",
+    "11323415",
+    "25826088",
+    "15225643"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__BCL2.md"
+  },
+  {
+   "op": "set_effect",
+   "source": "PIK3CA",
+   "target": "AKT1",
+   "db_effect": "bimodal",
+   "effect": "stimulation",
+   "pmids": [
+    "16787925",
+    "19117013",
+    "21041639",
+    "34130229"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__AKT1.md"
+  }
+ ],
+ "remove": [
+  {
+   "source": "AKT1",
+   "target": "BCL2",
+   "db_effect": "bimodal",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "AKT1",
+   "target": "EGFR",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "AKT1",
+   "target": "PLCG1",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "ALK",
+   "target": "HSP90AA1",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "BAD",
+   "target": "AKT1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "BRAF",
+   "target": "EGFR",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "BRAF",
+   "target": "HRAS",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "CCND1",
+   "target": "AKT1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "EGF",
+   "target": "AKT1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "EGF",
+   "target": "BAD",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "EGF",
+   "target": "EML4",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "EGF",
+   "target": "ERBB3",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "EGF",
+   "target": "RAF1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "EGFR",
+   "target": "BCL2",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "EGFR",
+   "target": "CDKN1B",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "EGFR",
+   "target": "EGF",
+   "db_effect": "stimulation",
+   "reason": "d16-ligand-regulation"
+  },
+  {
+   "source": "EGFR",
+   "target": "HSP90AA1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-B-reverse-of-reviewed-pair"
+  },
+  {
+   "source": "EGFR",
+   "target": "MCL1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "EGFR",
+   "target": "NRG1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-B-reverse-of-reviewed-pair"
+  },
+  {
+   "source": "ERBB2",
+   "target": "EGF",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "ERBB2",
+   "target": "HSP90AA1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-B-reverse-of-reviewed-pair"
+  },
+  {
+   "source": "ERBB2",
+   "target": "NRG1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "ERBB3",
+   "target": "EGF",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-B-reverse-of-reviewed-pair"
+  },
+  {
+   "source": "ERBB3",
+   "target": "MYC",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "ERBB3",
+   "target": "NRG1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "GRB2",
+   "target": "EGF",
+   "db_effect": "stimulation",
+   "reason": "d16-ligand-regulation"
+  },
+  {
+   "source": "GRB2",
+   "target": "RAF1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "HRAS",
+   "target": "MAPK3",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "HRAS",
+   "target": "STAT3",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "JAK2",
+   "target": "BRAF",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-U-unreferenced"
+  },
+  {
+   "source": "JAK2",
+   "target": "MAPK1",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "JAK2",
+   "target": "MAPK3",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "KRAS",
+   "target": "MYC",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "KRAS",
+   "target": "RPS6KB1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "KRAS",
+   "target": "STAT3",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MAP2K1",
+   "target": "BRAF",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "MAP2K1",
+   "target": "EGFR",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "MAP2K1",
+   "target": "HRAS",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MAP2K1",
+   "target": "JAK2",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MAP2K1",
+   "target": "MYC",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MAPK1",
+   "target": "AKT1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MAPK1",
+   "target": "EGF",
+   "db_effect": "stimulation",
+   "reason": "d16-ligand-regulation"
+  },
+  {
+   "source": "MAPK1",
+   "target": "ERBB2",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-U-unreferenced"
+  },
+  {
+   "source": "MAPK1",
+   "target": "HSP90AA1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MAPK1",
+   "target": "STAT3",
+   "db_effect": "bimodal",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "MAPK3",
+   "target": "EGF",
+   "db_effect": "stimulation",
+   "reason": "d16-ligand-regulation"
+  },
+  {
+   "source": "MAPK3",
+   "target": "ERBB2",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MAPK3",
+   "target": "MAPK1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "MAPK3",
+   "target": "STAT3",
+   "db_effect": "bimodal",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "MCL1",
+   "target": "BAD",
+   "db_effect": "bimodal",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "MCL1",
+   "target": "BCL2",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "MTOR",
+   "target": "CDKN1B",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MTOR",
+   "target": "MAPK1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MTOR",
+   "target": "MYC",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-U-unreferenced"
+  },
+  {
+   "source": "MTOR",
+   "target": "PTEN",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "MYC",
+   "target": "AKT1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "NEK7",
+   "target": "EML4",
+   "db_effect": "bimodal",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "NEK7",
+   "target": "NEK9",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "NEK7",
+   "target": "RPS6KB1",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "NRAS",
+   "target": "RPS6KB1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "NRG1",
+   "target": "AKT1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "NRG1",
+   "target": "EGFR",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "NRG1",
+   "target": "MYC",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "PLCG1",
+   "target": "STAT3",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "PTEN",
+   "target": "BAD",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-T-sparse-textmined-shortcut"
+  },
+  {
+   "source": "RAF1",
+   "target": "BCL2",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "RAF1",
+   "target": "BRAF",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "RAF1",
+   "target": "HRAS",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "RAF1",
+   "target": "HSP90AA1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "RAF1",
+   "target": "KRAS",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "RAF1",
+   "target": "MYC",
+   "db_effect": "undefined",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "RAF1",
+   "target": "NRAS",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "RPS6KB1",
+   "target": "MAPK1",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "STAT3",
+   "target": "ALK",
+   "db_effect": "stimulation",
+   "reason": "reviewed-not-supported"
+  },
+  {
+   "source": "STAT3",
+   "target": "EGFR",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  },
+  {
+   "source": "STAT3",
+   "target": "JAK2",
+   "db_effect": "undefined",
+   "reason": "d16-REMOVE-R-reverse-binding-duplicate"
+  }
+ ]
+}

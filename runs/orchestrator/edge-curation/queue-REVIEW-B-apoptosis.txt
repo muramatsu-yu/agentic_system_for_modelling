@@ -1,0 +1,10 @@
+- ["AKT1", "bimodal", "BAD"] linked PMIDs (96 total; curated-source first, up to 10 shown): 9346240, 9381178, 14737178, 16341064, 9651683, 10383455, 10230394, 10558990, 10611223, 10722653
+- ["AKT1", "bimodal", "BCL2"] linked PMIDs (10 total; curated-source first, up to 10 shown): 11882383, 12040186, 17680028, 18218901, 20028971, 20214616, 20398329, 21303971, 21506126, 22094462
+- ["BAD", "bimodal", "BCL2"] linked PMIDs (19 total; curated-source first, up to 10 shown): 15694340, 11483855, 11583631, 7834748, 9463381, 17145710, 9388232, 9305851, 8929531, 10611223
+- ["BRAF", "undefined", "BAD"] linked PMIDs (32 total; curated-source first, up to 10 shown): 10976111, 12566304, 14678993, 14729617, 15105836, 15121878, 15226424, 15695406, 15705582, 15972258
+- ["MAPK1", "bimodal", "BCL2"] linked PMIDs (11 total; curated-source first, up to 10 shown): 10669763, 10677502, 15225643, 11323415, 9115213, 9738012, 10567572, 12039864, 11337027, 21785723
+- ["MAPK3", "bimodal", "BCL2"] linked PMIDs (9 total; curated-source first, up to 10 shown): 10669763, 10677502, 11323415, 9115213, 9738012, 23272207, 25826088, 9735392, 21785723
+- ["MCL1", "bimodal", "BAD"] linked PMIDs (4 total; curated-source first, up to 10 shown): 10579309, 11571294, 10837489, 11483855
+- ["MCL1", "undefined", "BCL2"] linked PMIDs (3 total; curated-source first, up to 10 shown): 26589495, 21139567, 7937747
+- ["RAF1", "bimodal", "BAD"] linked PMIDs (28 total; curated-source first, up to 10 shown): 15849194, 17535812, 8929532, 10826997, 12107820, 12175651, 12444011, 12767520, 16931767, 19030972
+- ["RAF1", "undefined", "BCL2"] linked PMIDs (5 total; curated-source first, up to 10 shown): 12488548, 15849194, 8910675, 8929532, 9194558

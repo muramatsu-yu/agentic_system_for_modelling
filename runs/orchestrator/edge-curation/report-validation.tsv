@@ -1,0 +1,43 @@
+AKT1->CDKN1B	APPLY-REVIEWED	ok	supported	inhibition	high	proposed=?	direct=?	5d86268ddeec
+AKT1->MYC	APPLY-REVIEWED	ok	supported	activation	medium	proposed=?	direct=?	914a7d553191
+ALK->GRB2	APPLY-REVIEWED	ok	supported	activation	high	proposed=?	direct=?	27dd5c68961b
+PIK3CA->AKT1	APPLY-REVIEWED	ok	supported	activation	medium	proposed=?	direct=?	ac9d54fac53e
+AKT1->RAF1	REVIEW-A-mapk-feedback	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (AKT phosphorylation of RAF1 Ser259; a PKA study inde	20c0a3b6c3aa
+BRAF->RAF1	REVIEW-A-mapk-feedback	ok	supported	activation	high	proposed=activation	direct=direct (BRAF-CRAF heterodimer with 14-3-3-dependent transact	4fc7164c7e5f
+MAPK1->EGFR	REVIEW-A-mapk-feedback	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (ERK phosphorylation of EGFR Thr669; ERK1 and ERK2 ar	196f1078d662
+MAPK1->MAP2K1	REVIEW-A-mapk-feedback	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (ERK2 phosphorylation of MEK1 Thr292).	3b34ddb7af16
+MAPK1->RAF1	REVIEW-A-mapk-feedback	ok	context-dependent	inhibition	medium	proposed=inhibition	direct=direct (ERK phosphorylation of Raf-1 S/TP feedback sites); t	30e94ecd1f1e
+MAPK1->SOS1	REVIEW-A-mapk-feedback	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (ERK phosphorylation of the SOS1 C-terminal tail, red	92030c7247fa
+MAPK3->EGFR	REVIEW-A-mapk-feedback	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (ERK phosphorylation of EGFR Thr669; ERK1 and ERK2 no	c6a0d86b4f42
+MAPK3->RAF1	REVIEW-A-mapk-feedback	ok	context-dependent	inhibition	medium	proposed=inhibition	direct=direct (ERK phosphorylation of Raf-1 S/TP feedback sites); a	fe071d78adb6
+MAPK3->SOS1	REVIEW-A-mapk-feedback	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (ERK phosphorylation of the SOS1 C-terminal tail).	0483bdc95b23
+RAF1->BRAF	REVIEW-A-mapk-feedback	ok	insufficient evidence	binding	medium	proposed=none (remove edge)	direct=not established (binding only in this direction).	f44edbf40879
+AKT1->BAD	REVIEW-B-apoptosis	ok	supported	inhibition	high	proposed=inhibition	direct=direct (AKT phosphorylates BAD; Ser136 is the AKT-specific s	caeec458b496
+AKT1->BCL2	REVIEW-B-apoptosis	ok	insufficient evidence	unclear	medium	proposed=none (remove edge), unless the researcher wants a transcriptional AKT->BCL2 arm supported by a dedicated review	direct=no direct mechanism identified. AKT's functional effect on B	3a9e45eacae9
+BAD->BCL2	REVIEW-B-apoptosis	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (BH3-mediated heterodimerisation that sequesters or n	eea1e6361ee9
+BRAF->BAD	REVIEW-B-apoptosis	ok	supported	inhibition	medium	proposed=inhibition	direct=mainly indirect via MEK1/2 -> ERK1/2 -> RSK (canonical Ser75	8d4b53a43764
+MAPK1->BCL2	REVIEW-B-apoptosis	ok	context-dependent	activation	medium	proposed=activation, which dominates in growth-factor/oncogenic signalling in the sampled epithelial-cancer context (colorectal cancer, 25826088)	direct=direct (ERK phosphorylation of BCL2 at Ser70/Ser87/Thr74). C	a92e111680a4
+MAPK3->BCL2	REVIEW-B-apoptosis	ok	context-dependent	activation	medium	proposed=activation, which dominates in the sampled growth-factor and epithelial-cancer contexts	direct=direct (ERK1/2 phosphorylation of BCL2 at Ser70/Ser87/Thr74)	30195f3ef856
+MCL1->BAD	REVIEW-B-apoptosis	ok	contradicted	binding	medium	proposed=none (remove edge)	direct=no causal regulation identified; the record is a weak, conte	0eb567870f32
+MCL1->BCL2	REVIEW-B-apoptosis	ok	insufficient evidence	binding	medium	proposed=none (remove edge)	direct=no causal regulation identified; the record reflects a yeast	1b451accfc81
+RAF1->BAD	REVIEW-B-apoptosis	ok	supported	inhibition	medium	proposed=inhibition	direct=partly unresolved. 15849194 reports direct mitochondrial Raf	2429df99b10e
+RAF1->BCL2	REVIEW-B-apoptosis	ok	insufficient evidence	binding	medium	proposed=none (remove edge), because the functional effect is mediated by BAD and already represented by RAF1 -| BAD -| BCL2	direct=no direct RAF1 -> BCL2 regulation shown; the effect is indir	138691dec25c
+AKT1->EGFR	REVIEW-C-stat3-receptor	ok	insufficient evidence	binding	medium	proposed=none (remove edge)	direct=not established (no direct or indirect AKT1 -> EGFR mechanis	b1f7f16cebb1
+AKT1->PLCG1	REVIEW-C-stat3-receptor	ok	context-dependent	unclear	low	proposed=none (remove edge)	direct=direct (Akt phosphorylation of PLC-gamma1 Ser1248 after EGF-	2a6ba71f1740
+EGF->ERBB3	REVIEW-C-stat3-receptor	ok	contradicted	binding	medium	proposed=none (remove edge)	direct=indirect via EGFR (EGFR–ErbB3 heterodimer transphosphorylati	5371f4366e7d
+EGFR->JAK2	REVIEW-C-stat3-receptor	ok	supported	activation	low	proposed=activation	direct=indirect via SRC (A431); JAK2 recruitment into EGFR–STAT com	cd27c71d42f3
+ERBB2->STAT3	REVIEW-C-stat3-receptor	ok	supported	activation	high	proposed=activation	direct=indirect via SRC and JAK2 for STAT3 tyrosine activation (can	0560860f1a31
+JAK2->MAPK1	REVIEW-C-stat3-receptor	ok	context-dependent	unclear	low	proposed=none (remove edge)	direct=indirect only; via cytokine-receptor adaptors (GH: JAK2 -> E	ee452f0570b8
+JAK2->MAPK3	REVIEW-C-stat3-receptor	ok	context-dependent	unclear	low	proposed=none (remove edge)	direct=indirect only (GH: JAK2 -> EGFR -> GRB2 -> MAPK; PRL: JAK2 -	54d3d2dfa0ba
+MAPK1->STAT3	REVIEW-C-stat3-receptor	ok	context-dependent	unclear	medium	proposed=none (remove edge)	direct=direct (ERK phosphorylation of STAT3 Ser727 and Thr714; ERK2	3045bfb68c6d
+MAPK3->STAT3	REVIEW-C-stat3-receptor	ok	context-dependent	unclear	medium	proposed=none (remove edge)	direct=direct (ERK phosphorylation of STAT3 Ser727/Thr714), with in	ecd394183363
+NRG1->EGFR	REVIEW-C-stat3-receptor	ok	insufficient evidence	unclear	medium	proposed=none (remove edge)	direct=no direct ligand–receptor interaction; the only documented e	a7f0048cadb6
+RAF1->MYC	REVIEW-C-stat3-receptor	ok	insufficient evidence	binding	medium	proposed=none (remove edge)	direct=binding only (direct physical interaction); no direct causal	fbcd0263393a
+ALK->HSP90AA1	REVIEW-D-hsp90-fusion	ok	contradicted	binding	medium	proposed=none (remove edge)	direct=no causal ALK -> HSP90AA1 regulation identified. The interac	7092451ae966
+EGF->EML4	REVIEW-D-hsp90-fusion	ok	insufficient evidence	unclear	medium	proposed=none (remove edge)	direct=indirect via EGFR and unidentified downstream kinase(s), if 	4e762ce3f397
+HSP90AA1->AKT1	REVIEW-D-hsp90-fusion	ok	supported	activation	high	proposed=activation	direct=direct (client-chaperone binding with CDC37). HSP90 also sta	8a71ddc6f83d
+HSP90AA1->EGFR	REVIEW-D-hsp90-fusion	ok	context-dependent	activation	medium	proposed=activation (permissive stabilisation)	direct=direct client-chaperone binding for nascent and mutant EGFR.	98621a7a6563
+HSP90AA1->ERBB2	REVIEW-D-hsp90-fusion	ok	supported	activation	high	proposed=activation	direct=direct (client-chaperone binding to the ERBB2 kinase domain)	5ed758b0cb50
+NEK7->EML4	REVIEW-D-hsp90-fusion	ok	supported	inhibition	medium	proposed=inhibition	direct=direct (kinase-substrate phosphorylation of EML4 S144/S146).	35f9fc29efde
+NEK7->RPS6KB1	REVIEW-D-hsp90-fusion	ok	context-dependent	activation	low	proposed=activation, if the edge is retained	direct=direct phosphorylation of the S6K hydrophobic motif in vitro	745b0f207023
+STAT3->ALK	REVIEW-D-hsp90-fusion	ok	insufficient evidence	unclear	medium	proposed=none (remove edge)	direct=no direct or indirect STAT3 -> EML4-ALK regulation identifie	3461ffda23dd

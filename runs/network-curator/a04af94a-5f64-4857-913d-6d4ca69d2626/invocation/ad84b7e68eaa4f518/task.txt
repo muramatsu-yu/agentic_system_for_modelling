@@ -1,0 +1,256 @@
+Bounded NeKo topology-curation task, EML4-ALK V1 Boolean model (stage: topology). Authorized by researcher decisions 11, 14, 15, 16, 17 and 18 in DECISIONS.md (2026-11-11). Produce a curated CANDIDATE network and SIF exports for review. Do NOT export BNET, any typed handoff, or a handoff bundle; topology is not yet approved. Do not add nodes, run connection/bridging tools, or make any edit not listed here. If any step fails or any check does not match exactly, stop immediately, export the current SIF, and return blocked with the exact error and the state_id.
+
+STEP 1 - Fresh build (must reproduce the base build of exploratory session 025c0396-58db-4c89-9821-144a5b7d5880 exactly).
+create_session with label "CANDIDATE topology curation of 37-seed max_len=1 base (decisions 15-18)". Then create_network with exactly:
+list_of_initial_genes = ["EML4", "ALK", "HSP90AA1", "GRB2", "SOS1", "KRAS", "HRAS", "NRAS", "RAF1", "BRAF", "MAP2K1", "MAPK1", "MAPK3", "PIK3CA", "PTEN", "AKT1", "MTOR", "RPS6KB1", "JAK2", "STAT3", "PLCG1", "NEK9", "NEK7", "KIF11", "EGFR", "ERBB2", "ERBB3", "EGF", "NRG1", "BCL2L11", "BAD", "BCL2", "MCL1", "CASP3", "CCND1", "MYC", "CDKN1B"]
+database="omnipath", only_signed=false, consensus=true, max_len=1, path_policy="one_shortest", reuse_policy="discovered_paths", verbosity="summary".
+Run analyze_gene_set on the same 37 genes: missing must be none. Check via status/list_genes_and_interactions: exactly 37 nodes and 326 edges with effect counts stimulation 183, inhibition 48, undefined 73, bimodal 22. Record network_id and state_id. Do not export yet (exports reuse one path; the build state is preserved in session history).
+
+STEP 2 - Two manual-literature edges (researcher-approved, decision 18), applied with ONE edit_interactions call (operation add; pass expected_network_id/expected_state_id from status). These come BEFORE any removal so that EML4 never becomes edgeless. Provenance: manual-literature. Use exactly these PMIDs; never add or complete a PMID.
+- add [EML4, stimulation, ALK]; rationale: EML4 coiled-coil oligomerisation drives constitutive kinase activation of the fused ALK moiety (one-polypeptide coupling, assumption A10). Evidence report: evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__ALK.md; supporting PMIDs: 17625570, 18593892, 25740311, 32300555, 40875402, 33976114, 41556582
+- add [HSP90AA1, stimulation, EML4]; rationale: HSP90 stabilises the EML4-ALK fusion; dependence linked to the partial/truncated EML4 TAPE domain (hypothesis H2); routed through EML4 by researcher decision 18. Evidence report: evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/HSP90AA1__EML4.md; supporting PMIDs: 24706829, 22912387, 11888936
+
+STEP 3 - Literature-derived sign assignments on existing database edges (decisions 15-17), with edit_interactions set_effect in batches of at most 20 (two calls), re-reading network_id/state_id from status before each call. For each, record the rationale "literature-derived sign from dedicated edge review" plus the report path and these exact supporting PMIDs. Each listed edge must already exist with the stated database effect; if not, stop.
+- set_effect [AKT1, bimodal -> inhibition, BAD]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__BAD.md; PMIDs 9346240, 9381178, 9651683, 10383455
+- set_effect [AKT1, bimodal -> inhibition, CDKN1B]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__CDKN1B.md; PMIDs 12042314, 12244301, 12244302, 12244303, 12851486
+- set_effect [AKT1, bimodal -> inhibition, RAF1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__RAF1.md; PMIDs 10576742, 10576741, 12048182, 11971957
+- set_effect [BAD, bimodal -> inhibition, BCL2]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BAD__BCL2.md; PMIDs 8929531, 9305851, 9388232, 15694340, 7834748, 11483855, 10611223
+- set_effect [BRAF, undefined -> inhibition, BAD]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__BAD.md; PMIDs 21317286, 14678993, 12566304, 15121878
+- set_effect [MAPK1, bimodal -> inhibition, EGFR]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__EGFR.md; PMIDs 1651322, 1939237, 23822636, 36184515, 33096081, 38598298, 27531070, 19687304, 2115882, 7688742
+- set_effect [MAPK1, bimodal -> inhibition, MAP2K1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__MAP2K1.md; PMIDs 14993270, 10567369, 17254543, 17928366, 8226933
+- set_effect [MAPK1, bimodal -> inhibition, RAF1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__RAF1.md; PMIDs 15664191, 16407412, 19933846
+- set_effect [MAPK1, bimodal -> inhibition, SOS1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__SOS1.md; PMIDs 8816480, 8626428, 7739560, 7478566
+- set_effect [MAPK3, bimodal -> inhibition, EGFR]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__EGFR.md; PMIDs 1651322, 1939237, 27531070, 23822636, 36184515, 33096081, 38598298, 19687304, 2115882, 7688742
+- set_effect [MAPK3, bimodal -> inhibition, RAF1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__RAF1.md; PMIDs 15664191, 16407412, 19933846
+- set_effect [MAPK3, bimodal -> inhibition, SOS1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__SOS1.md; PMIDs 7478566, 8816480, 7739560, 8626428
+- set_effect [RAF1, bimodal -> inhibition, BAD]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RAF1__BAD.md; PMIDs 15849194, 8929532, 17535812
+- set_effect [AKT1, bimodal -> stimulation, MYC]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__MYC.md; PMIDs 36476848, 35468223, 34832894, 36674871, 38282581
+- set_effect [ALK, undefined -> stimulation, GRB2]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ALK__GRB2.md; PMIDs 20554525, 33848463, 39488530
+- set_effect [BRAF, undefined -> stimulation, RAF1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BRAF__RAF1.md; PMIDs 16364920, 15035987, 20141835, 22510884, 11325826
+- set_effect [EGFR, undefined -> stimulation, JAK2]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/EGFR__JAK2.md; PMIDs 10358079, 15284024, 16788692, 9363897, 23838182
+- set_effect [ERBB2, undefined -> stimulation, STAT3]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ERBB2__STAT3.md; PMIDs 11940572, 19372587, 20876300
+- set_effect [HSP90AA1, bimodal -> stimulation, AKT1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__AKT1.md; PMIDs 12176997, 10995457, 12586360
+- set_effect [HSP90AA1, undefined -> stimulation, EGFR]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__EGFR.md; PMIDs 16024644, 18199556, 16849543, 12471035, 24952482, 11071886
+- set_effect [HSP90AA1, undefined -> stimulation, ERBB2]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__ERBB2.md; PMIDs 11071886, 12006493, 16144943, 18655187, 17239458, 21503962, 15632176, 20558745
+- set_effect [MAPK1, bimodal -> stimulation, BCL2]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__BCL2.md; PMIDs 10677502, 10669763, 23272207, 25826088, 11323415, 15225643
+- set_effect [MAPK3, bimodal -> stimulation, BCL2]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__BCL2.md; PMIDs 10677502, 10669763, 11323415, 25826088, 15225643
+- set_effect [PIK3CA, bimodal -> stimulation, AKT1]; report evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__AKT1.md; PMIDs 16787925, 19117013, 21041639, 34130229
+
+STEP 4 - Removals (decisions 16-18). After step 3 the network must contain exactly 71 sign-ambiguous edges (66 undefined, 5 bimodal) and they must be exactly the 71 listed below. Verify this set exactly with list_genes_and_interactions. If it matches exactly, you may remove them with remove_undefined_interactions and then remove_bimodal_interactions; if anything differs, do not use the bulk tools: stop and report. Then remove the 5 listed signed edges individually with remove_interaction. Reasons are recorded per edge in runs/orchestrator/edge-curation/disposition.tsv (you do not need to read it).
+Sign-ambiguous edges to remove (71):
+[AKT1, bimodal, BCL2]; [AKT1, undefined, EGFR]; [AKT1, undefined, PLCG1]; [ALK, undefined, HSP90AA1]; [BAD, undefined, AKT1]; [BRAF, undefined, EGFR]; [BRAF, undefined, HRAS]; [CCND1, undefined, AKT1]; [EGF, undefined, AKT1]; [EGF, undefined, BAD]; [EGF, undefined, EML4]; [EGF, undefined, ERBB3]; [EGF, undefined, RAF1]; [EGFR, undefined, BCL2]; [EGFR, undefined, CDKN1B]; [EGFR, undefined, HSP90AA1]; [EGFR, undefined, MCL1]; [EGFR, undefined, NRG1]; [ERBB2, undefined, EGF]; [ERBB2, undefined, HSP90AA1]; [ERBB2, undefined, NRG1]; [ERBB3, undefined, EGF]; [ERBB3, undefined, MYC]; [ERBB3, undefined, NRG1]; [GRB2, undefined, RAF1]; [HRAS, undefined, MAPK3]; [HRAS, undefined, STAT3]; [JAK2, undefined, BRAF]; [JAK2, undefined, MAPK1]; [JAK2, undefined, MAPK3]; [KRAS, undefined, MYC]; [KRAS, undefined, RPS6KB1]; [KRAS, undefined, STAT3]; [MAP2K1, undefined, BRAF]; [MAP2K1, undefined, EGFR]; [MAP2K1, undefined, HRAS]; [MAP2K1, undefined, JAK2]; [MAP2K1, undefined, MYC]; [MAPK1, undefined, AKT1]; [MAPK1, undefined, ERBB2]; [MAPK1, undefined, HSP90AA1]; [MAPK1, bimodal, STAT3]; [MAPK3, undefined, ERBB2]; [MAPK3, undefined, MAPK1]; [MAPK3, bimodal, STAT3]; [MCL1, bimodal, BAD]; [MCL1, undefined, BCL2]; [MTOR, undefined, CDKN1B]; [MTOR, undefined, MAPK1]; [MTOR, undefined, MYC]; [MTOR, undefined, PTEN]; [MYC, undefined, AKT1]; [NEK7, bimodal, EML4]; [NEK7, undefined, NEK9]; [NEK7, undefined, RPS6KB1]; [NRAS, undefined, RPS6KB1]; [NRG1, undefined, AKT1]; [NRG1, undefined, EGFR]; [NRG1, undefined, MYC]; [PLCG1, undefined, STAT3]; [PTEN, undefined, BAD]; [RAF1, undefined, BCL2]; [RAF1, undefined, BRAF]; [RAF1, undefined, HRAS]; [RAF1, undefined, HSP90AA1]; [RAF1, undefined, KRAS]; [RAF1, undefined, MYC]; [RAF1, undefined, NRAS]; [RPS6KB1, undefined, MAPK1]; [STAT3, undefined, EGFR]; [STAT3, undefined, JAK2]
+Signed edges to remove individually (5; ligand-regulation edges into EGF under decision 16 and STAT3->ALK reviewed as unsupported):
+[EGFR, stimulation, EGF]; [GRB2, stimulation, EGF]; [MAPK1, stimulation, EGF]; [MAPK3, stimulation, EGF]; [STAT3, stimulation, ALK]
+
+STEP 5 - Final checks: exactly 37 nodes and 252 edges; effect counts stimulation 191, inhibition 61, undefined 0, bimodal 0; EML4 edges exactly [HSP90AA1 stimulation EML4] and [EML4 stimulation ALK]; ALK has exactly one incoming edge (EML4); EGF and NRG1 have no incoming edges; run analyze_connectivity and report components and isolated nodes. Then export_network format="sif" (FINAL export).
+
+Return (concise; summary verbosity throughout): full session ID; network_id; state_id after build, after each edit call and final; FINAL SIF export path (and any sidecar lineage/history/neko.json paths written alongside); all check results with counts; any warnings or failures verbatim. Do not interpret the biology.
+
+
+<command-message>neko-workflow</command-message>
+<command-name>neko-workflow</command-name>
+<skill-format>true</skill-format>
+
+Base directory for this skill: /home/cyoko/agentic_system_for_modelling/.claude/skills/neko-workflow
+
+# NeKo Signalling Network Workflow
+
+Operational snapshot for `mcp-biomodelling-servers` 2.5.2. Tool names and
+parameters were checked against the live 2.5.2 schemas (released package with
+NeKo `nekomata` 1.10.3). Behaviour the schemas do not describe follows the 2.5.x
+server documentation. Recheck this skill when the server package is upgraded.
+
+NeKo builds and curates molecular signalling networks (OmniPath and similar
+databases). It's a complete tool on its own — most tasks end at network
+construction, curation, and inspection or export. If the task continues into
+Boolean-model simulation, `export_neko_handoff` hands off to
+`maboss-workflow`; that step is optional, not a requirement.
+
+## Recommended execution order
+
+1. **Initialize:** `create_session()` → `set_default_params(max_len=2,
+   path_policy='one_shortest', reuse_policy='discovered_paths',
+   only_signed=True, consensus=True)`. Always create a session before
+   creating a network; pass `session_id` explicitly with multiple networks.
+2. **Build:** `create_network([...list_of_initial_genes...], database='omnipath')`
+   or `create_network(sif_file=...)` with the path the orchestrator names.
+   Seeds missing from the database are dropped without appearing in the
+   tool result; check coverage with `analyze_gene_set(genes=[...])` and
+   report every requested gene that is absent.
+3. **Curate (only as the invocation authorizes):** bimodal edges block BNET
+   export. Resolving one to a sign is `edit_interactions(operation='set_effect')`
+   under manual-literature authorization (section below);
+   `remove_bimodal_interactions()` deletes every bimodal edge with its
+   references and can disconnect the network. Then
+   `remove_undefined_interactions()`. Without authorization, report the
+   bimodal and undefined edges instead.
+4. **Audit connectivity:** `analyze_connectivity()` — isolated (0-edge) nodes
+   + full connected-component partition, in one call.
+   - Disconnected → `preview_connection_impact()` → apply a connection tool
+     (see cost guide below).
+   - Validating a requested gene set (not general connectivity) →
+     `analyze_gene_set(genes=[...])` instead — separates connectivity from
+     the requested genes from connectivity added by intermediates.
+5. **Inspect history** after topology changes: `list_network_history(offset=0,
+   limit=25)` (pages of at most 100 states) → `compare_network_states(state_a,
+   state_b, limit=25)` → `navigate_network_history(action='checkout',
+   state_id=...)` only once the diff confirms it's the right state.
+6. **Inspect network:** `list_genes_and_interactions(verbosity='preview')`
+7. **Authorized interaction edits — only when explicitly requested:**
+   `status()` → `edit_interactions(...)`; see the section below.
+8. **Export:**
+   - `export_neko_handoff(biological_context=..., output_nodes=[...])` —
+     typed MaBoSS transfer, default choice. Records sanitized Boolean
+     nodes, declared outputs, package versions, history state, artifact
+     digests and a typed history companion (`curation_file`).
+   - `export_network(format='bnet')` — standalone BNET only, no provenance.
+     Fails unless the network is fully connected and has no bimodal
+     interactions; run `analyze_connectivity()` first. `format='sif'` has no
+     such requirement.
+   - `export_network(format='history')` — all retained snapshots, structured
+     explanations and branch relationships for reproducibility review. It is
+     not a handoff and approves nothing.
+
+## Tool categories
+
+- **Sessions:** `create_session`, `list_sessions`, `list_artifact_sessions` (sessions with files on disk, including past server runs), `set_default_session`, `status`, `reset_network`. `delete_session` and `clean_generated_files` exist on the server but are blocked for this specialist: deleting sessions or artifacts needs explicit researcher approval and is not done here
+- **Construction:** `create_network`, `add_nodes` (batch, optional cheap direct-neighbour autoconnect; reports refused and already-present nodes), `remove_gene`, `remove_interaction`
+- **Authorized curation:** `edit_interactions` (atomic `add` / `set_effect` batches between existing nodes)
+- **Connectivity diagnostics:** `analyze_connectivity` (isolated nodes + component partition), `analyze_gene_set` (requested-gene resolution, internal/boundary edges), `preview_connection_impact` (non-mutating scout)
+- **Connection strategies:** `connect_targeted_nodes`, `bridge_components`, `apply_global_connection` — see the [strategy reference](https://github.com/sysbio-curie/Neko/blob/development/docs_mkdocs/strategies/index.md)
+- **Inspection:** `list_genes_and_interactions`, `find_paths`, `get_references`, `filter_interactions`
+- **History:** `list_network_history`, `navigate_network_history`, `compare_network_states`, `set_network_history_limit`
+- **Export and handoff:** `export_network` (SIF/BNET/history), `list_bnet_files`, `export_neko_handoff`, `export_biomass_handoff`. `export_handoff_bundle` exists for hosts that sandbox each server; it is not used here (see Critical rules)
+
+## Authorized interaction edits (`edit_interactions`)
+
+Use only for edges the orchestrator explicitly names as researcher-authorized,
+literature-supported curation (provenance tag `manual-literature`; each edge has
+its own candidate report). The tool records the edit; it grants no approval.
+
+1. `status(session_id=...)` → note `network_id` and `state_id`.
+2. `edit_interactions(session_id=..., expected_network_id=...,
+   expected_state_id=..., edits=[...])` with 1–20 records:
+   `{"operation": "add" | "set_effect", "source", "target", "effect",
+   "rationale", "evidence": {"summary", "pmids": [...], "citations": [...]}}`.
+   `effect` is one of `stimulation`, `inhibition`, `bimodal`, `form complex`,
+   `undefined`.
+3. Take `rationale`, `summary`, PMIDs and citations from the authorization and
+   its evidence report without strengthening them. Never invent or "complete" a
+   PMID; an edge without one still needs a citation and stays manually curated.
+4. Both endpoints must already exist. The batch is atomic: a missing endpoint,
+   conflicting edge or stale `expected_*` identity fails the whole batch with no
+   partial edit. Do not add nodes or run connection tools to make an edit fit —
+   return that as a topology question.
+5. Report the returned canonical endpoints/effects, unchanged count, resulting
+   `state_id` and the history URI. Any earlier export or approval refers to the
+   older state; the edited topology needs fresh review and export.
+
+## Connection strategy cost guide
+
+Choose the cheapest strategy that could plausibly close the gap; escalate
+only if it fails. Costs assume seed/group sizes of a few dozen genes.
+
+| Tool | Strategy | Cardinality | Relative cost | Notes |
+|---|---|---|---|---|
+| `add_nodes` | `autoconnect=True` | new node(s) → existing network | Very low | Direct-neighbour edges only (maxlen=1); no multi-step search |
+| `connect_targeted_nodes` | `connect_to_upstream_nodes` | specific node(s) | Low, bounded by `max_len` (upstream depth, default 1) | Cascades upstream from given nodes only |
+| `connect_targeted_nodes` | `connect_subgroup` | one node list | Moderate, ~O(pairs) | Pairwise search within the group only |
+| `bridge_components` | — (`comp_a`, `comp_b`, `mode`) | group A ↔ group B | Moderate-high | Also silently runs `connect_subgroup` on every node outside A/B |
+| `apply_global_connection` | `connect_network_radially` | whole network | Moderate-high, bounded by `max_len` | Expands from existing seed nodes, not all pairs |
+| `apply_global_connection` | `connect_as_atopo` | whole network, output-anchored | High, open-ended | Runs radial/complete connection then loops upstream until fully connected — **not** bounded by `max_len` alone |
+| `apply_global_connection` | `complete_connection` | whole network | **Highest — O(N²) over every pair** | Usual cause of a blown-up network (e.g. `max_len=2`, 20+ seed genes → hundreds of edges) |
+
+**Large-network guard:** check `status()` before `complete_connection` or
+`connect_as_atopo`. Above ~50 nodes, prefer `connect_targeted_nodes` or
+`bridge_components`, or run `preview_connection_impact()` first.
+
+## Critical rules
+
+- **Session first:** `create_session` before `create_network`.
+- **Pass policies explicitly:** `create_network`, `connect_targeted_nodes`,
+  and `bridge_components` declare their own fixed defaults (`max_len` 2, 1,
+  and 2; `create_network` also defaults to `one_shortest` /
+  `discovered_paths`), so `set_default_params` may not reach them. Pass
+  `max_len` and the policy values on those calls.
+- **Scout before you shoot:** `preview_connection_impact()` before any
+  heavy connection tool — check against the cost guide above.
+- **Output names:** `export_neko_handoff` translates original NeKo names
+  to sanitized BNET names. Specify `output_nodes` explicitly — if
+  omitted, MaBoSS must select outputs itself before it can run.
+- **Token frugality:** use `verbosity='summary'` in iterative
+  inspection/edit loops.
+- **Files by path only:** pass SIF inputs as `sif_file`; never send file
+  content through `sif_text`, which would make the transcribed text the
+  recorded source. All specialists share this host's filesystem, so handoffs
+  travel by manifest path: do not call `export_handoff_bundle` (it returns
+  every referenced file inline). A missing file or manifest is a blocker to
+  report, not a reason to switch to a text or bundle route.
+
+## Troubleshooting
+
+- **Network exploded to hundreds of edges** → check `list_network_history()`
+  for `complete_connection`/`connect_as_atopo`; `navigate_network_history`
+  back to before that step and retry with a cheaper strategy.
+- **Disconnected, unclear why** → `analyze_connectivity()` for the
+  partition, then `analyze_gene_set()` on the originally requested genes.
+- **Comparing history states before reverting** → `compare_network_states()`
+  first; don't checkout blind.
+- **"Generated multiple BNET models"** → bimodal interactions remain (one
+  model per sign assignment, 2^n). The error lists them; connectivity is not
+  the cause. Report the listed edges as a topology question; resolve them
+  only as the orchestrator authorizes (set_effect with evidence, or removal).
+
+
+## NeKo-to-BioMASS export
+
+When ODE formulation and topology/evidence export are explicitly approved, route
+`export_biomass_handoff` through `network-curator`. Preserve references,
+biological context and stable edge IDs in the dedicated `neko-to-biomass` handoff.
+Follow `docs/ode-workflow.md`, including readiness and verified relocation capture.
+This branch does not require BNET or Boolean-specific connectivity criteria.
+Only the isolated ODE specialist receives BioMASS; the network specialist retains
+NeKo alone. Existing topology policies and conclusive-export gates still apply.
+
+## Semantics and caveats (backend 2.5.0)
+
+State all five consequential policies before construction/repair: path_policy,
+reuse_policy, max_len, only_signed, consensus. max_len limits the paths searched,
+not the final edge count. discovered_paths reuse can introduce connections among
+newly added nodes and grow the graph beyond a seed-only picture. Inspect connected
+components and evidence, preview connector impact, and compare history alternatives
+before any explicitly authorized repair; do not silently change policy to shrink it.
+
+`consensus` uses resource-specific sign flags. For SIGNOR they compare grouped
+sign-record totals; tied flags do not establish a sign and missing consensus
+fields resolve to undefined. It never implies multiple databases or higher
+confidence. A SIF import reports the imported topology separately from any
+explicit later construction and runs no connection completion; preserve the
+original identifiers/reference columns and inspect imported counts/history before
+assuming equivalence. Counts use the canonical node inventory, including
+label-only nodes.
+
+`find_paths` separates errors and warnings from paths, reports the requested
+length/direction scope and shows at most `max_paths` (default 20, maximum 100).
+No path within `maxlen` does not establish disconnected components. BNET export
+failures name the offending node IDs/rows: report them, never silently relabel
+complexes or other nodes. Relabelling changes topology provenance and needs
+explicit approval and renewed review/export.
+
+History states carry structured explanations (operation, effective policies,
+inclusion reason, manual evidence). Imported or pruned history reports its gaps;
+do not claim a complete history the server does not report. Resource identity is
+the database name recorded at construction (W2-D007); no database release,
+download time or dataset fingerprint is tracked.
+
+Capture approved exports with scripts/capture/record_neko_boolean_handoff.py or
+record_neko_ode_handoff.py. NeKo→MaBoSS handoffs are version 2.1 and NeKo→BioMASS
+2.0; both name a `curation_file` history companion that must stay with the
+manifest. Capture resource version/cache timestamp only if explicitly supplied;
+unknown metadata stays null, never inferred from the installed package version.
+See scripts/capture/README.md. An SIF review export is not conclusive BNET approval.
+
+
+<system-reminder>
+Your final report is delivered through SubagentHandback: when your work is complete, call SubagentHandback({message: <your full report>}). The call ends your run, so make it your last step. Only a SubagentHandback call reaches your caller as your result; plain text you write at the end is not delivered.
+</system-reminder>

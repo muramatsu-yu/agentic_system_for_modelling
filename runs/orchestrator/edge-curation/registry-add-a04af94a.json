@@ -1,0 +1,9 @@
+{
+  "Specialist": "network-curator",
+  "Session ID": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+  "Stage": "topology",
+  "Status": "active",
+  "Derived from": "—",
+  "Handoff": "pending",
+  "Artifacts": "Fresh build reproducing exploratory base 025c0396-58db-4c89-9821-144a5b7d5880 (37 seeds, max_len=1, decision-11 policies). CANDIDATE curated topology, not accepted. NeKo network 83ebb101-d410-4c48-b70c-2440f800a23f state 11 (37 nodes / 252 edges, 191 stimulation / 61 inhibition, 0 ambiguous, 1 component); edits per decisions 15-18 (2 manual-literature adds, 24 literature-derived set_effect, 76 removals). SIF sha256 df9222cab994b1e877ca9608365e9f3acbd91705503d75b4bb2e84228ac01afc, verified equal to the expected edge set; hashes runs/orchestrator/edge-curation/candidate-a04af94a/server-artifacts.sha256; invocation runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518; manual nodes not yet added; no BNET/handoff"
+}

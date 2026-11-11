@@ -14,17 +14,24 @@ branch** and will be built as separate models elsewhere. See MODEL_SPEC.md.
 
 ## Active stage
 
-`topology` — **construction strategy settled; no accepted topology; no active NeKo session.**
-Base = 37 MODEL_SPEC seeds, OmniPath, max_len=1, only_signed=False, consensus=True,
-one_shortest, discovered_paths (decisions 7, 9, 11); **no intermediate nodes** (decision 14,
-a deferral: PTPN11, SHC1, GSK3B, FOXO3 deferred); manual nodes `Condensate_assembly` and
-`MT_stabilization` to enter through an edited SIF copy with lineage (decisions 8, 12).
-Backend: mcp-biomodelling-servers 2.5.2 / nekomata 1.10.3 (release 1.0.3), base topology
-verified identical to 2.5.1. The earlier max_len=2 candidate `21c26abe-…` is superseded.
-Targeted review signed the critical edges (findings, **not yet applied**): ALK→GRB2
-stimulation, PIK3CA→AKT1 activation, AKT1⊣CDKN1B, AKT1→MYC, ALK⊣GSK3B (indirect).
+`topology` — **edge curation applied to a candidate; not reviewed, not approved.**
+Candidate NeKo session `a04af94a-5f64-4857-913d-6d4ca69d2626` (network
+`83ebb101-d410-4c48-b70c-2440f800a23f`, state 11): 37 seeds at max_len=1 with the
+decision-11 policies, then decisions 15-18 applied: 2 manual-literature edges
+(HSP90AA1→EML4, EML4→ALK), 24 literature-derived signs, 76 removals. Result 37 nodes,
+252 edges (191 stimulation / 61 inhibition), 0 sign-ambiguous, one component; SIF
+verified equal to the expected edge set. No intermediate nodes (decision 14 deferral).
+Manual nodes `Condensate_assembly` and `MT_stabilization` not yet added (decisions 8, 12).
+Backend: mcp-biomodelling-servers 2.5.2 / nekomata 1.10.3. Record:
+`runs/orchestrator/edge-curation/SUMMARY.md`.
 
 ## Completed work
+
+- 2026-11-11: Edge curation of the 37-seed base. Isolation guard `passed: true`. 39 new
+  edge reports + 4 candidate reports (PubMed, abstract-level mostly), all footers valid;
+  decisions 15 (delegated routine curation), 16 (removal and ligand-input policy),
+  17 (six core feedbacks applied; NEK7 edges removed), 18 (HSP90AA1→EML4 + EML4→ALK;
+  MYC→EML4 deferred). Applied in candidate session a04af94a-… (see Active stage).
 
 - 2026-10-27: Read-only MCP isolation guard run, `passed: true`, no modelling tools
   visible to the orchestrator. `live_inventory_verified: false` (a static check
@@ -52,6 +59,7 @@ stimulation, PIK3CA→AKT1 activation, AKT1⊣CDKN1B, AKT1→MYC, ALK⊣GSK3B (i
 | Specialist | Session ID | Stage | Status | Derived from | Handoff | Artifacts |
 |---|---|---|---|---|---|---|
 | network-curator | 21c26abe-b315-45e0-b6ad-7c1c1018bfe6 | topology | superseded | — | pending | Candidate under researcher review, not accepted. NeKo network 5cccb421-7d82-4f76-8cb8-1656d5b27ed9 state 1 (gene-only, 118 nodes/2193 edges); manual nodes refused; invocation runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb; review record runs/orchestrator/topology-dispatch-02/review.md |
+| network-curator | a04af94a-5f64-4857-913d-6d4ca69d2626 | topology | active | — | pending | Fresh build reproducing exploratory base 025c0396-58db-4c89-9821-144a5b7d5880 (37 seeds, max_len=1, decision-11 policies). CANDIDATE curated topology, not accepted. NeKo network 83ebb101-d410-4c48-b70c-2440f800a23f state 11 (37 nodes / 252 edges, 191 stimulation / 61 inhibition, 0 ambiguous, 1 component); edits per decisions 15-18 (2 manual-literature adds, 24 literature-derived set_effect, 76 removals). SIF sha256 df9222cab994b1e877ca9608365e9f3acbd91705503d75b4bb2e84228ac01afc, verified equal to the expected edge set; hashes runs/orchestrator/edge-curation/candidate-a04af94a/server-artifacts.sha256; invocation runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518; manual nodes not yet added; no BNET/handoff |
 
 ## Current artifacts and handoffs
 
@@ -138,22 +146,20 @@ _(none)_
 
 ## Next action
 
-**Next (new chat): begin topology edge curation.** In order:
-1. Re-run `python3 scripts/check_isolation.py` and confirm the orchestrator has no modelling tools.
-2. Build the candidate in a fresh NeKo session: 37 seeds at max_len=1 with the decision-11 policies;
-   check coverage with `analyze_gene_set` (2.5.2 drops missing seeds silently). Run NeKo
-   dispatches one at a time (parallel curators share one server) and re-record invocations if
-   the stop hook races. NeKo sessions do not survive a dispatch: continue later work by SIF
-   import with `parent_manifest`/`derived_from`.
-3. Manual nodes: write candidate evidence reports for each manual node and edge, then an edited
-   SIF copy with CHANGES.md (decision 12); researcher approval before inclusion.
-4. Curation scope still to be confirmed by the researcher: the important-reactions subset
-   (decision 5), the incoming ALK edges W1-W4 (A9), and application of the reviewed signs via
-   `edit_interactions set_effect`. BNET export is refused while bimodal edges remain.
-Key records: `runs/orchestrator/intermediate-shortlist/SUMMARY.md`,
-`runs/orchestrator/exploration/SUMMARY.md`.
+**Topology stage, continuing on candidate `a04af94a-5f64-4857-913d-6d4ca69d2626`:**
+1. Manual nodes (decisions 8, 12): define their edges with the researcher (e.g.
+   EML4→Condensate_assembly→GRB2/SOS1; MT_stabilization→NEK9 with V1 OFF per H3; possible
+   NEK7⊣MT_stabilization), write one candidate report per edge, then an edited copy of
+   the candidate SIF with CHANGES.md, imported with parent_manifest/derived_from.
+2. Researcher decisions still open: ALK_TKI representation (not a gene); whether to audit
+   the 231 database-signed edges (implausible records seen, e.g. MAP2K1→RAF1, NRG1→MAP2K1).
+3. Then validate-stage (scientific review + reproducibility audit), researcher approval
+   of the exact session/state, and only then BNET/handoff export.
+Deferred candidates: nodes PTPN11, SHC1, GSK3B, FOXO3 (d14); edge MYC→EML4 (d18).
 
 ### Earlier next-action notes (historical, superseded)
+
+**2026-11-11 (before edge curation):** re-run isolation guard; build the 37-seed max_len=1 candidate in a fresh NeKo session; manual-node reports and edited SIF; confirm curation scope (important-reactions subset, incoming ALK edges W1-W4, application of reviewed signs). Executed or superseded by decisions 15-18.
 
 **2026-11-11:** upstream release 1.0.3 merged (`e7aa1db`, after checkpoint `bf9e59d`); managed environment `.setup/environment-mcp-2.5.2-neko-1.10.3` (mcp-biomodelling-servers 2.5.2, nekomata 1.10.3) installed by setup and wired into the five agent definitions; old 2.5.1 environment kept. Isolation guard and `setup --check` pass. 2.5.2 re-check of the shortlist: base topology identical, candidate counts unchanged, no report regenerated (`runs/orchestrator/intermediate-shortlist/SUMMARY.md`). Still awaiting researcher node selection.
 

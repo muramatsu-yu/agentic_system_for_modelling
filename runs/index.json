@@ -315,7 +315,52 @@
         "cache_timestamp": null,
         "source": "unavailable; backend did not supply resource metadata"
       }
+    },
+    {
+      "record_type": "capture",
+      "capture_path": "runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518",
+      "specialist": "network-curator",
+      "session_id": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+      "artifacts": [
+        {
+          "path": "runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518/final_report.md",
+          "sha256": "8d0eca49be9c0c7c44d8b259a95bb1f89170baa1c7dde933212054152170c2c1"
+        },
+        {
+          "path": "runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518/invocation.json",
+          "sha256": "606d8bce374b63d089b0af9f05229bf2844dd1f1cf2f13b7c8cd401f3f13a680"
+        },
+        {
+          "path": "runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518/task.txt",
+          "sha256": "8f3bb54e1dca68ccc24768ee1ed6d2e61b72beddcfcebfbdabb47c311b34f51b"
+        },
+        {
+          "path": "runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518/tool_calls.json",
+          "sha256": "34fa4511bd797a9ad941c8f62f08a910ba8fd701c13199d60d443613600b23b2"
+        },
+        {
+          "path": "runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518/transcript.jsonl",
+          "sha256": "4d2e50d8ea92508ffcc3fb630595a7d46a0ffd55de912737861991322e1b96a3"
+        }
+      ],
+      "recorded_at": "2026-11-11T04:58:42.816020+00:00",
+      "usage": {
+        "input_tokens": 52,
+        "output_tokens": 23565,
+        "cache_creation_input_tokens": 102151,
+        "cache_read_input_tokens": 1785510,
+        "tool_calls": 43,
+        "wall_time_seconds": 268.24,
+        "cost_usd": null,
+        "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+      },
+      "resource": {
+        "name": null,
+        "version": null,
+        "cache_timestamp": null,
+        "source": "unavailable; backend did not supply resource metadata"
+      }
     }
   ],
-  "updated": "2026-11-11T01:33:25.581199+00:00"
+  "updated": "2026-11-11T04:58:42.816828+00:00"
 }

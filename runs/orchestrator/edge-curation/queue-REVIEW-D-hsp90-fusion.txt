@@ -1,0 +1,7 @@
+- ["ALK", "undefined", "HSP90AA1"] linked PMIDs (0 total; curated-source first, up to 10 shown): none
+- ["EGF", "undefined", "EML4"] linked PMIDs (1 total; curated-source first, up to 10 shown): 17081983
+- ["HSP90AA1", "bimodal", "AKT1"] linked PMIDs (11 total; curated-source first, up to 10 shown): 18266962, 16189514, 12176997, 15843522, 10995457, 12586360, 19356729, 22504172, 25714412, 32707033
+- ["HSP90AA1", "undefined", "EGFR"] linked PMIDs (12 total; curated-source first, up to 10 shown): 12006493, 12471035, 16024644, 16849543, 18199556, 20029029, 23956138, 24189400, 24658140, 25402006
+- ["HSP90AA1", "undefined", "ERBB2"] linked PMIDs (17 total; curated-source first, up to 10 shown): 11071886, 12006493, 15632176, 16144943, 17239458, 18655187, 20159553, 20558745, 21503962, 22315411
+- ["NEK7", "bimodal", "EML4"] linked PMIDs (1 total; curated-source first, up to 10 shown): 31409757
+- ["NEK7", "undefined", "RPS6KB1"] linked PMIDs (1 total; curated-source first, up to 10 shown): 25093993

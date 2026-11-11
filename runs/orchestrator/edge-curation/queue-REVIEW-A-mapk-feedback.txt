@@ -1,0 +1,10 @@
+- ["AKT1", "bimodal", "RAF1"] linked PMIDs (24 total; curated-source first, up to 10 shown): 10576741, 16854453, 22798428, 10576742, 10618391, 12048182, 16189514, 19197339, 11971957, 11997508
+- ["BRAF", "undefined", "RAF1"] linked PMIDs (16 total; curated-source first, up to 10 shown): 1971006, 25155755, 11325826, 15035987, 16364920, 16803888, 20130576, 20141835, 22169110, 22510884
+- ["MAPK1", "bimodal", "EGFR"] linked PMIDs (12 total; curated-source first, up to 10 shown): 1651322, 12556561, 1939237, 15302935, 15901825, 1651323, 17081983, 17192257, 2115882, 2543683
+- ["MAPK1", "bimodal", "MAP2K1"] linked PMIDs (30 total; curated-source first, up to 10 shown): 10567369, 14993270, 17255949, 8670897, 12594221, 8157000, 9351825, 11823456, 17254543, 17928366
+- ["MAPK1", "bimodal", "RAF1"] linked PMIDs (27 total; curated-source first, up to 10 shown): 15664191, 9922370, 11409918, 15849194, 18988627, 23180781, 23331499, 18775330, 8226933, 8388392
+- ["MAPK1", "bimodal", "SOS1"] linked PMIDs (5 total; curated-source first, up to 10 shown): 10197981, 8816480, 23331499, 9922370, 8626428
+- ["MAPK3", "bimodal", "EGFR"] linked PMIDs (15 total; curated-source first, up to 10 shown): 1651322, 16785992, 1939237, 2115882, 2543683, 27531070, 34086370, 15302935, 15901825, 1651323
+- ["MAPK3", "bimodal", "RAF1"] linked PMIDs (10 total; curated-source first, up to 10 shown): 15664191, 16407412, 9922370, 18988627, 23331499, 9446616, 18691976, 14654779, 19541618, 19933846
+- ["MAPK3", "bimodal", "SOS1"] linked PMIDs (7 total; curated-source first, up to 10 shown): 7478566, 8816480, 23331499, 29145629, 7739560, 9922370, 17570479
+- ["RAF1", "undefined", "BRAF"] linked PMIDs (17 total; curated-source first, up to 10 shown): 1971006, 16093354, 11325826, 15035987, 16364920, 16803888, 20130576, 20141835, 22169110, 22510884

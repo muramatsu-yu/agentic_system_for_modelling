@@ -1,0 +1,24 @@
+Bounded edge-review task (topology edge curation, EML4-ALK V1 Boolean model).
+
+neko_session_id: 025c0396-58db-4c89-9821-144a5b7d5880  (max_len=1 base build of the 37 MODEL_SPEC seeds, OmniPath, consensus=True; the base topology for curation)
+
+Biological context: human; generic ALK-positive lung adenocarcinoma (NSCLC) cell driven by the EML4-ALK variant 1 fusion; asynchronous Boolean model with readouts for proliferation, apoptosis, ERK/AKT/STAT3 survival signalling and EMT/migration; perturbations ALK TKI, EGF, heregulin (NRG1). Generic (non-NSCLC) mechanistic evidence is acceptable for canonical signalling edges, but record the context of every source.
+
+Purpose: each edge below is sign-ambiguous in OmniPath ("undefined" = no sign, "bimodal" = conflicting sign records). For each edge decide, separately: (1) existence of a causal regulation IN THE STATED DIRECTION source -> target (not just physical binding); (2) sign (activation / inhibition); (3) directness (direct vs via intermediates; name the intermediates if known); (4) context. If the database record reflects only binding, the reverse direction, or a co-mention, say so explicitly and use verdict "contradicted" or "insufficient evidence" as appropriate with interaction_type "binding" or "unclear". If evidence for the sign genuinely conflicts or is context-dependent, use "context-dependent" and explain which sign dominates in growth-factor/oncogenic signalling in epithelial cancer cells, if the abstracts allow.
+
+Retrieval rules: start from the linked PMIDs given (they come from the OmniPath record; where an edge has more than 10, the 10 listed are a curated-source-first sample, and you should state in the report that the review is a sample of N linked references). Fetch metadata in batches of at most 8. At most ONE search_articles call per edge, and only if the linked PMIDs do not resolve direction/sign. No web search. Abstract-level access must be stated as such; do not overstate. Do not infer from titles. Do not open any SIF or queue file; everything you need is inline.
+
+Output: one immutable report per edge at evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/{SOURCE}__{TARGET}.md (exact gene symbols as given), using your standard template and the required fenced yaml JSON footer. The footer "edge" field must be the literal triple given below, including the literal database effect ("undefined"/"bimodal"/"stimulation"), and neko_session_id must be the full ID above. supporting_pmids and excluded_pmids must be disjoint and match the Supporting/Excluded sections; a "supported" verdict requires at least one supporting PMID. In the Evidence summary state explicitly: "Proposed sign for the model: activation | inhibition | none (remove edge)" and "Directness: direct | indirect via ...". Do not overwrite any existing file; if a target path already exists, stop for that edge and report it. Read every report back after writing. Final answer: only the pointer lines plus any incomplete edges.
+
+Edges (literal [source, database_effect, target]):
+- ["AKT1", "undefined", "EGFR"] linked PMIDs (5 total; curated-source first, up to 10 shown): 18662999, 24658140, 25402006, 31980649, 35512704
+- ["AKT1", "undefined", "PLCG1"] linked PMIDs (2 total; curated-source first, up to 10 shown): 1370476, 16525023
+- ["EGF", "undefined", "ERBB3"] linked PMIDs (1 total; curated-source first, up to 10 shown): 12093292
+- ["EGFR", "undefined", "JAK2"] linked PMIDs (6 total; curated-source first, up to 10 shown): 16273093, 10358079, 10635327, 15284024, 23838182, 9363897
+- ["ERBB2", "undefined", "STAT3"] linked PMIDs (4 total; curated-source first, up to 10 shown): 16273093, 11940572, 19372587, 20876300
+- ["JAK2", "undefined", "MAPK1"] linked PMIDs (8 total; curated-source first, up to 10 shown): 11971971, 1378617, 15592455, 15935618, 15972258, 16094384, 16153436, 91184134
+- ["JAK2", "undefined", "MAPK3"] linked PMIDs (7 total; curated-source first, up to 10 shown): 11971971, 15466476, 16464493, 17081983, 7687743, 7867743, 8626767
+- ["MAPK1", "bimodal", "STAT3"] linked PMIDs (23 total; curated-source first, up to 10 shown): 9872331, 11780390, 12681450, 18448488, 10446219, 10521505, 11350938, 12576423, 12763138, 14551213
+- ["MAPK3", "bimodal", "STAT3"] linked PMIDs (25 total; curated-source first, up to 10 shown): 14551213, 19723038, 10417333, 10446219, 10521505, 11350938, 12576423, 12763138, 18988627, 23331499
+- ["NRG1", "undefined", "EGFR"] linked PMIDs (5 total; curated-source first, up to 10 shown): 24658140, 25402006, 30813222, 32251632, 7730382
+- ["RAF1", "undefined", "MYC"] linked PMIDs (1 total; curated-source first, up to 10 shown): 9315742
