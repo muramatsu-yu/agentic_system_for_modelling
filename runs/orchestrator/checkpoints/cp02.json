@@ -1,0 +1,4 @@
+{
+  "commit": "bf9e59df49f089a33f8e220ec627687834b1b378",
+  "summary": "Exploration under decision 10 done; max_len=1 base (d11); SIF manual-node route (d12); BNET temp deleted (d13); 19 candidate reports for intermediate-node shortlist; isolation restored. Taken before merging upstream release 1.0.3. No active MCP sessions in memory; candidate 21c26abe registered pending."
+}
