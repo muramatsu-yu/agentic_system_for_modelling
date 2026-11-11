@@ -1,0 +1,472 @@
+[
+  {
+    "type": "tool_use",
+    "id": "toolu_018qX7sgPfq8BmTXrPLA92kx",
+    "name": "ToolSearch",
+    "input": {
+      "query": "+neko-agent",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_018qX7sgPfq8BmTXrPLA92kx",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_gene_set"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_connectivity"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__edit_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_network_history"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__navigate_network_history"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__compare_network_states"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__set_network_history_limit"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__add_nodes"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_gene"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_interaction"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_neko_handoff"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_genes_and_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__find_paths"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__reset_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_bimodal_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_undefined_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_bnet_files"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__get_references"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__set_default_params"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__filter_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_sessions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_artifact_sessions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__set_default_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__status"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__preview_connection_impact"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__bridge_components"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__connect_targeted_nodes"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__apply_global_connection"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_biomass_handoff"
+      }
+    ]
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01KWrJQhChHeQqWqYw3QiZFK",
+    "name": "ToolSearch",
+    "input": {
+      "query": "plugin",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01KWrJQhChHeQqWqYw3QiZFK",
+    "content": "No matching deferred tools found"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01E87afdZEgDqhiRpVPMdwhU",
+    "name": "ToolSearch",
+    "input": {
+      "query": "maboss",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01E87afdZEgDqhiRpVPMdwhU",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_neko_handoff"
+      }
+    ]
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01YCFfkd5M2sYqVnm2y7eEjM",
+    "name": "ToolSearch",
+    "input": {
+      "query": "physicell",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01YCFfkd5M2sYqVnm2y7eEjM",
+    "content": "No matching deferred tools found"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01LeuKVKtPEwo6c4iX28rpBz",
+    "name": "ToolSearch",
+    "input": {
+      "query": "biomass",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01LeuKVKtPEwo6c4iX28rpBz",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_biomass_handoff"
+      }
+    ]
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_018qX7sgPfq8BmTXrPLA92kx",
+    "name": "ToolSearch",
+    "input": {
+      "query": "+neko-agent",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01KWrJQhChHeQqWqYw3QiZFK",
+    "name": "ToolSearch",
+    "input": {
+      "query": "plugin",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01E87afdZEgDqhiRpVPMdwhU",
+    "name": "ToolSearch",
+    "input": {
+      "query": "maboss",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01YCFfkd5M2sYqVnm2y7eEjM",
+    "name": "ToolSearch",
+    "input": {
+      "query": "physicell",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01LeuKVKtPEwo6c4iX28rpBz",
+    "name": "ToolSearch",
+    "input": {
+      "query": "biomass",
+      "max_results": 50
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_018qX7sgPfq8BmTXrPLA92kx",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_gene_set"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_connectivity"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__edit_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_network_history"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__navigate_network_history"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__compare_network_states"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__set_network_history_limit"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__add_nodes"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_gene"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_interaction"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_neko_handoff"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_genes_and_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__find_paths"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__reset_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_bimodal_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__remove_undefined_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_bnet_files"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__get_references"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__set_default_params"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__filter_interactions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_sessions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__list_artifact_sessions"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__set_default_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__status"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__preview_connection_impact"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__bridge_components"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__connect_targeted_nodes"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__apply_global_connection"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_biomass_handoff"
+      }
+    ]
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01KWrJQhChHeQqWqYw3QiZFK",
+    "content": "No matching deferred tools found"
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01E87afdZEgDqhiRpVPMdwhU",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_neko_handoff"
+      }
+    ]
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01YCFfkd5M2sYqVnm2y7eEjM",
+    "content": "No matching deferred tools found"
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01LeuKVKtPEwo6c4iX28rpBz",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_biomass_handoff"
+      }
+    ]
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01N8jJkwJjc3Wt9HoJGueWVT",
+    "name": "mcp__neko-agent__list_sessions",
+    "input": {},
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01N8jJkwJjc3Wt9HoJGueWVT",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"count\":0,\"sessions\":[]}"
+  }
+]

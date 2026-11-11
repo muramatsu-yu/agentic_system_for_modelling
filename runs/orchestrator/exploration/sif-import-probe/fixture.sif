@@ -1,0 +1,6 @@
+EML4	stimulation	Condensate_assembly
+Condensate_assembly	stimulation	GRB2
+GRB2	stimulation	SOS1
+EML4	stimulation	MT_stabilization
+MT_stabilization	stimulation	NEK9
+NEK9	stimulation	NEK7

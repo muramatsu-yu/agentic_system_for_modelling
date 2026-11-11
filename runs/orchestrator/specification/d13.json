@@ -1,0 +1,7 @@
+{
+  "Decision": "Approval to delete only the generated output of the failed exploratory BNET export: the directory ~/.cache/mcp-biomodelling/artifacts/NeKo/3cb89b43-c808-4a8c-9bac-2918a5a026bd/.neko-bnet-uz2mkrwo/ (about 101,351 BNET variants plus sidecars, 28 GB). The session's SIF, lineage, source-import, history and session metadata files are kept. No MCP session is deleted.",
+  "Alternatives considered": "Keep the directory.",
+  "Rationale": "Researcher direction on 2026-11-10. The directory is a byproduct of an aborted exploratory export that enumerated bimodal-edge sign combinations; it has no scientific use and occupies 28 GB.",
+  "Evidence": "runs/orchestrator/exploration/SUMMARY.md, infrastructure finding 3.",
+  "Approved by": "researcher"
+}

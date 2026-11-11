@@ -1,0 +1,9 @@
+{
+  "Specialist": "network-curator",
+  "Session ID": "21c26abe-b315-45e0-b6ad-7c1c1018bfe6",
+  "Stage": "topology",
+  "Status": "active",
+  "Derived from": "—",
+  "Handoff": "pending",
+  "Artifacts": "Candidate under researcher review, not accepted. NeKo network 5cccb421-7d82-4f76-8cb8-1656d5b27ed9 state 1 (gene-only, 118 nodes/2193 edges); manual nodes refused; invocation runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb; review record runs/orchestrator/topology-dispatch-02/review.md"
+}

@@ -1,0 +1,276 @@
+{
+  "schema_version": 1,
+  "runs": [
+    {
+      "record_type": "capture",
+      "capture_path": "runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb",
+      "specialist": "network-curator",
+      "session_id": "21c26abe-b315-45e0-b6ad-7c1c1018bfe6",
+      "artifacts": [
+        {
+          "path": "runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb/final_report.md",
+          "sha256": "18368f1b30a92e692b21aa2c5d0d61b43635f3affb4c84d079d63d9dfbd33705"
+        },
+        {
+          "path": "runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb/invocation.json",
+          "sha256": "78dadb71324d136ee2d29f6463cae9473218e42f97ffee629358d826f14ae2eb"
+        },
+        {
+          "path": "runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb/task.txt",
+          "sha256": "44ee1902e2f0664d8681d6e7a143290be5a9eaa90f0b47174365bb69e10a2ccb"
+        },
+        {
+          "path": "runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb/tool_calls.json",
+          "sha256": "b312d50edfaef0c7d197367535e9ab7987e7eb63249e3fb505564fa797d1ba16"
+        },
+        {
+          "path": "runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb/transcript.jsonl",
+          "sha256": "6bb7cf182e2031d821c3b5946e251a0f511404996c57eaf7d9faa44294b6f74b"
+        }
+      ],
+      "recorded_at": "2026-10-28T05:21:44.245172+00:00",
+      "usage": {
+        "input_tokens": 42,
+        "output_tokens": 46335,
+        "cache_creation_input_tokens": 149509,
+        "cache_read_input_tokens": 1796615,
+        "tool_calls": 38,
+        "wall_time_seconds": 565.915,
+        "cost_usd": null,
+        "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+      },
+      "resource": {
+        "name": null,
+        "version": null,
+        "cache_timestamp": null,
+        "source": "unavailable; backend did not supply resource metadata"
+      }
+    },
+    {
+      "record_type": "capture",
+      "capture_path": "runs/network-curator/ae722f24-8866-49b8-8fc3-22b7512e208c/invocation/a5ba8aeff9eb6ec2c",
+      "specialist": "network-curator",
+      "session_id": "ae722f24-8866-49b8-8fc3-22b7512e208c",
+      "artifacts": [
+        {
+          "path": "runs/network-curator/ae722f24-8866-49b8-8fc3-22b7512e208c/invocation/a5ba8aeff9eb6ec2c/final_report.md",
+          "sha256": "d87520d2dfe920c9c8bb05dba68172a99a14c7fae75a3a95f4dc1f52d62b8043"
+        },
+        {
+          "path": "runs/network-curator/ae722f24-8866-49b8-8fc3-22b7512e208c/invocation/a5ba8aeff9eb6ec2c/invocation.json",
+          "sha256": "36fb7c2f9493424066734373f084a6a1a59f4d5cdaa784b45fd37610824970b4"
+        },
+        {
+          "path": "runs/network-curator/ae722f24-8866-49b8-8fc3-22b7512e208c/invocation/a5ba8aeff9eb6ec2c/task.txt",
+          "sha256": "4ebc8bd430da89b61999f9e0a2d0100cd50e78591b232c1b951a345a005af5bd"
+        },
+        {
+          "path": "runs/network-curator/ae722f24-8866-49b8-8fc3-22b7512e208c/invocation/a5ba8aeff9eb6ec2c/tool_calls.json",
+          "sha256": "e7770b6e83bd2169393ad78fb94161ceeb0965870ed2cfcc3b9d9dc1ce6c55f1"
+        },
+        {
+          "path": "runs/network-curator/ae722f24-8866-49b8-8fc3-22b7512e208c/invocation/a5ba8aeff9eb6ec2c/transcript.jsonl",
+          "sha256": "1d935608a99e3598281dedff25dda3e3a1bccf98060959052d7710835ee81049"
+        }
+      ],
+      "recorded_at": "2026-10-28T06:20:02.329551+00:00",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 3823,
+        "cache_creation_input_tokens": 23932,
+        "cache_read_input_tokens": 104292,
+        "tool_calls": 8,
+        "wall_time_seconds": 103.08,
+        "cost_usd": null,
+        "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+      },
+      "resource": {
+        "name": null,
+        "version": null,
+        "cache_timestamp": null,
+        "source": "unavailable; backend did not supply resource metadata"
+      }
+    },
+    {
+      "record_type": "capture",
+      "capture_path": "runs/network-curator/025c0396-58db-4c89-9821-144a5b7d5880/invocation/a19241056c202f2fb",
+      "specialist": "network-curator",
+      "session_id": "025c0396-58db-4c89-9821-144a5b7d5880",
+      "artifacts": [
+        {
+          "path": "runs/network-curator/025c0396-58db-4c89-9821-144a5b7d5880/invocation/a19241056c202f2fb/final_report.md",
+          "sha256": "b7a27f93024588be9e7fc191e05bcfbcc557857549d2a7ba824a378cafbd8672"
+        },
+        {
+          "path": "runs/network-curator/025c0396-58db-4c89-9821-144a5b7d5880/invocation/a19241056c202f2fb/invocation.json",
+          "sha256": "302b274fd6a612fccffda934718ada1f935fcb16166bea7b46c4856a5235bcf3"
+        },
+        {
+          "path": "runs/network-curator/025c0396-58db-4c89-9821-144a5b7d5880/invocation/a19241056c202f2fb/task.txt",
+          "sha256": "db625b811bddd1105bb42825426fc264d01a36d9787aa8579aa6d3aa88de37eb"
+        },
+        {
+          "path": "runs/network-curator/025c0396-58db-4c89-9821-144a5b7d5880/invocation/a19241056c202f2fb/tool_calls.json",
+          "sha256": "6fd26a12bbcade54ab96d53abfe18225de0b1f8e510c1de4ee24e85f32d97e73"
+        },
+        {
+          "path": "runs/network-curator/025c0396-58db-4c89-9821-144a5b7d5880/invocation/a19241056c202f2fb/transcript.jsonl",
+          "sha256": "2f5c2dc2ad0b4a4cb01cf2a2cb7c2b4675e26b0ec71451de870311f179f862fe"
+        }
+      ],
+      "recorded_at": "2026-10-28T06:20:02.445607+00:00",
+      "usage": {
+        "input_tokens": 14,
+        "output_tokens": 3286,
+        "cache_creation_input_tokens": 25652,
+        "cache_read_input_tokens": 131485,
+        "tool_calls": 9,
+        "wall_time_seconds": 92.044,
+        "cost_usd": null,
+        "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+      },
+      "resource": {
+        "name": null,
+        "version": null,
+        "cache_timestamp": null,
+        "source": "unavailable; backend did not supply resource metadata"
+      }
+    },
+    {
+      "record_type": "capture",
+      "capture_path": "runs/network-curator/13a92616-a13e-44ac-b57b-52e4ec2f8c48/invocation/a2642110b36c6d8c1",
+      "specialist": "network-curator",
+      "session_id": "13a92616-a13e-44ac-b57b-52e4ec2f8c48",
+      "artifacts": [
+        {
+          "path": "runs/network-curator/13a92616-a13e-44ac-b57b-52e4ec2f8c48/invocation/a2642110b36c6d8c1/final_report.md",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "path": "runs/network-curator/13a92616-a13e-44ac-b57b-52e4ec2f8c48/invocation/a2642110b36c6d8c1/invocation.json",
+          "sha256": "2d1a584cae0d24c578c58163485f19f3c7d0fa07086a760205d2e35c6d5d21ed"
+        },
+        {
+          "path": "runs/network-curator/13a92616-a13e-44ac-b57b-52e4ec2f8c48/invocation/a2642110b36c6d8c1/task.txt",
+          "sha256": "80b4e547f257f07fb50945e35d1a177e1ab94031585000cd596d113496e47c93"
+        },
+        {
+          "path": "runs/network-curator/13a92616-a13e-44ac-b57b-52e4ec2f8c48/invocation/a2642110b36c6d8c1/tool_calls.json",
+          "sha256": "5ea7341be96c51ec3de1d697060f724beffd61516be1f94cda3784811dfa1e21"
+        },
+        {
+          "path": "runs/network-curator/13a92616-a13e-44ac-b57b-52e4ec2f8c48/invocation/a2642110b36c6d8c1/transcript.jsonl",
+          "sha256": "3e62f35c6642d3dca1116eff156535ecf44c92d6325c9e6460b06ae0ed34fa1d"
+        }
+      ],
+      "recorded_at": "2026-10-28T06:20:02.570077+00:00",
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 4545,
+        "cache_creation_input_tokens": 26642,
+        "cache_read_input_tokens": 110486,
+        "tool_calls": 11,
+        "wall_time_seconds": 70.376,
+        "cost_usd": null,
+        "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+      },
+      "resource": {
+        "name": null,
+        "version": null,
+        "cache_timestamp": null,
+        "source": "unavailable; backend did not supply resource metadata"
+      }
+    },
+    {
+      "record_type": "capture",
+      "capture_path": "runs/network-curator/95b6cd66-545b-45c7-889e-346ae6910e9f/invocation/a838ae680a5d1160d",
+      "specialist": "network-curator",
+      "session_id": "95b6cd66-545b-45c7-889e-346ae6910e9f",
+      "artifacts": [
+        {
+          "path": "runs/network-curator/95b6cd66-545b-45c7-889e-346ae6910e9f/invocation/a838ae680a5d1160d/final_report.md",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "path": "runs/network-curator/95b6cd66-545b-45c7-889e-346ae6910e9f/invocation/a838ae680a5d1160d/invocation.json",
+          "sha256": "21070dbc0350fefe6354bc348fc6580caefff3c558b978f7c36d878380881c30"
+        },
+        {
+          "path": "runs/network-curator/95b6cd66-545b-45c7-889e-346ae6910e9f/invocation/a838ae680a5d1160d/task.txt",
+          "sha256": "6f2cab73d4dfb91305f53c1293821a62f48acbb2b154d46bfa7bb3febacc5308"
+        },
+        {
+          "path": "runs/network-curator/95b6cd66-545b-45c7-889e-346ae6910e9f/invocation/a838ae680a5d1160d/tool_calls.json",
+          "sha256": "220b7aa17f46e5ce4b71fa9dc5ecd0c3bbd2c7fd61ef6022aff0807e85cbbd36"
+        },
+        {
+          "path": "runs/network-curator/95b6cd66-545b-45c7-889e-346ae6910e9f/invocation/a838ae680a5d1160d/transcript.jsonl",
+          "sha256": "a47d9cfdf4ae951f0df6bbb677a3056133fdf34a0d03633549a2fe4502a4d89b"
+        }
+      ],
+      "recorded_at": "2026-10-28T06:22:16.320964+00:00",
+      "usage": {
+        "input_tokens": 12,
+        "output_tokens": 3489,
+        "cache_creation_input_tokens": 22783,
+        "cache_read_input_tokens": 116511,
+        "tool_calls": 8,
+        "wall_time_seconds": 112.244,
+        "cost_usd": null,
+        "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+      },
+      "resource": {
+        "name": null,
+        "version": null,
+        "cache_timestamp": null,
+        "source": "unavailable; backend did not supply resource metadata"
+      }
+    },
+    {
+      "record_type": "capture",
+      "capture_path": "runs/network-curator/3cb89b43-c808-4a8c-9bac-2918a5a026bd/invocation/aa6a5cdb0e9bbc0a3",
+      "specialist": "network-curator",
+      "session_id": "3cb89b43-c808-4a8c-9bac-2918a5a026bd",
+      "artifacts": [
+        {
+          "path": "runs/network-curator/3cb89b43-c808-4a8c-9bac-2918a5a026bd/invocation/aa6a5cdb0e9bbc0a3/final_report.md",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+        },
+        {
+          "path": "runs/network-curator/3cb89b43-c808-4a8c-9bac-2918a5a026bd/invocation/aa6a5cdb0e9bbc0a3/invocation.json",
+          "sha256": "a570e38fb768d53e824df2b7286b30715619ef2ece59f9ed7ebbc66918c7dd8a"
+        },
+        {
+          "path": "runs/network-curator/3cb89b43-c808-4a8c-9bac-2918a5a026bd/invocation/aa6a5cdb0e9bbc0a3/task.txt",
+          "sha256": "2367c38b5500e1588d7c74b9d6989ed2c79ca28e25a33d99496cdd34b15a3b5c"
+        },
+        {
+          "path": "runs/network-curator/3cb89b43-c808-4a8c-9bac-2918a5a026bd/invocation/aa6a5cdb0e9bbc0a3/tool_calls.json",
+          "sha256": "c9c18c3ef9c4e84216cadb6ac9bf5cbacab81ee2e12b3e119a4b98785b7c5094"
+        },
+        {
+          "path": "runs/network-curator/3cb89b43-c808-4a8c-9bac-2918a5a026bd/invocation/aa6a5cdb0e9bbc0a3/transcript.jsonl",
+          "sha256": "e9e983180b42ad3214dfbeb453a784a084ea81cc4de6fddec848810f1c68fd3e"
+        }
+      ],
+      "recorded_at": "2026-10-28T07:24:10.491240+00:00",
+      "usage": {
+        "input_tokens": 18,
+        "output_tokens": 7277,
+        "cache_creation_input_tokens": 104911,
+        "cache_read_input_tokens": 168599,
+        "tool_calls": 16,
+        "wall_time_seconds": 3691.048,
+        "cost_usd": null,
+        "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+      },
+      "resource": {
+        "name": null,
+        "version": null,
+        "cache_timestamp": null,
+        "source": "unavailable; backend did not supply resource metadata"
+      }
+    }
+  ],
+  "updated": "2026-10-28T07:24:10.492050+00:00"
+}

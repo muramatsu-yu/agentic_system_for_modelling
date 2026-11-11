@@ -14,9 +14,15 @@ branch** and will be built as separate models elsewhere. See MODEL_SPEC.md.
 
 ## Active stage
 
-`topology` — **blocked**. Network curator dispatched 2026-10-28 and returned
-`blocked`: the NeKo MCP transport did not attach to the subagent. No NeKo session
-exists, no network was built, no mutation or export occurred.
+`topology` — **candidate under researcher review, not accepted.** Workspace trust was
+accepted on 2026-10-28, the NeKo transport attached
+(`runs/orchestrator/topology-dispatch-02/transport-probe.md`), and dispatch 02 built
+candidate session `21c26abe-b315-45e0-b6ad-7c1c1018bfe6`, state 1: 118 nodes,
+2193 edges, one component, all 37 seeds resolved. `add_nodes` **refused** both
+manual nodes ("rejected by the resource database"), so decision 8 cannot be executed
+as written and returns to the researcher. Verification record:
+`runs/orchestrator/topology-dispatch-02/review.md`. Dispatch 01 had failed because the
+folder was untrusted.
 
 ## Completed work
 
@@ -45,7 +51,7 @@ exists, no network was built, no mutation or export occurred.
 
 | Specialist | Session ID | Stage | Status | Derived from | Handoff | Artifacts |
 |---|---|---|---|---|---|---|
-| _(none yet)_ | | | | | | |
+| network-curator | 21c26abe-b315-45e0-b6ad-7c1c1018bfe6 | topology | active | — | pending | Candidate under researcher review, not accepted. NeKo network 5cccb421-7d82-4f76-8cb8-1656d5b27ed9 state 1 (gene-only, 118 nodes/2193 edges); manual nodes refused; invocation runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb; review record runs/orchestrator/topology-dispatch-02/review.md |
 
 ## Current artifacts and handoffs
 
@@ -82,7 +88,19 @@ _(none)_
 - Separate EML4/ALK nodes create two failure modes that the Boolean rules must close:
   importing wild-type ALK receptor biology (A9) and admitting states where one
   moiety is active and the other is not (A10).
-- **Client restart required before any modelling work.** The specialist agent
+- *(Resolved 2026-11-10: plugins set `false` in user `~/.claude/settings.json`, backup `.setup/backups/user-settings.20261110T093725Z.json`; also `false` in project `.claude/settings.json`; `check_isolation.py` `passed: true`. Project backend confirmed 2.5.1 everywhere; only the disabled user plugins are 2.5.2.)* **ISOLATION BROKEN (detected 2026-11-10) — all modelling work halted.** The four
+  `@marcorusc` modelling plugins (neko, maboss, physicell, biomass, backend 2.5.2,
+  installed 2026-10-28T07:28Z) are enabled in user `~/.claude/settings.json`, exposing
+  modelling tools to the orchestrator. `check_isolation.py` returns `passed: false`.
+  No plugin tool was called. Its `--apply` only plans `~/.claude.json`, so it would not
+  fix this; the researcher must disable the plugins. Pinned backend remains 2.5.1.
+- **Workspace trust required before any modelling work (diagnosed 2026-10-28,
+  supersedes the restart diagnosis below).** `~/.claude.json` has
+  `hasTrustDialogAccepted: false` for this project, and the client log shows
+  "Skipping frontmatter MCP servers for agent 'network-curator': the folder ... is
+  not trusted". A restart alone does not fix this. The user must accept the trust
+  dialog; the orchestrator does not edit trust settings.
+- *(Superseded diagnosis)* **Client restart required before any modelling work.** The specialist agent
   definitions were rewritten by setup on 2026-10-26 18:27 and remain uncommitted;
   `docs/automatic-setup.md` requires a client restart after path changes. Until the
   client is restarted the NeKo transport will not attach and every specialist
@@ -120,13 +138,12 @@ _(none)_
 
 ## Next action
 
-**Restart the Claude Code client**, then re-dispatch the network-curator task
-unchanged (the task text is reusable; nothing it did needs redoing). Before the
-restart, checkpoint via the `checkpoint-model` skill.
+**2026-11-10:** isolation restored (guard `passed: true`), NeKo transport re-probed ATTACHED, approved BNET output deleted (decision 13). Intermediate-node shortlist reviewed (19 candidate reports under `evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/`); synthesis `runs/orchestrator/intermediate-shortlist/SUMMARY.md`. **Awaiting researcher choice of extra seeds** before building the max_len=1 candidate (decision 11) with manual nodes via edited SIF (decision 12).
 
-Both open build questions are now decided and go into the re-dispatched task:
-`consensus=True` (decision 7), and `Condensate_assembly` / `MT_stabilization` as
-explicit manual nodes added after the gene build, with feasibility to be confirmed
-by the curator (decision 8). See `runs/orchestrator/topology-dispatch-01/blocked.md`.
+**Exploration under decision 10 done (2026-10-28):** see `runs/orchestrator/exploration/SUMMARY.md`. max_len=1 (37 nodes/326 edges) is the minimum construction settings reach; SIF edited-derivative import with lineage can carry the manual nodes; NeKo sessions do not survive a dispatch; BNET export enumerates bimodal edges and drops undefined ones. Awaiting researcher: construction strategy, governance of manual-node SIF route, approval to delete the 28 GB exploratory BNET temp directory.
+
+Researcher reviews candidate session `21c26abe-b315-45e0-b6ad-7c1c1018bfe6` (connectivity audit, layer coverage, wild-type-ALK edges, ordered important-edge list; `runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb/final_report.md`) and decides: (1) how to represent `Condensate_assembly` / `MT_stabilization` now that `add_nodes` refuses them; (2) whether to keep the dense 2193-edge build or first run a reduced-density comparison session; (3) the important-reactions subset; (4) handling of incoming ALK edges W1-W4. No literature review, curation or export before those decisions.
+
+Prior trust/transport remediation is complete; see `runs/orchestrator/topology-dispatch-02/transport-probe.md`.
 
 - Checkpoint 2026-10-28T04:28:36.488379+00:00: `e86b42ced24ba8b085c69e6872af14fe55dfb3b9` — Specification complete (7 decisions, A1-A10 proposed, VC1 pending); topology blocked because the inline neko-agent transport did not attach. Taken before a full client restart. No MCP sessions exist.

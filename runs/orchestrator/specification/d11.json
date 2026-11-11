@@ -1,0 +1,7 @@
+{
+  "Decision": "max_len=1 is the base NeKo construction setting for the EML4-ALK V1 topology (OmniPath, only_signed=False, consensus=True, path_policy=one_shortest, reuse_policy=discovered_paths unchanged). Intermediate nodes enter only as researcher-named extra seeds, chosen from a literature-reviewed shortlist.",
+  "Alternatives considered": "max_len=2 with one_shortest/discovered_paths (118 nodes, 2193 edges, 718 sign-ambiguous edges); max_len=2 with reuse_policy=none (141 nodes, 2579 edges).",
+  "Rationale": "Researcher direction on 2026-11-10 after the exploratory comparison (runs/orchestrator/exploration/SUMMARY.md): max_len=1 gives 37 nodes, 326 edges, 95 sign-ambiguous edges, median in-degree 9, and is the minimum the construction settings reach. Accepted consequence: route adaptors absent from the seed list (e.g. SHC1, PTPN11, PIK3R1, GSK3B, FOXO3, NEK6) are lost unless named as seeds.",
+  "Evidence": "Methodological choice, not a literature claim. Exploratory sessions 21c26abe-b315-45e0-b6ad-7c1c1018bfe6, 025c0396-58db-4c89-9821-144a5b7d5880, 95b6cd66-545b-45c7-889e-346ae6910e9f.",
+  "Approved by": "researcher"
+}

@@ -1,0 +1,7 @@
+{
+  "Decision": "Researcher-authorized exception to the CLAUDE.md rule that manual edges are applied only with NeKo edit_interactions and never by hand-editing SIF: the manual nodes Condensate_assembly and MT_stabilization, and their edges, may be introduced through an edited copy of a NeKo-exported SIF imported with parent_manifest and derived_from lineage. Each edited copy requires CHANGES.md (base path and SHA256, ordered exact edits, evidence and supporting PMIDs, authorization, output path and SHA256, reproduction). Decision 8 requirements are unchanged: each manual node and edge still needs its own candidate evidence report and researcher approval before entering the accepted topology, and carries manual-literature provenance.",
+  "Alternatives considered": "Wait for an upstream NeKo capability for non-gene nodes; reconsider decision 8 and drop the explicit manual nodes.",
+  "Rationale": "Researcher direction on 2026-11-10. NeKo add_nodes refuses non-gene identifiers ('rejected by the resource database'), while exploratory tests showed SIF import accepts them and records edited-derivative lineage with hashes (sessions 13a92616-a13e-44ac-b57b-52e4ec2f8c48 and 3cb89b43-c808-4a8c-9bac-2918a5a026bd). Known limitation: imported manual edges are labelled origin=import, references='SIF file', so their evidence must be carried by CHANGES.md and the candidate reports.",
+  "Evidence": "Technical feasibility only: runs/orchestrator/exploration/SUMMARY.md. No biological claim.",
+  "Approved by": "researcher"
+}

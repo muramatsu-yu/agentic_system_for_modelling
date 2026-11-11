@@ -1,0 +1,60 @@
+Construct a NeKo signalling network for an EML4-ALK variant 1 Boolean model. This is the FIRST stage of a new model; there is no upstream session and no prior topology. Do not export to MaBoSS and do not treat any topology as accepted — this invocation produces a candidate network plus a proposal for researcher review.
+
+## Authoritative specification
+
+Read these two files for context, and only these:
+- `MODEL_SPEC.md` (seed entities, scope table, hypotheses H1-H4, fusion representation)
+- `ASSUMPTIONS.md` (A1-A10, all `proposed`, none accepted)
+
+Do not read CURRENT_STATE.md, DECISIONS.md or VALIDATION_PLAN.md.
+
+## Biological objective
+
+Generic ALK-positive lung adenocarcinoma cell carrying the EML4-ALK variant 1 fusion. The model must eventually distinguish two routes: the ALK catalytic route to proliferation/survival/apoptosis, and the EML4 microtubule route (NEK9/NEK7/Eg5) to migration. Variants 2 and 3 and non-EML4 fusion partners are out of scope.
+
+## Hard constraints from researcher decisions
+
+1. **Database: OmniPath.** Not SIGNOR-only.
+2. **Retain unsigned interactions.** Do NOT filter the network to signed-only edges. Unsigned edges are kept and their signs resolved later by a bounded literature review.
+3. **Separate `EML4` and `ALK` nodes.** There is no single fusion node. `EML4` carries microtubule association, oligomerisation/condensate assembly and the TAPE-domain basis of HSP90 dependence; `ALK` carries catalytic kinase activity and is the ALK-inhibitor target.
+4. **Flag, do not silently remove, wild-type ALK receptor biology** (assumption A9). ALKAL1/ALKAL2 ligand activation and membrane-receptor behaviour are annotated on the `ALK` identifier in OmniPath but are NOT EML4-ALK fusion biology. Report every such edge you find; do not delete any of them on your own initiative.
+
+## Seed entities
+
+From MODEL_SPEC.md "Entities and variables". Layers: fusion (EML4, ALK, HSP90AA1); assembly (GRB2, SOS1); MAPK (KRAS/HRAS/NRAS, RAF1/BRAF, MAP2K1, MAPK1/MAPK3); PI3K (PIK3CA, PTEN, AKT1, MTOR, RPS6KB1); JAK/STAT (JAK2, STAT3); PLCG1; NEK axis (NEK9, NEK7, KIF11); receptors (EGFR, ERBB2, ERBB3, EGF, NRG1); apoptosis (BCL2L11, BAD, BCL2, MCL1, CASP3); cell cycle (CCND1, MYC, CDKN1B).
+
+## Tasks
+
+1. Create a NeKo session and build the network over the seed entities per the `neko-workflow` skill. Record the FULL session ID — the orchestrator needs it verbatim for the session registry.
+2. Run a connectivity audit: connected components, disconnected/orphan nodes, and which seed entities were not found in OmniPath at all.
+3. Report coverage of the three layers most at risk of being sparse: the NEK9/NEK7/Eg5 microtubule axis, the condensate/GRB2-SOS1 assembly layer, and HSP90AA1's links to EML4/ALK. State plainly if a layer is effectively absent.
+4. List every edge touching `ALK` that represents wild-type receptor biology rather than fusion biology (constraint 4).
+5. Report how many retained interactions are unsigned vs signed, and identify which unsigned edges sit on the main ALK→proliferation/survival/apoptosis routes and the EML4→NEK→migration route. The researcher will choose a bounded "important reactions" subset for literature review from your list, so make it concrete and ordered by importance to those two routes.
+6. Note any repair or cleanup the workflow skill recommends, as a PROPOSAL only. Do not apply connectivity repair, do not remove bimodal or undefined interactions, and do not add nodes or edges beyond the seed-driven build without saying so.
+
+## Boundaries
+
+- You may freely do read-only inspection. Any material mutation beyond the initial seeded build (adding/removing nodes or edges, connectivity repair, strategy changes) must be proposed in your report, not applied. The single `add_nodes` call in addition A2 below is the only authorized exception.
+- Do not export, do not create a MaBoSS handoff, do not delete sessions or artifacts.
+- Write your immutable `report.md` via the guarded Write to your own run directory.
+
+## Additions since the first dispatch (researcher decisions 7, 8 and 9)
+
+A1. **Build policies, all passed explicitly on `create_network`:** `database='omnipath'`, `only_signed=False`, `consensus=True` (decision 7: conflicting or missing OmniPath sign records become undefined rather than taking a sign from any single record), `max_len=2`, `path_policy='one_shortest'`, `reuse_policy='discovered_paths'`. This deliberately overrides the skill's `only_signed=True` default. Report the effective values the server records.
+A2. **Two manual non-gene nodes (decision 8): `Condensate_assembly` and `MT_stabilization`.** These are cell states with no OmniPath identifier. Procedure:
+   a. Complete the gene build and ALL of tasks 2-5 on the gene-only network first. Record the gene-only `state_id`.
+   b. Then make exactly one call: `add_nodes(["Condensate_assembly", "MT_stabilization"], autoconnect=False)`. No edges, no `edit_interactions`, no connection tools.
+   c. Report verbatim which names were accepted, refused or already present, any message, the resulting `state_id`, and confirm the gene-only state is still in history.
+   d. If either name is refused: STOP on that point and report back. Do not retry with other spellings, prefixes, gene proxies or any other workaround. The decision returns to the researcher.
+   e. Accepted nodes are expected to be isolated (zero edges). They are NOT part of any accepted topology; their edges need dedicated evidence reports first. Do not propose wiring for them beyond naming the intended neighbours from MODEL_SPEC.md.
+
+## Additional return items
+
+- gene-only `state_id` and post-`add_nodes` `state_id`
+- the `add_nodes` result for both manual nodes, verbatim
+- complete lists (connectivity audit, wild-type-ALK edges, full ordered important-edge candidates with source, target, sign/effect, route, and rationale) written in `report.md`; the summary may abbreviate, the report must not
+
+## Return
+
+A summary plus: the full NeKo session ID, the report path, node/edge counts, the connectivity audit, the three layer-coverage verdicts, the wild-type-ALK edge list, the signed/unsigned split with your ordered candidate list of important edges, and any proposals you are explicitly NOT applying.
+

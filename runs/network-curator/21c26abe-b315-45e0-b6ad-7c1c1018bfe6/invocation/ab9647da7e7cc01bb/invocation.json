@@ -1,0 +1,17 @@
+{
+  "specialist": "network-curator",
+  "session_id": "21c26abe-b315-45e0-b6ad-7c1c1018bfe6",
+  "invocation_id": "ab9647da7e7cc01bb",
+  "source_transcript_sha256": "b9d50228f14ff2284ab92e184f2f49fd019b8b8b83853bad2269d1264c8e8fa4",
+  "credentials_redacted": true,
+  "usage": {
+    "input_tokens": 42,
+    "output_tokens": 46335,
+    "cache_creation_input_tokens": 149509,
+    "cache_read_input_tokens": 1796615,
+    "tool_calls": 38,
+    "wall_time_seconds": 565.915,
+    "cost_usd": null,
+    "source": "Claude agent transcript; elapsed timestamps, deduplicated message usage"
+  }
+}
