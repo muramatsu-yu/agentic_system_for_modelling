@@ -1,0 +1,104 @@
+{
+ "new_nodes": 44,
+ "new_edges": 481,
+ "seed_subgraph_identical_to_2.5.1_base": true,
+ "only_in_2.5.2": [],
+ "only_in_2.5.1": [],
+ "candidate_candidate_edges": [
+  "FOXO3-undefined->SHC1",
+  "GAB1-bimodal->PTPN11",
+  "GAB1-stimulation->PIK3R1",
+  "GAB1-undefined->GSK3B",
+  "GAB1-undefined->SHC1",
+  "GSK3B-undefined->GAB1",
+  "PIK3R1-undefined->GSK3B",
+  "PTPN11-bimodal->GAB1",
+  "PTPN11-bimodal->PIK3R1",
+  "PTPN11-undefined->GSK3B",
+  "SHC1-inhibition->FOXO3",
+  "SHC1-stimulation->GAB1",
+  "SHC1-stimulation->PIK3R1"
+ ],
+ "candidates": {
+  "PTPN11": {
+   "present": true,
+   "edges_to_base_seeds": 30,
+   "effects": {
+    "stimulation": 19,
+    "undefined": 3,
+    "bimodal": 4,
+    "inhibition": 4
+   },
+   "alk_edges": [
+    "ALK-stimulation->PTPN11"
+   ]
+  },
+  "SHC1": {
+   "present": true,
+   "edges_to_base_seeds": 23,
+   "effects": {
+    "stimulation": 19,
+    "undefined": 2,
+    "inhibition": 2
+   },
+   "alk_edges": [
+    "ALK-stimulation->SHC1"
+   ]
+  },
+  "GAB1": {
+   "present": true,
+   "edges_to_base_seeds": 17,
+   "effects": {
+    "stimulation": 11,
+    "inhibition": 2,
+    "bimodal": 3,
+    "undefined": 1
+   },
+   "alk_edges": []
+  },
+  "PIK3R1": {
+   "present": true,
+   "edges_to_base_seeds": 25,
+   "effects": {
+    "stimulation": 20,
+    "inhibition": 3,
+    "undefined": 2
+   },
+   "alk_edges": []
+  },
+  "FOXO3": {
+   "present": true,
+   "edges_to_base_seeds": 12,
+   "effects": {
+    "inhibition": 2,
+    "stimulation": 1,
+    "undefined": 6,
+    "bimodal": 3
+   },
+   "alk_edges": []
+  },
+  "GSK3B": {
+   "present": true,
+   "edges_to_base_seeds": 28,
+   "effects": {
+    "undefined": 15,
+    "stimulation": 4,
+    "inhibition": 5,
+    "bimodal": 4
+   },
+   "alk_edges": [
+    "ALK-undefined->GSK3B"
+   ]
+  },
+  "NEK6": {
+   "present": true,
+   "edges_to_base_seeds": 7,
+   "effects": {
+    "bimodal": 1,
+    "stimulation": 4,
+    "undefined": 2
+   },
+   "alk_edges": []
+  }
+ }
+}

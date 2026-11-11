@@ -14,15 +14,15 @@ branch** and will be built as separate models elsewhere. See MODEL_SPEC.md.
 
 ## Active stage
 
-`topology` — **candidate under researcher review, not accepted.** Workspace trust was
-accepted on 2026-10-28, the NeKo transport attached
-(`runs/orchestrator/topology-dispatch-02/transport-probe.md`), and dispatch 02 built
-candidate session `21c26abe-b315-45e0-b6ad-7c1c1018bfe6`, state 1: 118 nodes,
-2193 edges, one component, all 37 seeds resolved. `add_nodes` **refused** both
-manual nodes ("rejected by the resource database"), so decision 8 cannot be executed
-as written and returns to the researcher. Verification record:
-`runs/orchestrator/topology-dispatch-02/review.md`. Dispatch 01 had failed because the
-folder was untrusted.
+`topology` — **construction strategy settled; no accepted topology; no active NeKo session.**
+Base = 37 MODEL_SPEC seeds, OmniPath, max_len=1, only_signed=False, consensus=True,
+one_shortest, discovered_paths (decisions 7, 9, 11); **no intermediate nodes** (decision 14,
+a deferral: PTPN11, SHC1, GSK3B, FOXO3 deferred); manual nodes `Condensate_assembly` and
+`MT_stabilization` to enter through an edited SIF copy with lineage (decisions 8, 12).
+Backend: mcp-biomodelling-servers 2.5.2 / nekomata 1.10.3 (release 1.0.3), base topology
+verified identical to 2.5.1. The earlier max_len=2 candidate `21c26abe-…` is superseded.
+Targeted review signed the critical edges (findings, **not yet applied**): ALK→GRB2
+stimulation, PIK3CA→AKT1 activation, AKT1⊣CDKN1B, AKT1→MYC, ALK⊣GSK3B (indirect).
 
 ## Completed work
 
@@ -51,7 +51,7 @@ folder was untrusted.
 
 | Specialist | Session ID | Stage | Status | Derived from | Handoff | Artifacts |
 |---|---|---|---|---|---|---|
-| network-curator | 21c26abe-b315-45e0-b6ad-7c1c1018bfe6 | topology | active | — | pending | Candidate under researcher review, not accepted. NeKo network 5cccb421-7d82-4f76-8cb8-1656d5b27ed9 state 1 (gene-only, 118 nodes/2193 edges); manual nodes refused; invocation runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb; review record runs/orchestrator/topology-dispatch-02/review.md |
+| network-curator | 21c26abe-b315-45e0-b6ad-7c1c1018bfe6 | topology | superseded | — | pending | Candidate under researcher review, not accepted. NeKo network 5cccb421-7d82-4f76-8cb8-1656d5b27ed9 state 1 (gene-only, 118 nodes/2193 edges); manual nodes refused; invocation runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb; review record runs/orchestrator/topology-dispatch-02/review.md |
 
 ## Current artifacts and handoffs
 
@@ -137,6 +137,25 @@ _(none)_
 
 
 ## Next action
+
+**Next (new chat): begin topology edge curation.** In order:
+1. Re-run `python3 scripts/check_isolation.py` and confirm the orchestrator has no modelling tools.
+2. Build the candidate in a fresh NeKo session: 37 seeds at max_len=1 with the decision-11 policies;
+   check coverage with `analyze_gene_set` (2.5.2 drops missing seeds silently). Run NeKo
+   dispatches one at a time (parallel curators share one server) and re-record invocations if
+   the stop hook races. NeKo sessions do not survive a dispatch: continue later work by SIF
+   import with `parent_manifest`/`derived_from`.
+3. Manual nodes: write candidate evidence reports for each manual node and edge, then an edited
+   SIF copy with CHANGES.md (decision 12); researcher approval before inclusion.
+4. Curation scope still to be confirmed by the researcher: the important-reactions subset
+   (decision 5), the incoming ALK edges W1-W4 (A9), and application of the reviewed signs via
+   `edit_interactions set_effect`. BNET export is refused while bimodal edges remain.
+Key records: `runs/orchestrator/intermediate-shortlist/SUMMARY.md`,
+`runs/orchestrator/exploration/SUMMARY.md`.
+
+### Earlier next-action notes (historical, superseded)
+
+**2026-11-11:** upstream release 1.0.3 merged (`e7aa1db`, after checkpoint `bf9e59d`); managed environment `.setup/environment-mcp-2.5.2-neko-1.10.3` (mcp-biomodelling-servers 2.5.2, nekomata 1.10.3) installed by setup and wired into the five agent definitions; old 2.5.1 environment kept. Isolation guard and `setup --check` pass. 2.5.2 re-check of the shortlist: base topology identical, candidate counts unchanged, no report regenerated (`runs/orchestrator/intermediate-shortlist/SUMMARY.md`). Still awaiting researcher node selection.
 
 **2026-11-10:** isolation restored (guard `passed: true`), NeKo transport re-probed ATTACHED, approved BNET output deleted (decision 13). Intermediate-node shortlist reviewed (19 candidate reports under `evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/`); synthesis `runs/orchestrator/intermediate-shortlist/SUMMARY.md`. **Awaiting researcher choice of extra seeds** before building the max_len=1 candidate (decision 11) with manual nodes via edited SIF (decision 12).
 

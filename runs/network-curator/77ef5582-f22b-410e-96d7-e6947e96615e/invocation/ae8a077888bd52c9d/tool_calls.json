@@ -1,0 +1,407 @@
+[
+  {
+    "type": "tool_use",
+    "id": "toolu_01UN3sFDzbkEFgUy6oBMDeo3",
+    "name": "ToolSearch",
+    "input": {
+      "query": "select:mcp__neko-agent__create_session,mcp__neko-agent__create_network,mcp__neko-agent__status,mcp__neko-agent__analyze_connectivity,mcp__neko-agent__analyze_gene_set,mcp__neko-agent__export_network",
+      "max_results": 6
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01UN3sFDzbkEFgUy6oBMDeo3",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__status"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_connectivity"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_gene_set"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      }
+    ]
+  },
+  {
+    "type": "tool_result",
+    "tool_use_id": "toolu_01UN3sFDzbkEFgUy6oBMDeo3",
+    "content": [
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_session"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__create_network"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__status"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_connectivity"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__analyze_gene_set"
+      },
+      {
+        "type": "tool_reference",
+        "tool_name": "mcp__neko-agent__export_network"
+      }
+    ]
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01JTMr5M2pNvE7ZR6nVADfze",
+    "name": "mcp__neko-agent__create_session",
+    "input": {
+      "label": "EXPLORATORY 2.5.2 max_len=1 seeds+7 candidates \u2014 not a candidate"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01JTMr5M2pNvE7ZR6nVADfze",
+    "type": "tool_result",
+    "content": "{\"result\":\"Created session: 77ef5582-f22b-410e-96d7-e6947e96615e (EXPLORATORY 2.5.2 max_len=1 seeds+7 candidates \u2014 not a candidate)\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01Si4biA6j2vhU91kQjg4Tsa",
+    "name": "mcp__neko-agent__create_network",
+    "input": {
+      "list_of_initial_genes": [
+        "EML4",
+        "ALK",
+        "HSP90AA1",
+        "GRB2",
+        "SOS1",
+        "KRAS",
+        "HRAS",
+        "NRAS",
+        "RAF1",
+        "BRAF",
+        "MAP2K1",
+        "MAPK1",
+        "MAPK3",
+        "PIK3CA",
+        "PTEN",
+        "AKT1",
+        "MTOR",
+        "RPS6KB1",
+        "JAK2",
+        "STAT3",
+        "PLCG1",
+        "NEK9",
+        "NEK7",
+        "KIF11",
+        "EGFR",
+        "ERBB2",
+        "ERBB3",
+        "EGF",
+        "NRG1",
+        "BCL2L11",
+        "BAD",
+        "BCL2",
+        "MCL1",
+        "CASP3",
+        "CCND1",
+        "MYC",
+        "CDKN1B",
+        "PTPN11",
+        "SHC1",
+        "GAB1",
+        "PIK3R1",
+        "FOXO3",
+        "GSK3B",
+        "NEK6"
+      ],
+      "database": "omnipath",
+      "only_signed": false,
+      "consensus": true,
+      "max_len": 1,
+      "path_policy": "one_shortest",
+      "reuse_policy": "discovered_paths",
+      "verbosity": "summary",
+      "session_id": "77ef5582-f22b-410e-96d7-e6947e96615e"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01Si4biA6j2vhU91kQjg4Tsa",
+    "type": "tool_result",
+    "content": "{\"result\":\"Seed construction with connection completion. Network created: session=77ef5582-f22b-410e-96d7-e6947e96615e nodes=44 edges=481. Check connectivity via analyze_connectivity(). Set verbosity='preview' or 'full' for more details.\"}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_011x6nS3ot5CQXqGbhzQDfND",
+    "name": "mcp__neko-agent__status",
+    "input": {
+      "session_id": "77ef5582-f22b-410e-96d7-e6947e96615e"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_0145GwTd1fPVm28LSwjao4qB",
+    "name": "mcp__neko-agent__analyze_connectivity",
+    "input": {
+      "session_id": "77ef5582-f22b-410e-96d7-e6947e96615e",
+      "verbosity": "preview"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_014BaJd7AUw9EtmMbt8jQGGn",
+    "name": "mcp__neko-agent__analyze_gene_set",
+    "input": {
+      "genes": [
+        "EML4",
+        "ALK",
+        "HSP90AA1",
+        "GRB2",
+        "SOS1",
+        "KRAS",
+        "HRAS",
+        "NRAS",
+        "RAF1",
+        "BRAF",
+        "MAP2K1",
+        "MAPK1",
+        "MAPK3",
+        "PIK3CA",
+        "PTEN",
+        "AKT1",
+        "MTOR",
+        "RPS6KB1",
+        "JAK2",
+        "STAT3",
+        "PLCG1",
+        "NEK9",
+        "NEK7",
+        "KIF11",
+        "EGFR",
+        "ERBB2",
+        "ERBB3",
+        "EGF",
+        "NRG1",
+        "BCL2L11",
+        "BAD",
+        "BCL2",
+        "MCL1",
+        "CASP3",
+        "CCND1",
+        "MYC",
+        "CDKN1B",
+        "PTPN11",
+        "SHC1",
+        "GAB1",
+        "PIK3R1",
+        "FOXO3",
+        "GSK3B",
+        "NEK6"
+      ],
+      "session_id": "77ef5582-f22b-410e-96d7-e6947e96615e",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_011x6nS3ot5CQXqGbhzQDfND",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"77ef5582-f22b-410e-96d7-e6947e96615e\",\"has_network\":true,\"node_count\":44,\"interaction_count\":481,\"network_id\":\"81647778-d102-43ea-95b3-20ed9a7234ba\",\"state_id\":1,\"database_name\":\"OmniPath\"}"
+  },
+  {
+    "tool_use_id": "toolu_0145GwTd1fPVm28LSwjao4qB",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"77ef5582-f22b-410e-96d7-e6947e96615e\",\"total_node_count\":44,\"disconnected_count\":0,\"all_nodes_have_interactions\":true,\"disconnected_nodes\":[],\"component_count\":1,\"largest_component_size\":44,\"components\":[{\"component_id\":0,\"size\":44,\"average_degree\":21.86,\"nodes\":[{\"gene_symbol\":\"NEK6\",\"uniprot\":\"Q9HC98\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"KIF11\",\"uniprot\":\"P52732\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PTEN\",\"uniprot\":\"P60484\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"GSK3B\",\"uniprot\":\"P49841\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"BCL2L11\",\"uniprot\":\"O43521\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"BCL2\",\"uniprot\":\"P10415\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"RAF1\",\"uniprot\":\"P04049\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NRAS\",\"uniprot\":\"P01111\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"ERBB3\",\"uniprot\":\"P21860\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NRG1\",\"uniprot\":\"Q02297\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PLCG1\",\"uniprot\":\"P19174\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"ERBB2\",\"uniprot\":\"P04626\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"JAK2\",\"uniprot\":\"O60674\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"KRAS\",\"uniprot\":\"P01116\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"BRAF\",\"uniprot\":\"P15056\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MAP2K1\",\"uniprot\":\"Q02750\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MYC\",\"uniprot\":\"P01106\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"EGF\",\"uniprot\":\"P01133\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MCL1\",\"uniprot\":\"Q07820\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MAPK1\",\"uniprot\":\"P28482\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"GAB1\",\"uniprot\":\"Q13480\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"ALK\",\"uniprot\":\"Q9UM73\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MAPK3\",\"uniprot\":\"P27361\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"CDKN1B\",\"uniprot\":\"P46527\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PTPN11\",\"uniprot\":\"Q06124\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"HRAS\",\"uniprot\":\"P01112\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"CCND1\",\"uniprot\":\"P24385\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"FOXO3\",\"uniprot\":\"O43524\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"EGFR\",\"uniprot\":\"P00533\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"BAD\",\"uniprot\":\"Q92934\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PIK3CA\",\"uniprot\":\"P42336\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"CASP3\",\"uniprot\":\"P42574\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"HSP90AA1\",\"uniprot\":\"P07900\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"MTOR\",\"uniprot\":\"P42345\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"GRB2\",\"uniprot\":\"P62993\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"AKT1\",\"uniprot\":\"P31749\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"SOS1\",\"uniprot\":\"Q07889\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"PIK3R1\",\"uniprot\":\"P27986\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"SHC1\",\"uniprot\":\"P29353\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NEK7\",\"uniprot\":\"Q8TDX7\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"STAT3\",\"uniprot\":\"P40763\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"NEK9\",\"uniprot\":\"Q8TD19\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"RPS6KB1\",\"uniprot\":\"P23443\",\"node_type\":\"NaN\"},{\"gene_symbol\":\"EML4\",\"uniprot\":\"Q9HC35\",\"node_type\":\"NaN\"}]}]}"
+  },
+  {
+    "tool_use_id": "toolu_014BaJd7AUw9EtmMbt8jQGGn",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"77ef5582-f22b-410e-96d7-e6947e96615e\",\"connectivity\":\"weak\",\"requested_genes\":[\"EML4\",\"ALK\",\"HSP90AA1\",\"GRB2\",\"SOS1\",\"KRAS\",\"HRAS\",\"NRAS\",\"RAF1\",\"BRAF\",\"MAP2K1\",\"MAPK1\",\"MAPK3\",\"PIK3CA\",\"PTEN\",\"AKT1\",\"MTOR\",\"RPS6KB1\",\"JAK2\",\"STAT3\",\"PLCG1\",\"NEK9\",\"NEK7\",\"KIF11\",\"EGFR\",\"ERBB2\",\"ERBB3\",\"EGF\",\"NRG1\",\"BCL2L11\",\"BAD\",\"BCL2\",\"MCL1\",\"CASP3\",\"CCND1\",\"MYC\",\"CDKN1B\",\"PTPN11\",\"SHC1\",\"GAB1\",\"PIK3R1\",\"FOXO3\",\"GSK3B\",\"NEK6\"],\"resolved_genes\":[\"EML4\",\"ALK\",\"HSP90AA1\",\"GRB2\",\"SOS1\",\"KRAS\",\"HRAS\",\"NRAS\",\"RAF1\",\"BRAF\",\"MAP2K1\",\"MAPK1\",\"MAPK3\",\"PIK3CA\",\"PTEN\",\"AKT1\",\"MTOR\",\"RPS6KB1\",\"JAK2\",\"STAT3\",\"PLCG1\",\"NEK9\",\"NEK7\",\"KIF11\",\"EGFR\",\"ERBB2\",\"ERBB3\",\"EGF\",\"NRG1\",\"BCL2L11\",\"BAD\",\"BCL2\",\"MCL1\",\"CASP3\",\"CCND1\",\"MYC\",\"CDKN1B\",\"PTPN11\",\"SHC1\",\"GAB1\",\"PIK3R1\",\"FOXO3\",\"GSK3B\",\"NEK6\"],\"missing_genes\":[],\"requested_count\":44,\"resolved_count\":44,\"missing_count\":0,\"internal_edge_count\":481,\"boundary_edge_count\":0,\"induced_isolate_count\":0,\"induced_isolates\":[],\"component_count\":1,\"largest_component_size\":44,\"components\":[{\"component_id\":0,\"size\":44,\"genes\":[\"AKT1\",\"ALK\",\"BAD\",\"BCL2\",\"BCL2L11\",\"BRAF\",\"CASP3\",\"CCND1\",\"CDKN1B\",\"EGF\",\"EGFR\",\"EML4\",\"ERBB2\",\"ERBB3\",\"FOXO3\",\"GAB1\",\"GRB2\",\"GSK3B\",\"HRAS\",\"HSP90AA1\",\"JAK2\",\"KIF11\",\"KRAS\",\"MAP2K1\",\"MAPK1\",\"MAPK3\",\"MCL1\",\"MTOR\",\"MYC\",\"NEK6\",\"NEK7\",\"NEK9\",\"NRAS\",\"NRG1\",\"PIK3CA\",\"PIK3R1\",\"PLCG1\",\"PTEN\",\"PTPN11\",\"RAF1\",\"RPS6KB1\",\"SHC1\",\"SOS1\",\"STAT3\"]}],\"returned_internal_edge_count\":0,\"returned_boundary_edge_count\":0,\"truncated\":true,\"internal_edges\":[],\"boundary_edges\":[]}"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_0164dHSuwRjm9P4pjs8Jb35C",
+    "name": "mcp__neko-agent__export_network",
+    "input": {
+      "format": "sif",
+      "session_id": "77ef5582-f22b-410e-96d7-e6947e96615e",
+      "verbosity": "summary"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_018P96njRSZc8oKPBW2ixSB1",
+    "name": "mcp__neko-agent__analyze_gene_set",
+    "input": {
+      "genes": [
+        "PTPN11",
+        "SHC1",
+        "GAB1",
+        "PIK3R1",
+        "FOXO3",
+        "GSK3B",
+        "NEK6"
+      ],
+      "session_id": "77ef5582-f22b-410e-96d7-e6947e96615e",
+      "verbosity": "full",
+      "format": "json"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_0164dHSuwRjm9P4pjs8Jb35C",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"77ef5582-f22b-410e-96d7-e6947e96615e\",\"format\":\"sif\",\"file\":{\"session_id\":\"77ef5582-f22b-410e-96d7-e6947e96615e\",\"name\":\"Network.sif\",\"path\":\"/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/77ef5582-f22b-410e-96d7-e6947e96615e/Network.sif\",\"suffix\":\".sif\",\"media_type\":\"text/tab-separated-values\",\"size_bytes\":384797},\"renamed_nodes\":[],\"duplicate_rules_removed\":[],\"curation_file\":{\"session_id\":\"77ef5582-f22b-410e-96d7-e6947e96615e\",\"name\":\"Network.761c7108b67549ce9a2664f3b5f2bcff.history.json\",\"path\":\"/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/77ef5582-f22b-410e-96d7-e6947e96615e/Network.761c7108b67549ce9a2664f3b5f2bcff.history.json\",\"suffix\":\".json\",\"media_type\":\"application/json\",\"size_bytes\":1308577}}"
+  },
+  {
+    "tool_use_id": "toolu_018P96njRSZc8oKPBW2ixSB1",
+    "type": "tool_result",
+    "content": "Error: result (74,611 characters) exceeds maximum allowed tokens. Output has been saved to /home/cyoko/.claude/projects/-home-cyoko-agentic-system-for-modelling/ab7fb150-9ca2-488b-afe8-1f6a6da1ddf5/tool-results/mcp-neko-agent-analyze_gene_set-1794360668356.txt.\nFormat: JSON with schema: {server: string, session_id: string, connectivity: string, requested_genes: [string], resolved_genes: [string], missing_genes: [], requested_count: number, resolved_count: number, missing_count: number, internal_edge_count: number, ...}\nUse jq to make structured queries (find a value, filter by field).\nREQUIREMENTS FOR SUMMARIZATION/ANALYSIS/REVIEW:\n- You MUST read the content from the file at /home/cyoko/.claude/projects/-home-cyoko-agentic-system-for-modelling/ab7fb150-9ca2-488b-afe8-1f6a6da1ddf5/tool-results/mcp-neko-agent-analyze_gene_set-1794360668356.txt in sequential chunks until 100% of the content has been read.\n- Note: this file is JSON, so a long value (or the whole file) is a single line. Read's offset/limit cannot split a line, so reading in chunks works only if every line is short. If a shell tool is available, first probe the structure (e.g., jq 'type, length, keys?' /home/cyoko/.claude/projects/-home-cyoko-agentic-system-for-modelling/ab7fb150-9ca2-488b-afe8-1f6a6da1ddf5/tool-results/mcp-neko-agent-analyze_gene_set-1794360668356.txt), then extract slices with jq or python.\n- If you receive truncation warnings when reading the file, reduce the chunk size until you have read 100% of the content without truncation.\n- Before producing ANY summary or analysis, you MUST explicitly describe what portion of the content you have read. ***If you did not read the entire content, you MUST explicitly state this.***\n- If after a few attempts you cannot read the file (file not found, lines too long for Read's offset/limit, no shell access), STOP retrying. Summarize what you were able to read, explicitly state which portion you could not read and why, and proceed.\n"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01AMZXdDuMarQmEtC9E33cKn",
+    "name": "mcp__neko-agent__analyze_gene_set",
+    "input": {
+      "genes": [
+        "PTPN11",
+        "SHC1",
+        "GAB1",
+        "PIK3R1",
+        "FOXO3",
+        "GSK3B",
+        "NEK6"
+      ],
+      "session_id": "77ef5582-f22b-410e-96d7-e6947e96615e",
+      "verbosity": "summary",
+      "format": "json"
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01MZJk9qfp2i2mKKwdDtHVS3",
+    "name": "Grep",
+    "input": {
+      "pattern": "\"internal_edges\":\\[\\{[^\\]]{0,400}",
+      "path": "/home/cyoko/.claude/projects/-home-cyoko-agentic-system-for-modelling/ab7fb150-9ca2-488b-afe8-1f6a6da1ddf5/tool-results/mcp-neko-agent-analyze_gene_set-1794360668356.txt",
+      "output_mode": "content",
+      "-o": true
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01AMZXdDuMarQmEtC9E33cKn",
+    "type": "tool_result",
+    "content": "{\"server\":\"NeKo\",\"session_id\":\"77ef5582-f22b-410e-96d7-e6947e96615e\",\"connectivity\":\"weak\",\"requested_genes\":[\"PTPN11\",\"SHC1\",\"GAB1\",\"PIK3R1\",\"FOXO3\",\"GSK3B\",\"NEK6\"],\"resolved_genes\":[\"PTPN11\",\"SHC1\",\"GAB1\",\"PIK3R1\",\"FOXO3\",\"GSK3B\",\"NEK6\"],\"missing_genes\":[],\"requested_count\":7,\"resolved_count\":7,\"missing_count\":0,\"internal_edge_count\":13,\"boundary_edge_count\":142,\"induced_isolate_count\":1,\"induced_isolates\":[\"NEK6\"],\"component_count\":2,\"largest_component_size\":6,\"components\":[{\"component_id\":0,\"size\":6,\"genes\":[\"FOXO3\",\"GAB1\",\"GSK3B\",\"PIK3R1\",\"PTPN11\",\"SHC1\"]},{\"component_id\":1,\"size\":1,\"genes\":[\"NEK6\"]}],\"returned_internal_edge_count\":13,\"returned_boundary_edge_count\":50,\"truncated\":true,\"internal_edges\":[{\"source\":\"GAB1\",\"target\":\"PTPN11\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"Lit-BM-17:11453982;HINT:12855672;Lit-BM-17:11323411;Adhesome:18577518;HINT:20308328;InnateDB:11027663;CancerCellMap:8596638;IntAct:15574420;HINT:9804835;HINT:20473329;Adhesome:10194437;IntAct:11453982;IntAct:20308328;SPIKE:11323411;BioGRID:11940581;Lit-BM-17:14665621;Adhesome:14701753;IntAct:20473329;Lit-BM-17:14701753;Adhesome:20308328;HINT:14665621;Adhesome:11940581;Adhesome:12855672;Adhesome:15574420;Adhesome:9804835;Adhesome:11278704;HPRD:11940581;HINT:11453982;SPIKE_LC:9632795;HINT:9658397;Lit-BM-17:15574420;HINT:14701753;HPRD:10068651;SignaLink3:23180781;SignaLink3:23331499;Lit-BM-17:14982882;IntAct:14701753;Adhesome:9658397;Lit-BM-17:12855672;Lit-BM-17:24728074;SignaLink3:11779868;NetPath:9632795;SPIKE_LC:11323411;SPIKE_LC:17145710;NetPath:9804835;SignaLink3:11027663;Lit-BM-17:9658397;NetPath:10788507;CancerCellMap:10788507;Adhesome:14665621;IntAct:24728074;DOMINO:11323411;Adhesome:11027663;HPRD:11323411;HPRD:11134009;HPRD:10871282;IntAct:9658397;SPIKE:9632795;Adhesome:11323411;Adhesome:11453982;HINT:15574420;IntAct:11323411;NetPath:14665621;Lit-BM-17:20308328;Adhesome:10592173;Lit-BM-17:11940581;Lit-BM-17:9804835;ProtMapper:30605687;SPIKE:17145710;HINT:11323411;IntAct:12855672\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"GAB1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"Lit-BM-17:11453982;Lit-BM-17:11323411;CancerCellMap:8596638;BioGRID:11940581;CA1:14701753;Adhesome:14701753;Adhesome:11278704;HINT:9658397;Lit-BM-17:24728074;NetPath:10788507;HPRD:11134009;IntAct:9658397;ProtMapper:21442024;Lit-BM-17:9804835;HPRD-phos:10068651;HINT:11323411;Adhesome:18577518;HINT:20308328;InnateDB:11027663;ProtMapper:10068651;HINT:20473329;IntAct:20473329;ProtMapper:15574420;HINT:14665621;Adhesome:11940581;Adhesome:9658397;Lit-BM-17:12855672;SIGNOR:10068651;SPIKE_LC:17145710;NetPath:9804835;Lit-BM-17:9658397;HPRD:11323411;HPRD:10871282;Adhesome:11323411;NetPath:14665621;SPIKE:17145710;SPIKE:9632795;NetPath:9632795;IntAct:12855672;HINT:12855672;DEPOD:11323411;IntAct:15574420;SIGNOR:11323411;Adhesome:10194437;IntAct:11453982;SPIKE:11323411;Lit-BM-17:14665621;HPRD-phos:11323411;Adhesome:9804835;HPRD:11940581;DEPOD:12582165;HINT:14701753;HPRD:10068651;Lit-BM-17:14982882;IntAct:14701753;IntAct:24728074;Adhesome:11027663;HINT:15574420;Adhesome:11453982;IntAct:11323411;ProtMapper:12024020;HINT:9804835;IntAct:20308328;HPRD-phos:11940581;Lit-BM-17:14701753;Adhesome:20308328;DEPOD:14701753;Adhesome:12855672;Adhesome:15574420;HINT:11453982;SPIKE_LC:9632795;Lit-BM-17:15574420;HPRD-phos:11134009;DEPOD:11453982;SPIKE_LC:11323411;CancerCellMap:10788507;Adhesome:14665621;DOMINO:11323411;ProtMapper:11323411;Lit-BM-17:20308328;Adhesome:10592173;Lit-BM-17:11940581\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"PIK3R1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD:9918857;NetPath:16371368;BioGRID:11593409;SPIKE:9660791;NetPath:9660791;NetPath:10973965;SignaLink3:15790353;HINT:9660791;NetPath:18950707;SignaLink3:17722974;SignaLink3:22315502;SignaLink3:23109003;SignaLink3:8080844;SignaLink3:16107703;HINT:26839216;SPIKE_LC:9660791;NetPath:9632795\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"GSK3B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:34265416\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"SHC1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"Lit-BM-17:14982882;SPIKE_LC:9804835;SPIKE:9804835;Lit-BM-17:24728074;Adhesome:11707404;Adhesome:12808090;Adhesome:9804835;Lit-BM-17:9804835;NetPath:9804835;HINT:9804835;HPRD:12808090;Adhesome:10194437;Adhesome:10871282\"},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"GAB1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"Lit-BM-17:14982882;SPIKE_LC:9804835;SPIKE:9804835;Lit-BM-17:24728074;Adhesome:11707404;Adhesome:12808090;Adhesome:9804835;Lit-BM-17:9804835;NetPath:9804835;HINT:9804835;HPRD:12808090;Adhesome:10194437;Adhesome:10871282\"},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"NetPath:19531499;HINT:8662998;HINT:16219545;Lit-BM-17:19380743;HINT:8621719;DOMINO:16219545;IntAct:16219545;Lit-BM-17:23397142;Lit-BM-17:7537361;IntAct:8662998;SPIKE_LC:16713569;Lit-BM-17:8621719;SPIKE_LC:8621719;HINT:16135792;HPRD:8662998;Lit-BM-17:16219545;BioGRID:7537361;Lit-BM-17:8662998;NetPath:8662998;HPRD:8621719;IntAct:8621719;HPRD:16219545;Lit-BM-17:19889638;IntAct:23397142;HINT:7537361;Lit-BM-17:9541596;Lit-BM-17:16135792\"},\"edits\":[]}},{\"source\":\"FOXO3\",\"target\":\"SHC1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"InnateDB:18385518;ProtMapper:25261981\"},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"FOXO3\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":\"SPIKE:15930121;SPIKE_LC:15930121;InnateDB:18385518\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"HPRD:16638574;ELM:10978177;Lit-BM-17:8596638;HINT:9804835;BioGRID:11606067;NetPath:8596638;IntAct:10978177;Lit-BM-17:16638574;HPRD:11940581;HINT:9658397;HINT:10978177;HINT:16638574;IntAct:16638574;SPIKE_LC:16638574;Lit-BM-17:24728074;HINT:8596638;SPIKE_LC:17145710;NetPath:9804835;Lit-BM-17:9658397;LMPID:10978177;IntAct:24728074;Lit-BM-17:10978177;Lit-BM-17:9891995;IntAct:9658397;HINT:9891995;Lit-BM-17:9804835;HINT:9632795;NetPath:9632795\"},\"edits\":[]}},{\"source\":\"GSK3B\",\"target\":\"GAB1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:31944179\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"GSK3B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:25078664;ProtMapper:31944179\"},\"edits\":[]}},{\"source\":\"PIK3R1\",\"target\":\"GSK3B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:33503016\"},\"edits\":[]}}],\"boundary_edges\":[{\"source\":\"NEK6\",\"target\":\"EML4\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"SPIKE_LC:17353931;PhosphoSite:31409757;HINT:31409757;HINT:17353931;SIGNOR:31409757;ProtMapper:31409757;SPIKE_LC:17145710\"},\"edits\":[]}},{\"source\":\"ALK\",\"target\":\"PTPN11\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"PhosphoSite:18320059;PhosphoSite:15710330;PhosphoSite:12721296;KEA:12522270;PhosphoSite:12531430;PhosphoSite:17483340;PhosphoSite:19223540;PhosphoSite:32076487;PhosphoSite:34692535;PhosphoSite:8041791;PhosphoSite:11684012;PhosphoSite:34301842\"},\"edits\":[]}},{\"source\":\"ALK\",\"target\":\"SHC1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SignaLink3:12185581;SPIKE_LC:16713569;HPRD:9174053;SIGNOR:12185581;SignaLink3:23331499\"},\"edits\":[]}},{\"source\":\"ALK\",\"target\":\"GSK3B\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"ProtMapper:22179823\"},\"edits\":[]}},{\"source\":\"GSK3B\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"HINT:30824926;HINT:22824801\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"GRB2\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SPIKE_LC:7522233;SIGNOR:11085989;IntAct:31585087;HINT:31585087;Adhesome:10212213;Lit-BM-17:10212213;Lit-BM-17:10080542;Adhesome:9362449;HINT:8943348;HPRD:8702859;NetPath:15010462;Adhesome:10080542;Lit-BM-17:9824671;Adhesome:8959326;BioGRID:8702859;SIGNOR:23420874;Adhesome:8702859;Adhesome:8041791;HINT:8647120;Adhesome:11432792;HINT:9362449;Adhesome:11684012;Lit-BM-17:9632781;HINT:20473329;Lit-BM-17:8995399;Lit-BM-17:21706016;NetPath:8702859;Adhesome:10747947;InnateDB:8978300;Adhesome:19380743;Lit-BM-17:12577067;NetPath:9804835;Lit-BM-17:10747947;NetPath:7523381;Lit-BM-17:9362449;ELM:8959326;Adhesome:11602579;Lit-BM-17:8702859;HPRD:8041791;Lit-BM-17:7534299;HINT:21706016;Adhesome:8995399;Adhesome:8978300;NetPath:9660791;HINT:8995399;Lit-BM-17:8041791;HINT:12577067;InnateDB:11602579;BioGRID:8041791;HINT:7523381;HPRD:12531430;DOMINO:12577067;NetPath:9254654;Adhesome:9632781;SPIKE_LC:16189514;IntAct:7523381;SPIKE:7523381;NetPath:16371368;NetPath:10973965;Lit-BM-17:19380743;CA1:7523381;NetPath:15882975;Lit-BM-17:9361008;Adhesome:9361008;Adhesome:7523381;SPIKE_LC:7523381;Adhesome:9824671;NetPath:12577067;SPIKE:16189514;Lit-BM-17:7523381;HINT:9824671;SPIKE:12577067;CA1:7522233;SPIKE:7522233;Adhesome:10592173;Adhesome:7522233;SPIKE_LC:12577067;HINT:33961781\"},\"edits\":[]}},{\"source\":\"GRB2\",\"target\":\"PTPN11\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"SPIKE:7523381;Lit-BM-17:9362449;Adhesome:11432792;NetPath:16371368;SPIKE_LC:7522233;HINT:9362449;Adhesome:11684012;NetPath:10973965;ELM:8959326;Lit-BM-17:19380743;IntAct:31585087;Adhesome:11602579;Lit-BM-17:8702859;Lit-BM-17:9632781;HPRD:8041791;HINT:20473329;Lit-BM-17:7534299;HINT:21706016;Adhesome:8995399;Adhesome:8978300;HINT:31585087;Lit-BM-17:8995399;NetPath:15882975;Lit-BM-17:21706016;NetPath:9660791;HINT:8995399;Adhesome:10212213;Lit-BM-17:8041791;HINT:12577067;InnateDB:11602579;Lit-BM-17:10212213;Adhesome:9361008;Adhesome:9362449;BioGRID:8041791;Lit-BM-17:10080542;Lit-BM-17:9361008;Adhesome:7523381;HINT:8943348;SPIKE_LC:7523381;HPRD:8702859;NetPath:8702859;Adhesome:10747947;NetPath:15010462;InnateDB:8978300;HINT:7523381;Adhesome:19380743;Adhesome:9824671;HPRD:12531430;NetPath:12577067;Adhesome:10080542;Lit-BM-17:12577067;DOMINO:12577067;NetPath:9254654;SPIKE_LC:12577067;Lit-BM-17:9824671;NetPath:9804835;Adhesome:8959326;Adhesome:9632781;SPIKE:16189514;Lit-BM-17:7523381;BioGRID:8702859;HINT:9824671;SPIKE:12577067;SPIKE_LC:16189514;Adhesome:8702859;IntAct:7523381;Lit-BM-17:10747947;NetPath:7523381;SPIKE:7522233;ProtMapper:26088100;Adhesome:10592173;ProtMapper:30605687;Adhesome:8041791;Adhesome:7522233;HINT:8647120;HINT:33961781\"},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"GRB2\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"Adhesome:18273058;HINT:8939605;Adhesome:7523859;Adhesome:10570290;Adhesome:7529871;CA1:8114695;ELM:26645482;HINT:7524086;Adhesome:8995379;HINT:9488479;IntAct:15688026;IntAct:22057045;HINT:22057045;Adhesome:10749687;Adhesome:8939605;NetPath:17673906;IntAct:12485888;Adhesome:7535773;ELM:8491186;LMPID:8491186;Adhesome:9129019;CA1:8808684;HINT:19380743;HINT:23178716;Lit-BM-17:10080542;BioGRID:11505033;Lit-BM-17:11964172;BioGRID:7744881;HINT:9175774;NetPath:10891441;HPRD:7524086;LMPID:10356320;IntAct:8940013;Adhesome:8808684;HINT:15341520;SPIKE_LC:8940013;CA1:1465135;Lit-BM-17:24189400;Adhesome:10080542;Adhesome:8294403;HPRD:15688026;SIGNOR:17673906;Lit-BM-17:9927207;Adhesome:23178716;SPIKE_LC:7963520;Adhesome:12577067;Adhesome:8491186;NetPath:8621475;Lit-BM-17:8195171;Lit-BM-17:9886492;Lit-BM-17:9045692;Adhesome:9199344;Lit-BM-17:8939605;Lit-BM-17:11370743;Adhesome:16520382;Adhesome:7717978;Adhesome:9252386;Lit-BM-17:9126968;Lit-BM-17:10477741;HINT:12485888;Lit-BM-17:9541596;HINT:9544989;Lit-BM-17:8647288;NetPath:19531499;Lit-BM-17:16520382;Adhesome:8051109;Adhesome:9566877;Lit-BM-17:8663178;NetPath:9171350;LMPID:9710204;ELM:11827484;IntAct:11827484;Adhesome:15341520;Lit-BM-17:10570290;Lit-BM-17:21706016;CA1:9566877;HINT:8663178;NetPath:7505797;HINT:9126968;IntAct:9544989;Adhesome:9541596;Adhesome:19380743;HINT:7717978;HINT:8940013;HPRD:12485888;IntAct:8995379;Lit-BM-17:7650032;Adhesome:1465135;Lit-BM-17:12577067;HINT:11746524;Lit-BM-17:8940013;SIGNOR:10523831;HINT:8112292;InnateDB:16436051;HINT:8950973;Adhesome:11964172;Adhesome:18174162;Adhesome:10961885;Lit-BM-17:11505033;Adhesome:9175774;Lit-BM-17:8995379;SPIKE:7963520;SPIKE:8940013;Adhesome:8940013;InnateDB:9199344;NetPath:7760801;HINT:10961885;Lit-BM-17:10049786;HINT:11782427;InnateDB:15341520;IntAct:21725358;IntAct:23178716;IntAct:8939605;Adhesome:11505033;CA1:8491186;Lit-BM-17:9254595;HPRD:9733714;Lit-BM-17:9083103;NetPath:11997181;HINT:8995379;BioGRID:15812354;HINT:9254595;NetPath:8235613;Adhesome:9434624;Lit-BM-17:11302736;Lit-BM-17:8112292;Adhesome:9927207;HINT:7537740;Adhesome:20697350;Lit-BM-17:8294403;Lit-BM-17:7537740;HINT:21706016;Lit-BM-17:12213123;InnateDB:11997181;Lit-BM-17:12485888;NetPath:7963520;Adhesome:12485888;SPIKE:7505797;Lit-BM-17:15812354;Adhesome:8950973;HINT:12577067;HINT:35271311;Lit-BM-17:8621719;IntAct:8663178;HPRD:11707405;HPRD:7535773;HPRD:8491186;Adhesome:11782427;Adhesome:11997181;Adhesome:16436051;DOMINO:12577067;Lit-BM-17:12441060;Adhesome:8663178;Adhesome:9886492;BioGRID:11302736;Adhesome:8647288;Adhesome:10049786;Lit-BM-17:8662733;Adhesome:17673906;Adhesome:8621719;InnateDB:11782427;Adhesome:15812354;BioGRID:8195171;IntAct:12213123;Lit-BM-17:8810340;Adhesome:9045692;BioGRID:7524086;Adhesome:9254595;NetPath:16371368;Lit-BM-17:7524086;Adhesome:12441060;Adhesome:10477741;HINT:12213123;Lit-BM-17:9544989;HINT:9199344;Adhesome:9126968;Lit-BM-17:19380743;IntAct:9254595;NetPath:9448048;Adhesome:8524223;NetPath:9199344;Adhesome:9083103;SPIKE_LC:16713569;HINT:16436051;Lit-BM-17:8491186;Adhesome:11707404;Lit-BM-17:11792427;IntAct:25416956;NetPath:10748054;NetPath:9461587;HINT:16520382;Adhesome:15688026;Lit-BM-17:9129019;NetPath:12955078;SIGNOR:24737791;SPIKE:16713569;Adhesome:7514169;Adhesome:8112292;Lit-BM-17:11827484;Lit-BM-17:7514169;HINT:11997181;Adhesome:9544989;NetPath:12577067;InnateDB:10749687;NetPath:8621483;Adhesome:12213123;Adhesome:7524086;InnateDB:7717978;Adhesome:17314098;Lit-BM-17:9434624;InnateDB:10961885;NetPath:8051109;Adhesome:8195171;HINT:11792427;HINT:15688026;NetPath:8939605;HINT:11827484;HINT:8662733;HPRD:7798267;HINT:10356320;HINT:26551075;HPRD:8621719;IntAct:10356320;Lit-BM-17:23178716;Adhesome:8114695;Lit-BM-17:8662998;NetPath:8551221;HINT:15812354;HINT:21725358;Adhesome:11302736;Lit-BM-17:8950973;Lit-BM-17:15688026;Adhesome:11827484;IntAct:9175774;SIGNOR:10207047;Adhesome:8662733;SPIKE_LC:7505797;Adhesome:10592173;Lit-BM-17:9175774;HINT:10749687;HINT:33961781\"},\"edits\":[]}},{\"source\":\"GRB2\",\"target\":\"SHC1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"Adhesome:18273058;HINT:8939605;Adhesome:7523859;Adhesome:10570290;Adhesome:7529871;CA1:8114695;ELM:26645482;HINT:7524086;Adhesome:8995379;HINT:9488479;IntAct:15688026;IntAct:22057045;HINT:22057045;Adhesome:10749687;Adhesome:8939605;NetPath:17673906;IntAct:12485888;Adhesome:7535773;ELM:8491186;LMPID:8491186;Adhesome:9129019;CA1:8808684;HINT:19380743;HINT:23178716;Lit-BM-17:10080542;BioGRID:11505033;Lit-BM-17:11964172;BioGRID:7744881;HINT:9175774;NetPath:10891441;HPRD:7524086;LMPID:10356320;IntAct:8940013;Adhesome:8808684;HINT:15341520;SPIKE_LC:8940013;CA1:1465135;Lit-BM-17:24189400;Adhesome:10080542;Adhesome:8294403;HPRD:15688026;Lit-BM-17:9927207;Adhesome:23178716;SPIKE_LC:7963520;Adhesome:12577067;Adhesome:8491186;NetPath:8621475;Lit-BM-17:8195171;Lit-BM-17:9886492;Lit-BM-17:9045692;Adhesome:9199344;Lit-BM-17:8939605;Lit-BM-17:11370743;Adhesome:16520382;Adhesome:7717978;Adhesome:9252386;Lit-BM-17:9126968;Lit-BM-17:10477741;HINT:12485888;Lit-BM-17:9541596;HINT:9544989;Lit-BM-17:8647288;NetPath:19531499;Lit-BM-17:16520382;Adhesome:8051109;Adhesome:9566877;Lit-BM-17:8663178;NetPath:9171350;LMPID:9710204;ELM:11827484;IntAct:11827484;Adhesome:15341520;Lit-BM-17:10570290;Lit-BM-17:21706016;CA1:9566877;HINT:8663178;NetPath:7505797;HINT:9126968;IntAct:9544989;Adhesome:9541596;Adhesome:19380743;HINT:7717978;HINT:8940013;HPRD:12485888;IntAct:8995379;Lit-BM-17:7650032;Adhesome:1465135;Lit-BM-17:12577067;HINT:11746524;Lit-BM-17:8940013;HINT:8112292;InnateDB:16436051;HINT:8950973;Adhesome:11964172;Adhesome:18174162;Adhesome:10961885;Lit-BM-17:11505033;Adhesome:9175774;Lit-BM-17:8995379;SPIKE:7963520;SPIKE:8940013;Adhesome:8940013;InnateDB:9199344;NetPath:7760801;HINT:10961885;Lit-BM-17:10049786;HINT:11782427;InnateDB:15341520;IntAct:21725358;IntAct:23178716;IntAct:8939605;Adhesome:11505033;CA1:8491186;Lit-BM-17:9254595;HPRD:9733714;Lit-BM-17:9083103;NetPath:11997181;HINT:8995379;BioGRID:15812354;HINT:9254595;NetPath:8235613;Adhesome:9434624;Lit-BM-17:11302736;Lit-BM-17:8112292;Adhesome:9927207;HINT:7537740;Adhesome:20697350;Lit-BM-17:8294403;Lit-BM-17:7537740;HINT:21706016;Lit-BM-17:12213123;InnateDB:11997181;Lit-BM-17:12485888;NetPath:7963520;Adhesome:12485888;SPIKE:7505797;Lit-BM-17:15812354;Adhesome:8950973;HINT:12577067;HINT:35271311;Lit-BM-17:8621719;IntAct:8663178;HPRD:11707405;HPRD:7535773;HPRD:8491186;Adhesome:11782427;Adhesome:11997181;Adhesome:16436051;DOMINO:12577067;Lit-BM-17:12441060;Adhesome:8663178;Adhesome:9886492;BioGRID:11302736;Adhesome:8647288;Adhesome:10049786;Lit-BM-17:8662733;Adhesome:17673906;Adhesome:8621719;InnateDB:11782427;Adhesome:15812354;BioGRID:8195171;IntAct:12213123;Lit-BM-17:8810340;Adhesome:9045692;BioGRID:7524086;Adhesome:9254595;NetPath:16371368;Lit-BM-17:7524086;Adhesome:12441060;Adhesome:10477741;HINT:12213123;Lit-BM-17:9544989;HINT:9199344;Adhesome:9126968;Lit-BM-17:19380743;IntAct:9254595;NetPath:9448048;Adhesome:8524223;NetPath:9199344;Adhesome:9083103;SPIKE_LC:16713569;HINT:16436051;Lit-BM-17:8491186;Adhesome:11707404;Lit-BM-17:11792427;IntAct:25416956;NetPath:10748054;NetPath:9461587;HINT:16520382;Adhesome:15688026;Lit-BM-17:9129019;NetPath:12955078;SPIKE:16713569;Adhesome:7514169;Adhesome:8112292;Lit-BM-17:11827484;Lit-BM-17:7514169;HINT:11997181;Adhesome:9544989;NetPath:12577067;InnateDB:10749687;NetPath:8621483;Adhesome:12213123;Adhesome:7524086;InnateDB:7717978;Adhesome:17314098;Lit-BM-17:9434624;InnateDB:10961885;NetPath:8051109;Adhesome:8195171;HINT:11792427;HINT:15688026;NetPath:8939605;HINT:11827484;HINT:8662733;HPRD:7798267;HINT:10356320;HINT:26551075;HPRD:8621719;IntAct:10356320;Lit-BM-17:23178716;Adhesome:8114695;Lit-BM-17:8662998;NetPath:8551221;HINT:15812354;HINT:21725358;Adhesome:11302736;Lit-BM-17:8950973;Lit-BM-17:15688026;Adhesome:11827484;IntAct:9175774;Adhesome:8662733;SPIKE_LC:7505797;Adhesome:10592173;Lit-BM-17:9175774;HINT:10749687;HINT:33961781\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"GRB2\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"ELM:12773374;Adhesome:8596638;HINT:10913131;ELM:11314042;InnateDB:11027663;Lit-BM-17:19380743;Lit-BM-17:8596638;HINT:10871282;HPRD:11960376;HINT:20473329;HINT:9890893;Adhesome:10871282;NetPath:8596638;SPIKE:10913131;Lit-BM-17:9242692;Lit-BM-17:21706016;HINT:11314042;IntAct:22536782;Adhesome:11314042;Lit-BM-17:11314042;SPIKE_LC:20936779;Adhesome:9804835;Lit-BM-17:20936779;Lit-BM-17:10913131;Adhesome:11445578;Adhesome:20005866;HPRD:11314042;InnateDB:19523899;NetPath:15010462;Adhesome:22536782;Adhesome:19523899;Adhesome:19380743;Adhesome:9242692;Lit-BM-17:11960376;Adhesome:20936779;DOMINO:10913131;SPIKE_LC:8596638;HINT:8596638;Lit-BM-17:22536782;Adhesome:10913131;HINT:11960376;SPIKE:20936779;Adhesome:11027663;ELM:10871282;IntAct:20936779;SPIKE_LC:10913131;SPIKE:14685170;HPRD:10871282;SPIKE_LC:14685170;HINT:22536782;SPIKE:8596638;Adhesome:10592173;Lit-BM-17:9804835;Adhesome:11960376;IntAct:10913131;InnateDB:20005866;HINT:33961781\"},\"edits\":[]}},{\"source\":\"GRB2\",\"target\":\"GAB1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"ELM:12773374;Adhesome:8596638;HINT:10913131;ELM:11314042;InnateDB:11027663;Lit-BM-17:19380743;Lit-BM-17:8596638;HINT:10871282;HPRD:11960376;HINT:20473329;HINT:9890893;Adhesome:10871282;NetPath:8596638;SIGNOR:12766170;SPIKE:10913131;Lit-BM-17:9242692;Lit-BM-17:21706016;HINT:11314042;IntAct:22536782;Adhesome:11314042;Lit-BM-17:11314042;SPIKE_LC:20936779;Adhesome:9804835;Lit-BM-17:20936779;Lit-BM-17:10913131;Adhesome:11445578;Adhesome:20005866;HPRD:11314042;InnateDB:19523899;NetPath:15010462;Adhesome:22536782;Adhesome:19523899;Adhesome:19380743;Adhesome:9242692;Lit-BM-17:11960376;Adhesome:20936779;CA1:8596638;DOMINO:10913131;SPIKE_LC:8596638;HINT:8596638;Lit-BM-17:22536782;Adhesome:10913131;HINT:11960376;SPIKE:20936779;Adhesome:11027663;ELM:10871282;IntAct:20936779;SPIKE_LC:10913131;SPIKE:14685170;HPRD:10871282;SPIKE_LC:14685170;HINT:22536782;SPIKE:8596638;Adhesome:10592173;Lit-BM-17:9804835;Adhesome:11960376;IntAct:10913131;InnateDB:20005866;HINT:33961781\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"SOS1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"NetPath:12577067;SPIKE_LC:9344843;NetPath:9344843;SPIKE:9344843;Adhesome:9344843;Adhesome:9632781;HPRD:9344843\"},\"edits\":[]}},{\"source\":\"SOS1\",\"target\":\"PTPN11\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"NetPath:12577067;SPIKE_LC:9344843;NetPath:9344843;SPIKE:9344843;ProtMapper:30605687;Adhesome:9344843;Adhesome:9632781;HPRD:9344843\"},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"SOS1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"NetPath:19531499;Adhesome:10570290;CA1:8114695;NetPath:8235613;Adhesome:10891441;HPRD:7520523;NetPath:9278309;NetPath:10675333;SPIKE:8021500;NetPath:17673906;Adhesome:9344843;NetPath:8021500;Adhesome:8950973;NetPath:12955078;CancerCellMap:8950973;Adhesome:19380743;Adhesome:9544989;NetPath:12577067;NetPath:8621483;Adhesome:8294403;SIGNOR:17673906;SPIKE_LC:8021500;NetPath:8950973;Adhesome:10025673;Adhesome:10783152;Adhesome:8114695;Adhesome:17673906;Adhesome:9199344;NetPath:7760801;NetPath:9344843;Adhesome:10675333;HPRD:8631299\"},\"edits\":[]}},{\"source\":\"SOS1\",\"target\":\"SHC1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"NetPath:19531499;Adhesome:10570290;NetPath:8235613;Adhesome:10891441;HPRD:7520523;NetPath:9278309;NetPath:10675333;SPIKE:8021500;NetPath:17673906;Adhesome:9344843;NetPath:8021500;Adhesome:8950973;NetPath:12955078;CancerCellMap:8950973;Adhesome:19380743;Adhesome:9544989;NetPath:12577067;NetPath:8621483;Adhesome:8294403;SPIKE_LC:8021500;NetPath:8950973;Adhesome:10025673;Adhesome:10783152;Adhesome:8114695;Adhesome:17673906;Adhesome:9199344;NetPath:7760801;NetPath:9344843;Adhesome:10675333;HPRD:8631299\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"SOS1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"Adhesome:11707404;HPRD:11707404\"},\"edits\":[]}},{\"source\":\"SOS1\",\"target\":\"GAB1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"Adhesome:11707404;HPRD:11707404\"},\"edits\":[]}},{\"source\":\"PIK3R1\",\"target\":\"SOS1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"NetPath:19531499;SPIKE_LC:17474147;Lit-BM-17:25241761;Lit-BM-17:17474147;DOMINO:17474147\"},\"edits\":[]}},{\"source\":\"SOS1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"NetPath:19531499;SPIKE_LC:17474147;Lit-BM-17:25241761;Lit-BM-17:17474147;DOMINO:17474147\"},\"edits\":[]}},{\"source\":\"GSK3B\",\"target\":\"SOS1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"KEA:17570479\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"KRAS\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SIGNOR:26617336;ProtMapper:26617336\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"KRAS\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"HRAS\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SIGNOR:26617336;ProtMapper:26617336\"},\"edits\":[]}},{\"source\":\"HRAS\",\"target\":\"SHC1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SPIKE:17138645;SPIKE_LC:17138645\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"HRAS\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"HRAS\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"ACSN:9069260;BioGRID:10212255;SPIKE_LC:16713569;NetPath:11313862;Lit-BM-17:25241761;Lit-BM-17:9150145;HPRD:10212255;NetPath:15021914;Lit-BM-17:10212255\"},\"edits\":[]}},{\"source\":\"GSK3B\",\"target\":\"HRAS\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"PhosphoSite:22494971\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"NRAS\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SIGNOR:26617336;ProtMapper:26617336\"},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"NRAS\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"GAB1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"PIK3R1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"GSK3B\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"KEA:17570479\"},\"edits\":[]}},{\"source\":\"MAP2K1\",\"target\":\"GSK3B\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"PhosphoSite:17188038;ProtMapper:15020233;KEA:16964243;PhosphoSite:14617795;KEA:15020233;KEA:17192257;KEA:8382613;PhosphoSite:18547980;PhosphoSite:30711629;KEA:17081983;phosphoELM:15020233;SIGNOR:15020233;PhosphoSite:35019937;PhosphoSite:21105670\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"MAPK1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"MAPK1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"IntAct:23584453;Adhesome:10996427;DIP:23584453;HPRD:10996427\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"SHC1\",\"effect\":\"undefined\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"undefined\",\"references\":\"IntAct:23584453;Adhesome:10996427;DIP:23584453;HPRD:10996427\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"GAB1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ProtMapper:15379552;HPRD:15379552;NetPath:12008033;phosphoELM:15379552;KEA:15379552;Adhesome:10593929;ELM:26538579;PhosphoSite:15379552;Adhesome:15379552;SPIKE:12008033;SPIKE_LC:12008033;SIGNOR:15379552\"},\"edits\":[]}},{\"source\":\"PIK3R1\",\"target\":\"MAPK1\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"FOXO3\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":\"SIGNOR:18204439;ProtMapper:29445193;PhosphoSite:18204439;PhosphoSite:22128155;SPIKE_LC:10102273;ProtMapper:18204439\"},\"edits\":[]}},{\"source\":\"MAPK1\",\"target\":\"GSK3B\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":\"PhosphoSite:16039586;SIGNOR:28646232;PhosphoSite:18451303;SIGNOR:16039586;ProtMapper:28646232;phosphoELM:16039586;ProtMapper:16039586;KEA:16039586\"},\"edits\":[]}},{\"source\":\"PTPN11\",\"target\":\"MAPK3\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"HPRD:8197172\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"PTPN11\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"HPRD:8197172;SPIKE:8197172;SPIKE_LC:8197172\"},\"edits\":[]}},{\"source\":\"SHC1\",\"target\":\"MAPK3\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"SHC1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":\"SPIKE:15930121;SPIKE_LC:15930121\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"GAB1\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"ProtMapper:15379552;HPRD:15379552;NetPath:12008033;KEA:15379552;SPIKE:12008033;SPIKE_LC:12008033;SIGNOR:15379552\"},\"edits\":[]}},{\"source\":\"PIK3R1\",\"target\":\"MAPK3\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"FOXO3\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":\"SIGNOR:19282669;ProtMapper:19282669\"},\"edits\":[]}},{\"source\":\"MAPK3\",\"target\":\"GSK3B\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":\"SIGNOR:28646232;SIGNOR:16039586;ProtMapper:28646232;phosphoELM:16039586;ProtMapper:16039586;KEA:16039586\"},\"edits\":[]}}]}"
+  },
+  {
+    "tool_use_id": "toolu_01MZJk9qfp2i2mKKwdDtHVS3",
+    "type": "tool_result",
+    "content": "1:\"internal_edges\":[{\"source\":\"GAB1\",\"target\":\"PTPN11\",\"effect\":\"bimodal\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"bimodal\",\"references\":\"Lit-BM-17:11453982;HINT:12855672;Lit-BM-17:11323411;Adhesome:18577518;HINT:20308328;InnateDB:11027663;CancerCellMap:8596638;IntAct:15574420;HINT:9804835;HINT:20473329;Adhesome:10194437;IntAct:11453982;IntAct:20308328;SPIK"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01TCBqFUCj1EjoMG1R8X79Ex",
+    "name": "Grep",
+    "input": {
+      "pattern": "\"source\":\"[^\"]+\",\"target\":\"[^\"]+\",\"effect\":\"[^\"]+\"",
+      "path": "/home/cyoko/.claude/projects/-home-cyoko-agentic-system-for-modelling/ab7fb150-9ca2-488b-afe8-1f6a6da1ddf5/tool-results/mcp-neko-agent-analyze_gene_set-1794360668356.txt",
+      "output_mode": "content",
+      "-o": true,
+      "head_limit": 0
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01TCBqFUCj1EjoMG1R8X79Ex",
+    "type": "tool_result",
+    "content": "1:\"source\":\"GAB1\",\"target\":\"PTPN11\",\"effect\":\"bimodal\"\n1:\"source\":\"PTPN11\",\"target\":\"GAB1\",\"effect\":\"bimodal\"\n1:\"source\":\"PTPN11\",\"target\":\"PIK3R1\",\"effect\":\"bimodal\"\n1:\"source\":\"PTPN11\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"GAB1\",\"target\":\"SHC1\",\"effect\":\"undefined\"\n1:\"source\":\"SHC1\",\"target\":\"GAB1\",\"effect\":\"stimulation\"\n1:\"source\":\"SHC1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"FOXO3\",\"target\":\"SHC1\",\"effect\":\"undefined\"\n1:\"source\":\"SHC1\",\"target\":\"FOXO3\",\"effect\":\"inhibition\"\n1:\"source\":\"GAB1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"GSK3B\",\"target\":\"GAB1\",\"effect\":\"undefined\"\n1:\"source\":\"GAB1\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"PIK3R1\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"NEK6\",\"target\":\"EML4\",\"effect\":\"bimodal\"\n1:\"source\":\"ALK\",\"target\":\"PTPN11\",\"effect\":\"stimulation\"\n1:\"source\":\"ALK\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"ALK\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"GSK3B\",\"target\":\"HSP90AA1\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"GRB2\",\"effect\":\"stimulation\"\n1:\"source\":\"GRB2\",\"target\":\"PTPN11\",\"effect\":\"undefined\"\n1:\"source\":\"SHC1\",\"target\":\"GRB2\",\"effect\":\"stimulation\"\n1:\"source\":\"GRB2\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"GRB2\",\"effect\":\"stimulation\"\n1:\"source\":\"GRB2\",\"target\":\"GAB1\",\"effect\":\"stimulation\"\n1:\"source\":\"PTPN11\",\"target\":\"SOS1\",\"effect\":\"stimulation\"\n1:\"source\":\"SOS1\",\"target\":\"PTPN11\",\"effect\":\"undefined\"\n1:\"source\":\"SHC1\",\"target\":\"SOS1\",\"effect\":\"stimulation\"\n1:\"source\":\"SOS1\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"SOS1\",\"effect\":\"stimulation\"\n1:\"source\":\"SOS1\",\"target\":\"GAB1\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"SOS1\",\"effect\":\"stimulation\"\n1:\"source\":\"SOS1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"GSK3B\",\"target\":\"SOS1\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"KRAS\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"KRAS\",\"effect\":\"inhibition\"\n1:\"source\":\"PTPN11\",\"target\":\"HRAS\",\"effect\":\"stimulation\"\n1:\"source\":\"HRAS\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"HRAS\",\"effect\":\"stimulation\"\n1:\"source\":\"HRAS\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"GSK3B\",\"target\":\"HRAS\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"NRAS\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"NRAS\",\"effect\":\"inhibition\"\n1:\"source\":\"PTPN11\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\"\n1:\"source\":\"SHC1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\"\n1:\"source\":\"GSK3B\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\"\n1:\"source\":\"MAP2K1\",\"target\":\"GSK3B\",\"effect\":\"stimulation\"\n1:\"source\":\"PTPN11\",\"target\":\"MAPK1\",\"effect\":\"stimulation\"\n1:\"source\":\"SHC1\",\"target\":\"MAPK1\",\"effect\":\"stimulation\"\n1:\"source\":\"MAPK1\",\"target\":\"SHC1\",\"effect\":\"undefined\"\n1:\"source\":\"MAPK1\",\"target\":\"GAB1\",\"effect\":\"bimodal\"\n1:\"source\":\"PIK3R1\",\"target\":\"MAPK1\",\"effect\":\"inhibition\"\n1:\"source\":\"MAPK1\",\"target\":\"FOXO3\",\"effect\":\"inhibition\"\n1:\"source\":\"MAPK1\",\"target\":\"GSK3B\",\"effect\":\"inhibition\"\n1:\"source\":\"PTPN11\",\"target\":\"MAPK3\",\"effect\":\"stimulation\"\n1:\"source\":\"MAPK3\",\"target\":\"PTPN11\",\"effect\":\"bimodal\"\n1:\"source\":\"SHC1\",\"target\":\"MAPK3\",\"effect\":\"stimulation\"\n1:\"source\":\"MAPK3\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"MAPK3\",\"target\":\"GAB1\",\"effect\":\"bimodal\"\n1:\"source\":\"PIK3R1\",\"target\":\"MAPK3\",\"effect\":\"inhibition\"\n1:\"source\":\"MAPK3\",\"target\":\"FOXO3\",\"effect\":\"inhibition\"\n1:\"source\":\"MAPK3\",\"target\":\"GSK3B\",\"effect\":\"inhibition\"\n1:\"source\":\"PTPN11\",\"target\":\"PIK3CA\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3CA\",\"target\":\"PTPN11\",\"effect\":\"stimulation\"\n1:\"source\":\"SHC1\",\"target\":\"PIK3CA\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"PIK3CA\",\"effect\":\"bimodal\"\n1:\"source\":\"PIK3CA\",\"target\":\"GAB1\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"PIK3CA\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3CA\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"FOXO3\",\"target\":\"PIK3CA\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3CA\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"SHC1\",\"target\":\"PTEN\",\"effect\":\"inhibition\"\n1:\"source\":\"PTEN\",\"target\":\"SHC1\",\"effect\":\"inhibition\"\n1:\"source\":\"PTEN\",\"target\":\"PIK3R1\",\"effect\":\"inhibition\"\n1:\"source\":\"PTEN\",\"target\":\"FOXO3\",\"effect\":\"undefined\"\n1:\"source\":\"GSK3B\",\"target\":\"PTEN\",\"effect\":\"inhibition\"\n1:\"source\":\"PTEN\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"AKT1\",\"effect\":\"stimulation\"\n1:\"source\":\"SHC1\",\"target\":\"AKT1\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"AKT1\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"AKT1\",\"effect\":\"stimulation\"\n1:\"source\":\"AKT1\",\"target\":\"PIK3R1\",\"effect\":\"undefined\"\n1:\"source\":\"AKT1\",\"target\":\"FOXO3\",\"effect\":\"bimodal\"\n1:\"source\":\"GSK3B\",\"target\":\"AKT1\",\"effect\":\"stimulation\"\n1:\"source\":\"AKT1\",\"target\":\"GSK3B\",\"effect\":\"bimodal\"\n1:\"source\":\"SHC1\",\"target\":\"MTOR\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"MTOR\",\"effect\":\"stimulation\"\n1:\"source\":\"MTOR\",\"target\":\"FOXO3\",\"effect\":\"undefined\"\n1:\"source\":\"GSK3B\",\"target\":\"MTOR\",\"effect\":\"undefined\"\n1:\"source\":\"MTOR\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"RPS6KB1\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"RPS6KB1\",\"effect\":\"stimulation\"\n1:\"source\":\"RPS6KB1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"RPS6KB1\",\"target\":\"FOXO3\",\"effect\":\"undefined\"\n1:\"source\":\"GSK3B\",\"target\":\"RPS6KB1\",\"effect\":\"undefined\"\n1:\"source\":\"RPS6KB1\",\"target\":\"GSK3B\",\"effect\":\"bimodal\"\n1:\"source\":\"NEK6\",\"target\":\"RPS6KB1\",\"effect\":\"stimulation\"\n1:\"source\":\"RPS6KB1\",\"target\":\"NEK6\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"JAK2\",\"effect\":\"bimodal\"\n1:\"source\":\"JAK2\",\"target\":\"PTPN11\",\"effect\":\"stimulation\"\n1:\"source\":\"JAK2\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"JAK2\",\"target\":\"GAB1\",\"effect\":\"stimulation\"\n1:\"source\":\"JAK2\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"PTPN11\",\"target\":\"STAT3\",\"effect\":\"bimodal\"\n1:\"source\":\"STAT3\",\"target\":\"PTPN11\",\"effect\":\"bimodal\"\n1:\"source\":\"SHC1\",\"target\":\"STAT3\",\"effect\":\"undefined\"\n1:\"source\":\"PIK3R1\",\"target\":\"STAT3\",\"effect\":\"stimulation\"\n1:\"source\":\"FOXO3\",\"target\":\"STAT3\",\"effect\":\"undefined\"\n1:\"source\":\"GSK3B\",\"target\":\"STAT3\",\"effect\":\"undefined\"\n1:\"source\":\"NEK6\",\"target\":\"STAT3\",\"effect\":\"stimulation\"\n1:\"source\":\"GAB1\",\"target\":\"PLCG1\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"PLCG1\",\"effect\":\"stimulation\"\n1:\"source\":\"NEK6\",\"target\":\"NEK9\",\"effect\":\"undefined\"\n1:\"source\":\"NEK9\",\"target\":\"NEK6\",\"effect\":\"stimulation\"\n1:\"source\":\"NEK6\",\"target\":\"KIF11\",\"effect\":\"stimulation\"\n1:\"source\":\"PTPN11\",\"target\":\"EGFR\",\"effect\":\"inhibition\"\n1:\"source\":\"EGFR\",\"target\":\"PTPN11\",\"effect\":\"stimulation\"\n1:\"source\":\"EGFR\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"EGFR\",\"target\":\"GAB1\",\"effect\":\"stimulation\"\n1:\"source\":\"EGFR\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"EGFR\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"ERBB2\",\"effect\":\"inhibition\"\n1:\"source\":\"ERBB2\",\"target\":\"PTPN11\",\"effect\":\"stimulation\"\n1:\"source\":\"ERBB2\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"PIK3R1\",\"target\":\"ERBB2\",\"effect\":\"undefined\"\n1:\"source\":\"ERBB2\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"PTPN11\",\"target\":\"ERBB3\",\"effect\":\"inhibition\"\n1:\"source\":\"ERBB3\",\"target\":\"PTPN11\",\"effect\":\"stimulation\"\n1:\"source\":\"ERBB3\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"ERBB3\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"PTPN11\",\"target\":\"EGF\",\"effect\":\"stimulation\"\n1:\"source\":\"EGF\",\"target\":\"PTPN11\",\"effect\":\"undefined\"\n1:\"source\":\"EGF\",\"target\":\"SHC1\",\"effect\":\"stimulation\"\n1:\"source\":\"EGF\",\"target\":\"GAB1\",\"effect\":\"undefined\"\n1:\"source\":\"EGF\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"EGF\",\"target\":\"FOXO3\",\"effect\":\"undefined\"\n1:\"source\":\"EGF\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"NRG1\",\"effect\":\"inhibition\"\n1:\"source\":\"NRG1\",\"target\":\"PTPN11\",\"effect\":\"stimulation\"\n1:\"source\":\"NRG1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\"\n1:\"source\":\"FOXO3\",\"target\":\"BCL2L11\",\"effect\":\"bimodal\"\n1:\"source\":\"GSK3B\",\"target\":\"BCL2L11\",\"effect\":\"undefined\"\n1:\"source\":\"GSK3B\",\"target\":\"BCL2\",\"effect\":\"inhibition\"\n1:\"source\":\"GSK3B\",\"target\":\"MCL1\",\"effect\":\"inhibition\"\n1:\"source\":\"PIK3R1\",\"target\":\"CCND1\",\"effect\":\"stimulation\"\n1:\"source\":\"GSK3B\",\"target\":\"CCND1\",\"effect\":\"bimodal\"\n1:\"source\":\"CCND1\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"PIK3R1\",\"target\":\"MYC\",\"effect\":\"stimulation\"\n1:\"source\":\"GSK3B\",\"target\":\"MYC\",\"effect\":\"bimodal\"\n1:\"source\":\"MYC\",\"target\":\"GSK3B\",\"effect\":\"undefined\"\n1:\"source\":\"PTPN11\",\"target\":\"CDKN1B\",\"effect\":\"stimulation\"\n1:\"source\":\"FOXO3\",\"target\":\"CDKN1B\",\"effect\":\"bimodal\"\n1:\"source\":\"CDKN1B\",\"target\":\"FOXO3\",\"effect\":\"undefined\"\n1:\"source\":\"GSK3B\",\"target\":\"CDKN1B\",\"effect\":\"stimulation\""
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01FiFHUNqrWi6Yy7gicEY1PL",
+    "name": "Grep",
+    "input": {
+      "pattern": "\"source\":\"[^\"]+\",\"target\":\"[^\"]+\",\"effect\":\"[^\"]+\",\"provenance\":\\{\"origin\":\"resource\",\"original\":\\{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"[^\"]+\",\"references\":null",
+      "path": "/home/cyoko/.claude/projects/-home-cyoko-agentic-system-for-modelling/ab7fb150-9ca2-488b-afe8-1f6a6da1ddf5/tool-results/mcp-neko-agent-analyze_gene_set-1794360668356.txt",
+      "output_mode": "content",
+      "-o": true,
+      "head_limit": 0
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01FiFHUNqrWi6Yy7gicEY1PL",
+    "type": "tool_result",
+    "content": "1:\"source\":\"GAB1\",\"target\":\"KRAS\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null\n1:\"source\":\"GAB1\",\"target\":\"HRAS\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"GAB1\",\"target\":\"NRAS\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null\n1:\"source\":\"PTPN11\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"SHC1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"GAB1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PIK3R1\",\"target\":\"MAP2K1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PTPN11\",\"target\":\"MAPK1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PIK3R1\",\"target\":\"MAPK1\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null\n1:\"source\":\"SHC1\",\"target\":\"MAPK3\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PIK3R1\",\"target\":\"MAPK3\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null\n1:\"source\":\"PTPN11\",\"target\":\"AKT1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"SHC1\",\"target\":\"AKT1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"GAB1\",\"target\":\"AKT1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"SHC1\",\"target\":\"MTOR\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PIK3R1\",\"target\":\"MTOR\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"RPS6KB1\",\"target\":\"SHC1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"JAK2\",\"target\":\"GAB1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PIK3R1\",\"target\":\"PLCG1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PTPN11\",\"target\":\"EGF\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PTPN11\",\"target\":\"NRG1\",\"effect\":\"inhibition\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"inhibition\",\"references\":null\n1:\"source\":\"NRG1\",\"target\":\"PTPN11\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"NRG1\",\"target\":\"PIK3R1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PIK3R1\",\"target\":\"CCND1\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null\n1:\"source\":\"PIK3R1\",\"target\":\"MYC\",\"effect\":\"stimulation\",\"provenance\":{\"origin\":\"resource\",\"original\":{\"origin\":\"resource\",\"database_name\":\"OmniPath\",\"effect\":\"stimulation\",\"references\":null"
+  },
+  {
+    "type": "tool_use",
+    "id": "toolu_01Mp8sG164nARNxFeoBzkT4F",
+    "name": "SubagentHandback",
+    "input": {
+      "message": "## NeKo exploratory build after the 2.5.2 / 1.10.3 upgrade (not a candidate model)\n\n**Verdict: ATTACHED.** The NeKo transport works under the `mcp__neko-agent__*` namespace. The build succeeded, all 44 genes were found in OmniPath, and nothing was dropped.\n\n### Identifiers\n- Session ID: `77ef5582-f22b-410e-96d7-e6947e96615e` (label \"EXPLORATORY 2.5.2 max_len=1 seeds+7 candidates \u2014 not a candidate\")\n- network_id: `81647778-d102-43ea-95b3-20ed9a7234ba`\n- state_id: `1`. Construction is the only topology operation; there was no earlier state.\n- database_name: OmniPath\n\n### Settings passed explicitly to `create_network`\ndatabase='omnipath', only_signed=False, consensus=True, max_len=1, path_policy='one_shortest', reuse_policy='discovered_paths', verbosity='summary'.\n\nWith max_len=1, only direct database edges between the requested genes can enter. No intermediate nodes were added (44 nodes = 44 requested).\n\n### Build result, verbatim (no separate warning was emitted)\n\"Seed construction with connection completion. Network created: session=77ef5582-f22b-410e-96d7-e6947e96615e nodes=44 edges=481. Check connectivity via analyze_connectivity(). Set verbosity='preview' or 'full' for more details.\"\n\n### Size and connectivity\n- `status`: 44 nodes, 481 interactions.\n- `analyze_connectivity`: 0 isolated nodes, all nodes have interactions, 1 component of size 44 (average degree 21.86).\n\n### Seed coverage (`analyze_gene_set`, all 44 genes)\n- Requested 44, resolved 44, **missing 0 (`missing_genes: []`)**.\n- No absent or unresolved genes, so the 2.5.2 silent seed drop did not happen.\n- Internal edges 481, boundary edges 0, induced isolates 0, 1 weak component of size 44.\n\n### Edges the seven candidates bring in\nI made one extra read-only `analyze_gene_set` call on just the 7 candidates. Its full output was too large to return, so it was saved to a tool-result file. I extracted the edge rows from that file with Grep; it is not a project file. The counts reconcile (13 internal + 142 boundary).\n\n- **155 edges touch at least one candidate:**\n  - 13 are between candidates.\n  - 142 link a candidate to a base seed.\n- 481 \u2212 155 = 326 edges have only base-seed endpoints. I am inferring that this matches the 37-seed max_len=1 base. I did not open the earlier base session to compare.\n- By effect, the 155 split into 81 stimulation, 19 inhibition, 18 bimodal and 37 undefined.\n  - Bimodal edges would block BNET export. Undefined edges would be removed by the workflow's standard cleanup.\n- Among the candidates, NEK6 has no edge to any other candidate. The other six form one cluster.\n\nEdges per candidate (internal + boundary = total):\n\n| Candidate | Internal | Boundary | Total |\n|---|---|---|---|\n| PTPN11 | 4 | 30 | 34 |\n| GSK3B | 4 | 28 | 32 |\n| PIK3R1 | 4 | 25 | 29 |\n| SHC1 | 5 | 23 | 28 |\n| GAB1 | 7 | 17 | 24 |\n| FOXO3 | 2 | 12 | 14 |\n| NEK6 | 0 | 7 | 7 |\n\n**Between candidates (13):**\n- GAB1>PTPN11 bimodal\n- PTPN11>GAB1 bimodal\n- PTPN11>PIK3R1 bimodal\n- PTPN11>GSK3B undefined\n- GAB1>SHC1 undefined\n- SHC1>GAB1 stimulation\n- SHC1>PIK3R1 stimulation\n- FOXO3>SHC1 undefined\n- SHC1>FOXO3 inhibition\n- GAB1>PIK3R1 stimulation\n- GSK3B>GAB1 undefined\n- GAB1>GSK3B undefined\n- PIK3R1>GSK3B undefined\n\n**Candidate to base seed (142), grouped by candidate.** Each edge is listed once, under the first candidate it touches in this order. Effect codes: + stimulation, \u2212 inhibition, B bimodal, U undefined.\n\n- **NEK6:** NEK6>EML4 B, NEK6>RPS6KB1 +, RPS6KB1>NEK6 U, NEK6>STAT3 +, NEK6>NEK9 U, NEK9>NEK6 +, NEK6>KIF11 +\n- **PTPN11:**\n  - ALK>PTPN11 +\n  - with GRB2 and SOS1: PTPN11>GRB2 +, GRB2>PTPN11 U, PTPN11>SOS1 +, SOS1>PTPN11 U\n  - to RAS: PTPN11>KRAS +, PTPN11>HRAS +, PTPN11>NRAS +\n  - with MAPK pathway: PTPN11>MAP2K1 +, PTPN11>MAPK1 +, PTPN11>MAPK3 +, MAPK3>PTPN11 B\n  - with PI3K/AKT: PTPN11>PIK3CA +, PIK3CA>PTPN11 +, PTPN11>AKT1 +\n  - with JAK2/STAT3: PTPN11>JAK2 B, JAK2>PTPN11 +, PTPN11>STAT3 B, STAT3>PTPN11 B\n  - with receptors and ligands: PTPN11>EGFR \u2212, EGFR>PTPN11 +, PTPN11>ERBB2 \u2212, ERBB2>PTPN11 +, PTPN11>ERBB3 \u2212, ERBB3>PTPN11 +, PTPN11>EGF +, EGF>PTPN11 U, PTPN11>NRG1 \u2212, NRG1>PTPN11 +\n  - PTPN11>CDKN1B +\n- **SHC1:**\n  - ALK>SHC1 +\n  - with GRB2, SOS1 and RAS: SHC1>GRB2 +, GRB2>SHC1 +, SHC1>SOS1 +, SOS1>SHC1 +, HRAS>SHC1 +\n  - with MAPK pathway: SHC1>MAP2K1 +, SHC1>MAPK1 +, MAPK1>SHC1 U, SHC1>MAPK3 +, MAPK3>SHC1 +\n  - with PI3K/AKT/mTOR: SHC1>PIK3CA +, SHC1>PTEN \u2212, PTEN>SHC1 \u2212, SHC1>AKT1 +, SHC1>MTOR +, RPS6KB1>SHC1 +\n  - with JAK2/STAT3: JAK2>SHC1 +, SHC1>STAT3 U\n  - from receptors and ligands: EGFR>SHC1 +, ERBB2>SHC1 +, ERBB3>SHC1 +, EGF>SHC1 +\n- **GAB1:**\n  - with GRB2 and SOS1: GAB1>GRB2 +, GRB2>GAB1 +, GAB1>SOS1 +, SOS1>GAB1 +\n  - to RAS: GAB1>KRAS \u2212, GAB1>HRAS +, GAB1>NRAS \u2212\n  - with MAPK pathway: GAB1>MAP2K1 +, MAPK1>GAB1 B, MAPK3>GAB1 B\n  - with PI3K/AKT: GAB1>PIK3CA B, PIK3CA>GAB1 +, GAB1>AKT1 +\n  - others: JAK2>GAB1 +, GAB1>PLCG1 +, EGFR>GAB1 +, EGF>GAB1 U\n- **PIK3R1:**\n  - with SOS1 and RAS: PIK3R1>SOS1 +, SOS1>PIK3R1 +, HRAS>PIK3R1 +\n  - to MAPK pathway: PIK3R1>MAP2K1 +, PIK3R1>MAPK1 \u2212, PIK3R1>MAPK3 \u2212\n  - with PI3K/AKT/mTOR: PIK3R1>PIK3CA +, PIK3CA>PIK3R1 +, PTEN>PIK3R1 \u2212, PIK3R1>AKT1 +, AKT1>PIK3R1 U, PIK3R1>MTOR +, PIK3R1>RPS6KB1 +, RPS6KB1>PIK3R1 +\n  - others: JAK2>PIK3R1 +, PIK3R1>STAT3 +, PIK3R1>PLCG1 +\n  - with receptors and ligands: EGFR>PIK3R1 +, PIK3R1>ERBB2 U, ERBB2>PIK3R1 +, ERBB3>PIK3R1 +, EGF>PIK3R1 +, NRG1>PIK3R1 +\n  - to outputs: PIK3R1>CCND1 +, PIK3R1>MYC +\n- **FOXO3:**\n  - from MAPK: MAPK1>FOXO3 \u2212, MAPK3>FOXO3 \u2212\n  - with PI3K/AKT/mTOR: FOXO3>PIK3CA +, PTEN>FOXO3 U, AKT1>FOXO3 B, MTOR>FOXO3 U, RPS6KB1>FOXO3 U\n  - others: FOXO3>STAT3 U, EGF>FOXO3 U\n  - with outputs: FOXO3>BCL2L11 B, FOXO3>CDKN1B B, CDKN1B>FOXO3 U\n- **GSK3B:**\n  - ALK>GSK3B U, GSK3B>HSP90AA1 U\n  - to SOS1 and RAS: GSK3B>SOS1 U, GSK3B>HRAS U\n  - with MAPK pathway: GSK3B>MAP2K1 +, MAP2K1>GSK3B +, MAPK1>GSK3B \u2212, MAPK3>GSK3B \u2212\n  - with PI3K/AKT/mTOR: PIK3CA>GSK3B U, GSK3B>PTEN \u2212, PTEN>GSK3B U, GSK3B>AKT1 +, AKT1>GSK3B B, GSK3B>MTOR U, MTOR>GSK3B U, GSK3B>RPS6KB1 U, RPS6KB1>GSK3B B\n  - others: GSK3B>STAT3 U, EGFR>GSK3B U, EGF>GSK3B U\n  - to apoptosis: GSK3B>BCL2L11 U, GSK3B>BCL2 \u2212, GSK3B>MCL1 \u2212\n  - with outputs: GSK3B>CCND1 B, CCND1>GSK3B U, GSK3B>MYC B, MYC>GSK3B U, GSK3B>CDKN1B +\n\n**25 of these edges have no OmniPath reference at all (`references: null`):**\n- GAB1>KRAS \u2212, GAB1>HRAS +, GAB1>NRAS \u2212\n- PTPN11>MAP2K1 +, SHC1>MAP2K1 +, GAB1>MAP2K1 +, PIK3R1>MAP2K1 +\n- PTPN11>MAPK1 +, PIK3R1>MAPK1 \u2212, SHC1>MAPK3 +, PIK3R1>MAPK3 \u2212\n- PTPN11>AKT1 +, SHC1>AKT1 +, GAB1>AKT1 +\n- SHC1>MTOR +, PIK3R1>MTOR +, RPS6KB1>SHC1 +\n- JAK2>GAB1 +, PIK3R1>PLCG1 +\n- PTPN11>EGF +, PTPN11>NRG1 \u2212, NRG1>PTPN11 +, NRG1>PIK3R1 +\n- PIK3R1>CCND1 +, PIK3R1>MYC +\n\nSeveral other edges rest on a single ProtMapper, KEA or PhosphoSite record.\n\n### Files on the server (not captured into the repository; capture is up to you)\n- SIF: `/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/77ef5582-f22b-410e-96d7-e6947e96615e/Network.sif` (384797 bytes)\n- `export_network(format='sif')` also wrote a history file (curation_file): `/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/77ef5582-f22b-410e-96d7-e6947e96615e/Network.761c7108b67549ce9a2664f3b5f2bcff.history.json` (1308577 bytes)\n- No nodes were renamed and no duplicate rules were removed.\n\n### What I did and did not do\n- **Topology changes:** none beyond the authorized `create_network` (state 1).\n- **Workflow recommendations not acted on:**\n  - The workflow skill would normally resolve or remove the 18 candidate-linked bimodal edges and 37 undefined edges listed above, plus any in the base-only part, which I did not count.\n  - Removing them would cut most GSK3B and FOXO3 links, and the NEK6>EML4 link.\n  - This network is exploratory and not to be exported, so I report them only.\n- **Exports:**\n  - No BNET export.\n  - No `export_neko_handoff`, `export_biomass_handoff` or `export_handoff_bundle` call.\n  - This build is never to be promoted.\n- **Files:** I wrote none, and I did not write `report.md` because you told me not to write any file. I read no project files.\n\n### Uncertainties\n- The 326 base-only edge count is not checked against the earlier base session.\n- OmniPath's release version is not tracked by the server.\n- The number of database edges a candidate brings is not evidence that the candidate is scientifically relevant.\n\n**Recommended next decision:** you and the researcher decide which candidates, if any, are worth a literature review. My rough reading:\n- PTPN11, SHC1, GAB1 and PIK3R1 add dense RTK/RAS/PI3K adaptor wiring, but many of their edges are unreferenced or bimodal.\n- GSK3B mostly adds undefined or bimodal edges.\n- NEK6's only link to EML4 is bimodal.\n\nThe literature queue would be the per-candidate edge lists above, with priority on the unreferenced and bimodal edges.\n\nNo `clarification_required` block."
+    },
+    "caller": {
+      "type": "direct"
+    }
+  },
+  {
+    "tool_use_id": "toolu_01Mp8sG164nARNxFeoBzkT4F",
+    "type": "tool_result",
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"success\":true,\"message\":\"Report delivered to your caller.\"}"
+      }
+    ]
+  }
+]
