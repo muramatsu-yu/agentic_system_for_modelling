@@ -1,0 +1,11 @@
+# Structural check of the exported state-1 SIF (orchestrator; not a scripts/validate result)
+# Date (UTC): 2026-11-12T09:38:55+00:00
+# Input: runs/orchestrator/topology-round4/state1/Network.sif
+
+edges 117; nodes 38
+effects: {'stimulation': 82, 'inhibition': 35}
+no incoming: ['EGF', 'EML4_V3_MT_association', 'NRG1']
+no outgoing: ['CASP3', 'CCND1', 'KIF11', 'MT_stabilization', 'PLCG1']
+weak components: 1
+  component (38): AKT1 ALK BAD BCL2 BCL2L11 BRAF CASP3 CCND1 CDKN1B EGF EGFR EML4 EML4_V3_MT_association ERBB2 ERBB3 GRB2 HRAS HSP90AA1 JAK2 KIF11 KRAS MAP2K1 MAPK1 MAPK3 MCL1 MTOR MT_stabilization MYC NEK7 NEK9 NRAS NRG1 PIK3CA PLCG1 RAF1 RPS6KB1 SOS1 STAT3
+exit status: 0

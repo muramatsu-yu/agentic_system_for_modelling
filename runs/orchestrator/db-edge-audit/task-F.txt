@@ -1,0 +1,39 @@
+Bounded edge-audit task (database-signed edges, topology stage, EML4-ALK V1 Boolean model).
+
+neko_session_id: 025c0396-58db-4c89-9821-144a5b7d5880  (max_len=1 base build of the 37 MODEL_SPEC seeds, OmniPath, consensus=True; the base topology for curation; these edges are unchanged in the curated candidate)
+
+Biological context: human; generic ALK-positive lung adenocarcinoma (NSCLC) cell driven by the EML4-ALK variant 1 fusion; asynchronous stochastic Boolean model (MaBoSS) with readouts for proliferation, apoptosis, ERK/AKT/STAT3 survival signalling and EMT/migration; perturbations ALK TKI, EGF, heregulin (NRG1). Generic (non-NSCLC) mechanistic evidence is acceptable for canonical signalling edges, but record the context of every source.
+
+Purpose: each edge below carries a CONSENSUS SIGN in OmniPath and would enter the model as database-default, but an orchestrator structural audit flagged it as possibly reverse-direction (downstream acting on upstream, or a binding record read as causal), sign-suspicious (conflicting with a paralog or with canonical biology), or a positive/negative loop that materially changes dynamics. For each edge decide, separately: (1) existence of a causal regulation IN THE STATED DIRECTION source -> target (not just physical binding or complex co-membership); (2) whether the database sign is correct (activation / inhibition); (3) directness (direct vs via intermediates; name them); (4) Boolean role: is the source SUFFICIENT to activate/inhibit the target on its own, or only amplifying/permissive (requires another input), which matters because OR-combined positive loops can latch ON. If the record reflects only binding, the reverse direction, or co-mention, say so and use verdict "contradicted" or "insufficient evidence" with interaction_type "binding" or "unclear". If the sign is context-dependent, use "context-dependent" and say which sign dominates in growth-factor/oncogenic signalling in epithelial cancer cells, if the abstracts allow.
+
+Retrieval rules: start from the linked PMIDs given (from the OmniPath record; where an edge has more than 10, the 10 shown are a curated-source-first sample: state in the report that the review is a sample of N linked references). Fetch metadata in batches of at most 8. At most ONE search_articles call per edge, only if the linked PMIDs do not resolve direction/sign. No web search. Abstract-level access must be stated as such; do not overstate. Do not infer from titles. Do not open any SIF or queue file; everything you need is inline.
+
+Output: one immutable report per edge at evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/{SOURCE}__{TARGET}.md (exact symbols as given), standard template plus required fenced yaml JSON footer. Footer "edge" = the literal triple below including the database effect ("stimulation"/"inhibition"); neko_session_id = the full ID above. supporting_pmids and excluded_pmids disjoint and matching the Supporting/Excluded sections; "supported" requires at least one supporting PMID. In the Evidence summary state explicitly: "Proposed sign for the model: activation | inhibition | none (remove edge)", "Directness: direct | indirect via ...", and "Boolean role: sufficient | amplifying/permissive | n.a.". Do not overwrite any existing file; if a target path exists, stop for that edge and report it. Read every report back after writing. Final answer: only the pointer lines plus any incomplete edges.
+
+Edges (literal [source, database_effect, target]):
+- ["PIK3CA", "stimulation", "HRAS"] linked PMIDs (11 unique; curated-source first, up to 10 shown): 8665852, 9150145, 9113989, 10592173, 10783161, 14724584, 17540175, 24412244, 9931431, 8052307
+- ["RPS6KB1", "stimulation", "PIK3CA"] linked PMIDs (1 unique; curated-source first, up to 10 shown): 11279232
+- ["MTOR", "stimulation", "AKT1"] linked PMIDs (73 unique; curated-source first, up to 10 shown): 10910062, 14970221, 11438723, 24670654, 25241761, 35512704, 15718470, 19844585, 20489726, 21157483
+- ["RPS6KB1", "inhibition", "MTOR"] linked PMIDs (56 unique; curated-source first, up to 10 shown): 10567431, 11914378, 14679009, 15760907, 15896331, 15899889, 16922504, 28270148, 10910062, 18691976
+- ["AKT1", "stimulation", "CASP3"] linked PMIDs (2 unique; curated-source first, up to 10 shown): 12124386, 17544405
+- ["ERBB2", "inhibition", "AKT1"] linked PMIDs (1 unique; curated-source first, up to 10 shown): 17496910
+- ["AKT1", "stimulation", "HSP90AA1"] linked PMIDs (9 unique; curated-source first, up to 10 shown): 25714412, 10995457, 19356729, 12586360, 15843522, 35512704, 16189514, 22504172, 32707033
+- ["STAT3", "stimulation", "HSP90AA1"] linked PMIDs (4 unique; curated-source first, up to 10 shown): 12559950, 34987637, 16189514, 18266962
+- ["MYC", "stimulation", "HSP90AA1"] linked PMIDs (1 unique; curated-source first, up to 10 shown): 12644583
+- ["CDKN1B", "inhibition", "HSP90AA1"] linked PMIDs (0 unique; curated-source first, up to 10 shown): none
+- ["AKT1", "inhibition", "PTEN"] linked PMIDs (11 unique; curated-source first, up to 10 shown): 10866658, 12077256, 12297295, 10592173, 10790335, 19903340, 20596030, 20605778, 11035045, 15987703
+- ["AKT1", "stimulation", "MAPK1"] linked PMIDs (1 unique; curated-source first, up to 10 shown): 20693286
+- ["MAPK1", "stimulation", "CDKN1B"] linked PMIDs (7 unique; curated-source first, up to 10 shown): 10831586, 15212693, 23029392, 12042314, 12700233, 15735731, 9192873
+
+Additional notes for this cluster (PI3K/AKT/mTOR, HSP90 inputs, apoptosis):
+- PIK3CA -> HRAS: PI3K is normally a RAS effector; state whether PI3K activates HRAS (reverse of canonical) or the record reflects binding.
+- RPS6KB1 -> PIK3CA (stimulation): consider S6K1 -| IRS1 negative feedback onto PI3K; state the dominant sign.
+- MTOR -> AKT1: the MTOR node conflates mTORC1 and mTORC2; state whether the evidence is mTORC2 (Ser473) and whether it is sufficient or permissive for AKT1 activity (PI3K/PDK1 also required); AKT1 -> MTOR also exists, so this is a positive 2-cycle.
+- RPS6KB1 -| MTOR: state which complex/site and whether inhibition is the supported sign.
+- AKT1 -> CASP3 (stimulation): AKT is generally anti-apoptotic; state whether activation is supported.
+- ERBB2 -| AKT1 (inhibition): ERBB2 usually activates PI3K/AKT; state whether inhibition is supported.
+- AKT1 -> HSP90AA1, STAT3 -> HSP90AA1, MYC -> HSP90AA1, CDKN1B -| HSP90AA1: in this model HSP90AA1 represents chaperone availability for clients (HSP90AA1 -> EML4, -> AKT1, -> EGFR, -> ERBB2, -> RAF1 already exist). State whether each record is causal regulation of HSP90 expression/activity in the stated direction (e.g. STAT3/HSF1-type transcription, AKT phosphorylation of HSP90), or client binding read in the reverse direction, and whether such regulation is plausibly rate-limiting for an abundant chaperone. These incoming edges close many positive loops.
+- CDKN1B -| HSP90AA1 has no linked reference: you may use ONE search; otherwise verdict "insufficient evidence".
+- AKT1 -| PTEN: state mechanism and whether inhibition is supported.
+- AKT1 -> MAPK1: AKT usually inhibits RAF (AKT1 -| RAF1 and AKT1 -| BRAF are in the network); state whether AKT activates ERK2.
+- MAPK1 -> CDKN1B (stimulation): the paralog edge MAPK3 -| CDKN1B is inhibition; state whether ERK2 activates or inhibits p27 (e.g. S10/T187 phosphorylation, degradation).

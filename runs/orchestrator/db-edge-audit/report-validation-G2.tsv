@@ -1,0 +1,7 @@
+MAPK1->MAPK3	ok	contradicted	medium	sign=none (remove edge). Directness: n.a. — no causal relation established; the available evide	role=n.a.	60f13b8ffc44
+MAPK1->JAK2	ok	supported	low	sign=inhibition. Directness: indirect via an unidentified MEK1-downstream kinase cannot be excl	role=amplifying/permissive — ERK dampens JAK2 output rather than abolishing it (Ser523-mutant J	b572f83e2606
+MAPK3->JAK2	ok	supported	low	sign=inhibition. Directness: indirect — the demonstrated dependency is on MEK1 activity, and a 	role=amplifying/permissive — attenuation of JAK2 activity rather than abolition; not sufficient	7c7a9c7b1537
+MYC->MAPK1	ok	contradicted	medium	sign=none (remove edge). Directness: n.a. — no causal MYC -> MAPK1 relation is established; the	role=n.a.	4e8b2dad1b74
+MYC->STAT3	ok	insufficient evidence	low	sign=none (remove edge) unless a direction-matched primary source is produced. Directness: not 	role=n.a.	563b0127451a
+CCND1->STAT3	ok	supported	medium	sign=inhibition. Directness: direct — cyclin D1 binds the STAT3 activation domain and co-occupi	role=amplifying/permissive — it dampens STAT3 transcriptional output and nuclear accumulation i	82cf7de7b083
+BCL2->MYC	ok	context-dependent	low	sign=activation (protein stabilisation), if retained. Directness: direct — a physical Bcl2-c-My	role=amplifying/permissive, not sufficient — Bcl2 alone cannot turn MYC ON; it prolongs MYC whe	58583f5e1139

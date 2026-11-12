@@ -1,0 +1,9 @@
+{
+  "Specialist": "network-curator",
+  "Session ID": "81cb64aa-9188-4aa3-b5ce-8257ac6c2209",
+  "Stage": "topology",
+  "Status": "active",
+  "Derived from": "a04af94a-5f64-4857-913d-6d4ca69d2626",
+  "Handoff": "pending",
+  "Artifacts": "Edited-derivative SIF import (parent_manifest Network.sif.lineage.json, derived_from Network.sif of a04af94a). ROUND-4 CANDIDATE topology, not accepted and not reviewed. NeKo network 2874b546-5701-494c-b398-1213866608fd state 1; 38 nodes / 117 edges (82 stimulation / 35 inhibition, 0 bimodal, 0 undefined, 1 weak component). Built by importing runs/orchestrator/topology-round4/eml4alk-v1-round4.sif (sha256 94b78e0d424dbeeae7a6a8ab01ddbd5107d62a47922db997b4def8c77d35edb4, CHANGES.md alongside) carrying 138 removals and the 2 manual non-gene nodes EML4_V3_MT_association and MT_stabilization, then one atomic edit_interactions batch of 4 (3 literature-derived sign flips MAPK3->MAP2K1, RPS6KB1->PIK3CA, MAPK1->CDKN1B to inhibition; 1 manual-literature add EML4->NEK9). Decisions 19-25. Exported SIF /home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/81cb64aa-9188-4aa3-b5ce-8257ac6c2209/Network.sif sha256 dc221133910444cd03046fc51478d64089fe766b2f0f2fae3e6ce5f4c46148c0, verified RESULT MATCH against runs/orchestrator/rule-design/target-edges-v3.json by runs/orchestrator/topology-round4/verify_topology.py (orchestrator-run, exit 0). Provenance preserved through import: 117/117 edges carry provenance, 112 resource / 3 manual / 2 import, 32 edges retain recorded edit records; only the 2 new non-gene edges read references SIF file. No BNET export, no handoff."
+}

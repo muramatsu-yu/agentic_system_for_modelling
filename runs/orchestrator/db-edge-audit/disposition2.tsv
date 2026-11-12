@@ -1,0 +1,253 @@
+source	effect	target	n_refs	action	reason_class	detail	evidence
+ALK	stimulation	GRB2	-	keep	curated-earlier	curated	-
+ALK	stimulation	STAT3	26	keep	database-default	keep-canonical	-
+ALK	stimulation	PLCG1	6	keep	database-default	keep-canonical	-
+ALK	stimulation	MYC	0	remove	mechanistic-shortcut-policy	duplicates ALK -> STAT3 -> MYC	-
+HSP90AA1	stimulation	RAF1	27	keep	database-default	keep-canonical	-
+HSP90AA1	stimulation	PTEN	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+AKT1	stimulation	HSP90AA1	12	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__HSP90AA1.md
+HSP90AA1	stimulation	AKT1	-	keep	curated-earlier	curated	-
+STAT3	stimulation	HSP90AA1	10	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/STAT3__HSP90AA1.md
+HSP90AA1	stimulation	EGFR	-	keep	curated-earlier	curated	-
+HSP90AA1	stimulation	ERBB2	-	keep	curated-earlier	curated	-
+HSP90AA1	stimulation	BCL2	2	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__BCL2.md
+MYC	stimulation	HSP90AA1	2	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MYC__HSP90AA1.md
+CDKN1B	inhibition	HSP90AA1	0	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/CDKN1B__HSP90AA1.md
+SOS1	stimulation	GRB2	182	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/SOS1__GRB2.md
+GRB2	stimulation	SOS1	189	keep	database-default	keep-canonical	-
+GRB2	stimulation	KRAS	0	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> KRAS	-
+GRB2	stimulation	HRAS	5	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> HRAS	-
+GRB2	stimulation	NRAS	0	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> NRAS	-
+GRB2	stimulation	MAP2K1	0	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1	-
+MAPK1	stimulation	GRB2	2	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__GRB2.md
+GRB2	stimulation	MAPK1	2	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK1	-
+MAPK3	stimulation	GRB2	0	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__GRB2.md
+GRB2	stimulation	MAPK3	0	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK3	-
+PTEN	inhibition	GRB2	5	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__GRB2.md
+GRB2	stimulation	AKT1	0	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> KRAS -> PIK3CA -> AKT1	-
+GRB2	stimulation	MTOR	0	remove	mechanistic-shortcut-policy	duplicates GRB2 -> SOS1 -> KRAS -> PIK3CA -> AKT1 -> MTOR	-
+RPS6KB1	stimulation	GRB2	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+JAK2	stimulation	GRB2	8	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/JAK2__GRB2.md
+GRB2	inhibition	STAT3	12	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/GRB2__STAT3.md
+GRB2	stimulation	PLCG1	15	keep	database-default	keep-canonical	-
+EGFR	stimulation	GRB2	145	keep	database-default	keep-canonical	-
+GRB2	stimulation	EGFR	132	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/GRB2__EGFR.md
+ERBB2	stimulation	GRB2	31	keep	database-default	keep-canonical	-
+ERBB3	stimulation	GRB2	14	keep	database-default	keep-canonical	-
+EGF	stimulation	GRB2	4	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> GRB2	-
+SOS1	stimulation	KRAS	5	keep	database-default	keep-canonical	-
+HRAS	stimulation	SOS1	49	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HRAS__SOS1.md
+SOS1	stimulation	HRAS	55	keep	database-default	keep-canonical	-
+SOS1	stimulation	NRAS	7	keep	database-default	keep-canonical	-
+MAP2K1	inhibition	SOS1	0	keep	database-default	keep-feedback-rule-care	-
+SOS1	stimulation	MAP2K1	0	remove	mechanistic-shortcut-policy	duplicates SOS1 -> KRAS -> RAF1 -> MAP2K1	-
+MAPK1	inhibition	SOS1	-	keep	curated-earlier	curated	-
+SOS1	stimulation	MAPK1	3	remove	mechanistic-shortcut-policy	duplicates SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK1	-
+MAPK3	inhibition	SOS1	-	keep	curated-earlier	curated	-
+SOS1	stimulation	MAPK3	0	remove	mechanistic-shortcut-policy	duplicates SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK3	-
+PIK3CA	stimulation	SOS1	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+SOS1	stimulation	PIK3CA	0	remove	mechanistic-shortcut-policy	duplicates SOS1 -> KRAS -> PIK3CA	-
+PTEN	inhibition	SOS1	5	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__SOS1.md
+SOS1	stimulation	AKT1	0	remove	mechanistic-shortcut-policy	duplicates SOS1 -> KRAS -> PIK3CA -> AKT1	-
+SOS1	stimulation	MTOR	0	remove	mechanistic-shortcut-policy	duplicates SOS1 -> KRAS -> PIK3CA -> AKT1 -> MTOR	-
+JAK2	stimulation	SOS1	0	remove	mechanistic-shortcut-policy	duplicates JAK2 -> PLCG1 -> SOS1	-
+PLCG1	stimulation	SOS1	28	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PLCG1__SOS1.md
+EGFR	stimulation	SOS1	13	remove	mechanistic-shortcut-policy	duplicates EGFR -> GRB2 -> SOS1	-
+ERBB2	stimulation	SOS1	2	remove	mechanistic-shortcut-policy	duplicates ERBB2 -> GRB2 -> SOS1	-
+ERBB3	stimulation	SOS1	1	remove	mechanistic-shortcut-policy	duplicates ERBB3 -> GRB2 -> SOS1	-
+EGF	stimulation	SOS1	2	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> GRB2 -> SOS1	-
+KRAS	stimulation	RAF1	63	keep	database-default	keep-canonical	-
+KRAS	stimulation	BRAF	19	keep	database-default	keep-canonical	-
+PIK3CA	stimulation	KRAS	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+KRAS	stimulation	PIK3CA	1	keep	database-default	keep-canonical	-
+JAK2	stimulation	KRAS	0	remove	mechanistic-shortcut-policy	duplicates JAK2 -> PLCG1 -> SOS1 -> KRAS	-
+EGFR	stimulation	KRAS	0	remove	mechanistic-shortcut-policy	duplicates EGFR -> GRB2 -> SOS1 -> KRAS	-
+ERBB2	stimulation	KRAS	0	remove	mechanistic-shortcut-policy	duplicates ERBB2 -> GRB2 -> SOS1 -> KRAS	-
+ERBB3	stimulation	KRAS	0	remove	mechanistic-shortcut-policy	duplicates ERBB3 -> GRB2 -> SOS1 -> KRAS	-
+EGF	stimulation	KRAS	0	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> GRB2 -> SOS1 -> KRAS	-
+HRAS	stimulation	RAF1	197	keep	database-default	keep-canonical	-
+HRAS	stimulation	BRAF	47	keep	database-default	keep-canonical	-
+HRAS	stimulation	MAPK1	1	remove	mechanistic-shortcut-policy	duplicates HRAS -> RAF1 -> MAP2K1 -> MAPK1	-
+PIK3CA	stimulation	HRAS	25	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__HRAS.md
+HRAS	stimulation	PIK3CA	27	keep	database-default	keep-canonical	-
+JAK2	stimulation	HRAS	0	remove	mechanistic-shortcut-policy	duplicates JAK2 -> PLCG1 -> SOS1 -> HRAS	-
+EGFR	stimulation	HRAS	2	remove	mechanistic-shortcut-policy	duplicates EGFR -> GRB2 -> SOS1 -> HRAS	-
+ERBB2	stimulation	HRAS	2	remove	mechanistic-shortcut-policy	duplicates ERBB2 -> GRB2 -> SOS1 -> HRAS	-
+ERBB3	stimulation	HRAS	2	remove	mechanistic-shortcut-policy	duplicates ERBB3 -> GRB2 -> SOS1 -> HRAS	-
+EGF	stimulation	HRAS	0	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> GRB2 -> SOS1 -> HRAS	-
+NRAS	stimulation	RAF1	52	keep	database-default	keep-canonical	-
+NRAS	stimulation	BRAF	21	keep	database-default	keep-canonical	-
+NRAS	stimulation	PIK3CA	8	keep	database-default	keep-canonical	-
+JAK2	stimulation	NRAS	0	remove	mechanistic-shortcut-policy	duplicates JAK2 -> PLCG1 -> SOS1 -> NRAS	-
+EGFR	stimulation	NRAS	0	remove	mechanistic-shortcut-policy	duplicates EGFR -> GRB2 -> SOS1 -> NRAS	-
+ERBB2	stimulation	NRAS	0	remove	mechanistic-shortcut-policy	duplicates ERBB2 -> GRB2 -> SOS1 -> NRAS	-
+ERBB3	stimulation	NRAS	0	remove	mechanistic-shortcut-policy	duplicates ERBB3 -> GRB2 -> SOS1 -> NRAS	-
+EGF	stimulation	NRAS	0	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> GRB2 -> SOS1 -> NRAS	-
+BRAF	stimulation	RAF1	-	keep	curated-earlier	curated	-
+MAP2K1	stimulation	RAF1	65	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAP2K1__RAF1.md
+RAF1	stimulation	MAP2K1	165	keep	database-default	keep-canonical	-
+MAPK1	inhibition	RAF1	-	keep	curated-earlier	curated	-
+RAF1	stimulation	MAPK1	15	remove	mechanistic-shortcut-policy	duplicates RAF1 -> MAP2K1 -> MAPK1	-
+MAPK3	inhibition	RAF1	-	keep	curated-earlier	curated	-
+RAF1	stimulation	MAPK3	5	remove	mechanistic-shortcut-policy	duplicates RAF1 -> MAP2K1 -> MAPK3	-
+AKT1	inhibition	RAF1	-	keep	curated-earlier	curated	-
+JAK2	stimulation	RAF1	17	keep	database-default	keep-canonical	-
+RAF1	inhibition	BAD	-	keep	curated-earlier	curated	-
+BRAF	stimulation	MAP2K1	87	keep	database-default	keep-canonical	-
+MAPK1	inhibition	BRAF	15	keep	database-default	keep-feedback-rule-care	-
+BRAF	stimulation	MAPK1	7	remove	mechanistic-shortcut-policy	duplicates BRAF -> MAP2K1 -> MAPK1	-
+MAPK3	inhibition	BRAF	13	keep	database-default	keep-feedback-rule-care	-
+BRAF	stimulation	MAPK3	4	remove	mechanistic-shortcut-policy	duplicates BRAF -> MAP2K1 -> MAPK3	-
+AKT1	inhibition	BRAF	27	keep	database-default	keep-canonical	-
+BRAF	inhibition	BAD	-	keep	curated-earlier	curated	-
+BRAF	stimulation	CCND1	0	remove	mechanistic-shortcut-policy	duplicates BRAF -> MAP2K1 -> MAPK1 -> CCND1	-
+CDKN1B	inhibition	BRAF	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+BRAF	inhibition	CDKN1B	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+MAPK1	inhibition	MAP2K1	-	keep	curated-earlier	curated	-
+MAP2K1	stimulation	MAPK1	161	keep	database-default	keep-canonical	-
+MAPK3	stimulation	MAP2K1	29	set_effect:inhibition	literature-derived	sign corrected by dedicated review	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__MAP2K1.md
+MAP2K1	stimulation	MAPK3	111	keep	database-default	keep-canonical	-
+PIK3CA	stimulation	MAP2K1	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+MAP2K1	stimulation	PIK3CA	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+MAP2K1	stimulation	RPS6KB1	1	remove	mechanistic-shortcut-policy	duplicates MAP2K1 -> MAPK1 -> RPS6KB1	-
+MAP2K1	stimulation	STAT3	9	remove	mechanistic-shortcut-policy	not independent of MAPK1/ERK; direct S727 evidence concerns MAP3K1, a different gene	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAP2K1__STAT3.md
+EGFR	stimulation	MAP2K1	7	remove	mechanistic-shortcut-policy	duplicates EGFR -> JAK2 -> RAF1 -> MAP2K1	-
+ERBB2	stimulation	MAP2K1	0	remove	mechanistic-shortcut-policy	duplicates ERBB2 -> JAK2 -> RAF1 -> MAP2K1	-
+ERBB3	stimulation	MAP2K1	0	remove	mechanistic-shortcut-policy	duplicates ERBB3 -> JAK2 -> RAF1 -> MAP2K1	-
+NRG1	stimulation	MAP2K1	0	remove	mechanistic-shortcut-policy	duplicates NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1	-
+MAP2K1	inhibition	BCL2L11	0	remove	mechanistic-shortcut-policy	duplicates MAP2K1 -> MAPK1 -> BCL2L11	-
+MAP2K1	inhibition	BAD	2	remove	mechanistic-shortcut-policy	duplicates MAP2K1 -> MAPK1 -> BAD	-
+MAP2K1	stimulation	BCL2	0	remove	mechanistic-shortcut-policy	duplicates MAP2K1 -> MAPK1 -> BCL2	-
+MAP2K1	stimulation	MCL1	0	remove	mechanistic-shortcut-policy	duplicates MAP2K1 -> MAPK1 -> MCL1	-
+MAPK1	stimulation	MAPK3	9	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__MAPK3.md
+PIK3CA	inhibition	MAPK1	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+AKT1	stimulation	MAPK1	1	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__MAPK1.md
+MAPK1	stimulation	RPS6KB1	36	keep	database-default	keep-canonical	-
+MAPK1	inhibition	JAK2	3	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__JAK2.md
+EGFR	stimulation	MAPK1	5	remove	mechanistic-shortcut-policy	duplicates EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1	-
+MAPK1	inhibition	EGFR	-	keep	curated-earlier	curated	-
+EGF	stimulation	MAPK1	1	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1	-
+NRG1	stimulation	MAPK1	0	remove	mechanistic-shortcut-policy	duplicates NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1	-
+MAPK1	inhibition	BCL2L11	16	keep	database-default	keep-canonical	-
+MAPK1	inhibition	BAD	3	keep	database-default	keep-canonical	-
+MAPK1	stimulation	BCL2	-	keep	curated-earlier	curated	-
+MAPK1	stimulation	MCL1	12	keep	database-default	keep-canonical	-
+MAPK1	stimulation	CCND1	0	keep	database-default	keep-canonical	-
+MYC	inhibition	MAPK1	7	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MYC__MAPK1.md
+MAPK1	stimulation	MYC	20	keep	database-default	keep-canonical	-
+MAPK1	stimulation	CDKN1B	10	set_effect:inhibition	literature-derived	sign corrected by dedicated review	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__CDKN1B.md
+PIK3CA	inhibition	MAPK3	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+AKT1	stimulation	MAPK3	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+MAPK3	stimulation	RPS6KB1	26	keep	database-default	keep-canonical	-
+MAPK3	inhibition	JAK2	3	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__JAK2.md
+EGFR	stimulation	MAPK3	0	remove	mechanistic-shortcut-policy	duplicates EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3	-
+MAPK3	inhibition	EGFR	-	keep	curated-earlier	curated	-
+EGF	stimulation	MAPK3	3	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3	-
+NRG1	stimulation	MAPK3	0	remove	mechanistic-shortcut-policy	duplicates NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3	-
+MAPK3	inhibition	BCL2L11	19	keep	database-default	keep-canonical	-
+MAPK3	inhibition	BAD	3	keep	database-default	keep-canonical	-
+MAPK3	stimulation	BCL2	-	keep	curated-earlier	curated	-
+MAPK3	stimulation	MCL1	6	keep	database-default	keep-canonical	-
+MAPK3	stimulation	CCND1	0	keep	database-default	keep-canonical	-
+MAPK3	stimulation	MYC	11	keep	database-default	keep-canonical	-
+MAPK3	inhibition	CDKN1B	29	keep	database-default	keep-canonical	-
+PTEN	inhibition	PIK3CA	5	keep	database-default	keep-feedback-rule-care	-
+PIK3CA	inhibition	PTEN	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+PIK3CA	stimulation	AKT1	-	keep	curated-earlier	curated	-
+PIK3CA	stimulation	MTOR	1	remove	mechanistic-shortcut-policy	independence from AKT1 not established	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__MTOR.md
+RPS6KB1	stimulation	PIK3CA	1	set_effect:inhibition	literature-derived	sign corrected by dedicated review	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RPS6KB1__PIK3CA.md
+PIK3CA	stimulation	RPS6KB1	20	remove	mechanistic-shortcut-policy	independent of AKT1 but NOT of MTOR; no experiment activates S6K1 with mTOR disabled	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__RPS6KB1.md
+JAK2	stimulation	PIK3CA	0	remove	mechanistic-shortcut-policy	duplicates JAK2 -> EGFR -> PIK3CA	-
+PIK3CA	stimulation	STAT3	1	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__STAT3.md
+PLCG1	stimulation	PIK3CA	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+PIK3CA	stimulation	PLCG1	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+EGFR	stimulation	PIK3CA	3	keep	database-default	keep-canonical	-
+ERBB2	stimulation	PIK3CA	2	keep	database-default	keep-canonical	-
+ERBB3	stimulation	PIK3CA	6	keep	database-default	keep-canonical	-
+EGF	stimulation	PIK3CA	1	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> PIK3CA	-
+NRG1	stimulation	PIK3CA	0	remove	mechanistic-shortcut-policy	duplicates NRG1 -> ERBB2 -> PIK3CA	-
+PIK3CA	stimulation	CCND1	0	remove	mechanistic-shortcut-policy	duplicates PIK3CA -> AKT1 -> MYC -> CCND1	-
+PIK3CA	stimulation	MYC	0	remove	mechanistic-shortcut-policy	duplicates PIK3CA -> AKT1 -> MYC	-
+AKT1	inhibition	PTEN	23	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__PTEN.md
+PTEN	inhibition	AKT1	13	keep	database-default	keep-feedback-rule-care	-
+PTEN	stimulation	KIF11	1	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__KIF11.md
+PTEN	inhibition	EGFR	5	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__EGFR.md
+CASP3	stimulation	PTEN	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+MTOR	stimulation	AKT1	100	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MTOR__AKT1.md
+AKT1	stimulation	MTOR	65	keep	database-default	keep-canonical	-
+AKT1	stimulation	RPS6KB1	15	remove	mechanistic-shortcut-policy	not independent of MTOR	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__RPS6KB1.md
+AKT1	stimulation	STAT3	1	remove	mechanistic-shortcut-policy	supported but indirect via MTOR; duplicates AKT1 -> MTOR -> STAT3	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__STAT3.md
+ERBB2	inhibition	AKT1	1	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ERBB2__AKT1.md
+ERBB3	stimulation	AKT1	2	remove	mechanistic-shortcut-policy	duplicates ERBB3 -> PIK3CA -> AKT1	-
+AKT1	inhibition	BCL2L11	8	keep	database-default	keep-canonical	-
+AKT1	inhibition	BAD	-	keep	curated-earlier	curated	-
+AKT1	stimulation	MCL1	0	keep	database-default	keep-canonical	-
+CASP3	inhibition	AKT1	9	keep	database-default	keep-feedback-rule-care	-
+AKT1	stimulation	CASP3	3	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__CASP3.md
+AKT1	stimulation	MYC	-	keep	curated-earlier	curated	-
+AKT1	inhibition	CDKN1B	-	keep	curated-earlier	curated	-
+RPS6KB1	inhibition	MTOR	78	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RPS6KB1__MTOR.md
+MTOR	stimulation	RPS6KB1	144	keep	database-default	keep-canonical	-
+MTOR	stimulation	STAT3	34	keep	database-default	keep-feedback-rule-care	-
+EGFR	stimulation	MTOR	0	remove	mechanistic-shortcut-policy	duplicates EGFR -> PIK3CA -> AKT1 -> MTOR	-
+EGF	stimulation	MTOR	4	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> PIK3CA -> AKT1 -> MTOR	-
+MTOR	stimulation	BCL2	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+RPS6KB1	inhibition	BAD	17	keep	database-default	keep-canonical	-
+RPS6KB1	stimulation	MYC	0	keep	database-default	keep-canonical	-
+JAK2	stimulation	STAT3	132	keep	database-default	keep-canonical	-
+JAK2	stimulation	PLCG1	5	keep	database-default	keep-canonical	-
+EGFR	stimulation	JAK2	-	keep	curated-earlier	curated	-
+JAK2	stimulation	EGFR	31	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/JAK2__EGFR.md
+ERBB2	stimulation	JAK2	1	keep	database-default	keep-canonical	-
+JAK2	stimulation	ERBB2	2	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/JAK2__ERBB2.md
+ERBB3	stimulation	JAK2	2	keep	database-default	keep-canonical	-
+NRG1	stimulation	JAK2	0	remove	mechanistic-shortcut-policy	duplicates NRG1 -> ERBB2 -> JAK2	-
+JAK2	stimulation	MYC	1	keep	database-default	keep-canonical	-
+JAK2	inhibition	CDKN1B	3	keep	database-default	keep-canonical	-
+EGFR	stimulation	STAT3	54	keep	database-default	keep-canonical	-
+ERBB2	stimulation	STAT3	-	keep	curated-earlier	curated	-
+EGF	stimulation	STAT3	10	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> STAT3	-
+STAT3	stimulation	BCL2	2	keep	database-default	keep-canonical	-
+CCND1	inhibition	STAT3	4	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/CCND1__STAT3.md
+STAT3	stimulation	CCND1	4	keep	database-default	keep-canonical	-
+MYC	inhibition	STAT3	1	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MYC__STAT3.md
+STAT3	stimulation	MYC	2	keep	database-default	keep-canonical	-
+EGFR	stimulation	PLCG1	92	keep	database-default	keep-canonical	-
+PLCG1	stimulation	EGFR	38	remove	reviewed-not-supported	dedicated review proposes removal	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PLCG1__EGFR.md
+ERBB2	stimulation	PLCG1	13	keep	database-default	keep-canonical	-
+ERBB3	stimulation	PLCG1	3	keep	database-default	keep-canonical	-
+EGF	stimulation	PLCG1	5	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> PLCG1	-
+NEK9	stimulation	NEK7	18	keep	database-default	reviewed and supported	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/NEK9__NEK7.md
+NEK7	stimulation	KIF11	5	keep	database-default	reviewed and supported	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/NEK7__KIF11.md
+ERBB2	stimulation	EGFR	78	keep	database-default+role-note	AND-gate at rule stage: amplifying/permissive, never sufficient alone	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ERBB2__EGFR.md
+EGFR	stimulation	ERBB2	78	keep	database-default	reviewed and supported	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/EGFR__ERBB2.md
+EGFR	stimulation	ERBB3	32	keep	database-default	keep-canonical	-
+EGF	stimulation	EGFR	200	keep	database-default	keep-canonical	-
+EGFR	stimulation	CCND1	2	remove	mechanistic-shortcut-policy	duplicates EGFR -> STAT3 -> CCND1	-
+ERBB2	stimulation	ERBB3	66	keep	database-default	keep-canonical	-
+EGF	stimulation	ERBB2	11	remove	mechanistic-shortcut-policy	duplicates EGF -> EGFR -> ERBB2	-
+NRG1	stimulation	ERBB2	13	keep	database-default	keep-canonical	-
+MYC	inhibition	ERBB2	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+NRG1	stimulation	ERBB3	43	keep	database-default	keep-canonical	-
+BCL2	inhibition	BCL2L11	46	keep	database-default	keep-feedback-rule-care	-
+BCL2L11	inhibition	BCL2	50	keep	database-default	keep-feedback-rule-care	-
+MCL1	inhibition	BCL2L11	56	keep	database-default	keep-feedback-rule-care	-
+BCL2L11	inhibition	MCL1	59	keep	database-default	keep-feedback-rule-care	-
+CASP3	stimulation	BCL2L11	0	keep	database-default	keep-feedback-rule-care	-
+BCL2L11	stimulation	CASP3	0	keep	database-default	keep-canonical	-
+MYC	stimulation	BCL2L11	2	keep	database-default	keep-canonical	-
+BCL2	inhibition	BAD	36	keep	database-default	keep-feedback-rule-care	-
+BAD	inhibition	BCL2	-	keep	curated-earlier	curated	-
+CASP3	stimulation	BAD	2	keep	database-default	keep-feedback-rule-care	-
+BAD	stimulation	CASP3	1	keep	database-default	keep-canonical	-
+CASP3	inhibition	BCL2	6	keep	database-default	keep-feedback-rule-care	-
+BCL2	inhibition	CASP3	3	keep	database-default	keep-canonical	-
+BCL2	inhibition	CCND1	0	remove	unreferenced-flag-policy	no linked reference; researcher-authorized removal	-
+MYC	inhibition	BCL2	2	keep	database-default	keep-canonical	-
+BCL2	stimulation	MYC	2	PENDING-researcher	reviewed-conditional	context-dependent: retain only if conditional protein stabilisation is in scope	evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BCL2__MYC.md
+CASP3	inhibition	MCL1	4	keep	database-default	keep-feedback-rule-care	-
+MYC	stimulation	CCND1	10	keep	database-default	keep-canonical	-
+CDKN1B	inhibition	CCND1	21	keep	database-default	keep-canonical	-
+MYC	inhibition	CDKN1B	3	keep	database-default	keep-canonical	-
+EML4	stimulation	ALK	-	keep	curated-earlier	curated	-
+HSP90AA1	stimulation	EML4	-	keep	curated-earlier	curated	-

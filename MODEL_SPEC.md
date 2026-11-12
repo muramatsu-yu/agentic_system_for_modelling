@@ -14,7 +14,7 @@ separate model, in a separate branch or session. This repository branch
 (`model/EML4ALK-V1`) builds the **V1 reference arm only**.
 
 Because a later comparison is intended, partner-derived structural properties
-(microtubule association, condensate assembly, chaperone dependence) are kept as
+(microtubule association, chaperone dependence; condensate assembly withdrawn by decision 19) are kept as
 **explicit named nodes** rather than being folded silently into the fusion node.
 This is a structural choice to keep the V1 model commensurable with sibling models;
 it does not model any other variant here.
@@ -25,7 +25,7 @@ it does not model any other variant here.
 
 | Layer | Content | Rationale |
 |---|---|---|
-| Fusion proximal | EML4-ALK V1 fusion, HSP90 chaperone dependence, membraneless condensate assembly, GRB2/SOS1 recruitment | Researcher-selected layers; V1-specific β-propeller/TAPE biology |
+| Fusion proximal | EML4-ALK V1 fusion, HSP90 chaperone dependence, GRB2/SOS1 recruitment (condensate assembly withdrawn by decision 19; see ASSUMPTIONS "Mechanisms considered but not represented") | Researcher-selected layers; V1-specific β-propeller/TAPE biology |
 | ALK canonical downstream | RAS/MAPK, PI3K/AKT/mTOR, JAK/STAT3, PLCγ | Required for proliferation, apoptosis and survival readouts |
 | Microtubule / NEK axis | NEK9, NEK7, Eg5 (KIF11), microtubule stabilization | Researcher-selected; ALK-kinase-independent route to migration. See the V1-engagement caveat below |
 | Receptor inputs | EGFR (EGF), ERBB3/ERBB2 (HRG) | Required by the researcher-selected growth-factor perturbations |
@@ -54,22 +54,31 @@ finished node list.
 | Layer | Seed entities |
 |---|---|
 | Fusion | `EML4` and `ALK` as **separate nodes** (see below), `HSP90AA1` |
-| Assembly | `GRB2`, `SOS1` (plus the manual node `Condensate_assembly`, see below) |
+| Assembly | `GRB2`, `SOS1`. No condensate node: condensation is considered but not represented (decision 19) |
 | MAPK | `KRAS`/`HRAS`/`NRAS`, `RAF1`/`BRAF`, `MAP2K1`, `MAPK1`/`MAPK3` |
-| PI3K | `PIK3CA`, `PTEN`, `AKT1`, `MTOR`, `RPS6KB1` |
+| PI3K | `PIK3CA`, `AKT1`, `MTOR`, `RPS6KB1`. `PTEN` removed by decision 24: as a hard Boolean negation it switched the arm off permanently |
 | JAK/STAT | `JAK2`, `STAT3` |
 | PLCγ | `PLCG1` |
-| NEK axis | `NEK9`, `NEK7`, `KIF11` (Eg5) (plus the manual node `MT_stabilization`, see below) |
+| NEK axis | `NEK9`, `NEK7`, `KIF11` (Eg5), plus the manual nodes `EML4_V3_MT_association` (input) and `MT_stabilization` (downstream cell state), see below |
 | Receptors | `EGFR`, `ERBB2`, `ERBB3`, ligands `EGF`, `NRG1` |
 | Apoptosis | `BCL2L11` (BIM), `BAD`, `BCL2`, `MCL1`, `CASP3` |
 | Cell cycle | `CCND1`, `MYC`, `CDKN1B` |
 
-**Two manual non-gene nodes (decided 2026-10-28).** `Condensate_assembly` and
-`MT_stabilization` are cell states, not molecules, so they have no OmniPath
-identifier and cannot be seeds. They are nevertheless represented as **explicit
-nodes**, not folded into downstream Boolean rules, so that H1 and H3 each have a
-state that can be switched off and tested, and so a later variant-3 sibling model
-can differ by an input value rather than a rewritten rule.
+**Manual non-gene nodes (decided 2026-10-28; revised 2026-11-11, decisions 19 and 20).**
+The original pair was `Condensate_assembly` and `MT_stabilization`.
+`Condensate_assembly` is **withdrawn** (decision 19): condensation is not represented.
+The model instead carries two NEK-axis manual nodes:
+
+| Node | Kind | Definition |
+|---|---|---|
+| `EML4_V3_MT_association` | input | The fusion retains the V3-type EML4 N-terminal microtubule-binding region (trimerisation domain plus basic region) and is associated with interphase microtubules. A structural property of the breakpoint, constant per variant. **OFF in V1**, ON in a V3 sibling |
+| `MT_stabilization` | downstream cell state | Microtubule stabilisation, a cell state **downstream of NEK7** (redefined by decision 20; it previously meant "EML4 microtubule association") |
+
+Neither is a molecule, so neither has an OmniPath identifier and neither can be a
+seed. They are represented as explicit nodes so that H3 can be switched on and off,
+and so a V3 sibling differs from this model by an input value rather than a rewritten
+rule. The NEK9 rule is `NEK9 = EML4 & EML4_V3_MT_association` and contains no ALK
+term: the axis is ALK-activity-independent.
 
 Consequences:
 
@@ -90,7 +99,7 @@ separate nodes rather than one fusion species:
 
 - `EML4` carries the partner-derived functions — microtubule association,
   oligomerisation/condensate assembly, and the TAPE-domain basis of HSP90 dependence.
-- `ALK` carries catalytic kinase activity and is the target of `ALK_TKI`.
+- `ALK` carries catalytic kinase activity and is the target of the ALK-TKI perturbation, applied as `ALK` clamped OFF at the MaBoSS stage (decision 21); there is no `ALK_TKI` node.
 
 The fusion relationship is encoded in the Boolean rules and input clamping, not by a
 third node. Two constraints follow and must be enforced explicitly in the rules:
@@ -103,15 +112,24 @@ third node. Two constraints follow and must be enforced explicitly in the rules:
 
 ## Mechanistic hypotheses
 
-H1. V1 fusion signalling to RAS/MAPK proceeds through GRB2/SOS1 concentrated in
-membraneless cytoplasmic granules rather than exclusively at lipid membranes.
+H1. **Withdrawn 2026-11-11 (decision 19).** It read: "V1 fusion signalling to
+RAS/MAPK proceeds through GRB2/SOS1 concentrated in membraneless cytoplasmic granules
+rather than exclusively at lipid membranes." Condensation was found not to correlate
+with, and not to be required for, downstream signalling, and adaptor sequestration
+tracks active fusion rather than condensation. Replaced by the non-hypothesis
+statement that fusion signalling to RAS/MAPK requires active, phosphorylated EML4-ALK
+and proceeds through GRB2/SOS1, with no condensation step represented. No condensate
+node exists in the model; see ASSUMPTIONS "Mechanisms considered but not represented".
 
 H2. V1 protein stability depends on HSP90; the partial, probably misfolded TAPE
 β-propeller domain retained in V1 confers this dependence and contributes to V1's
 comparatively high ALK-TKI sensitivity.
 
 H3. The NEK9-NEK7-Eg5 microtubule axis is **not** engaged by V1, because V1 does not
-associate with interphase microtubules. This axis is included so that the model
+associate with interphase microtubules. Represented by the variant-indicator input
+`EML4_V3_MT_association` held OFF in V1, with `NEK9 = EML4 & EML4_V3_MT_association`
+(decision 20). The axis is ALK-activity-independent and is therefore not silenced by
+ALK TKI. This axis is included so that the model
 explains V1's comparatively low migratory phenotype by the absence of its activation,
 and so that the model remains commensurable with later V3 models.
 
@@ -154,10 +172,16 @@ Model inputs (clamped nodes, values set per simulated condition):
 
 | Input | Meaning | Conditions to simulate |
 |---|---|---|
-| `EML4`, `ALK` | Fusion oncoprotein present | Both clamped ON (the modelled genotype) |
-| `ALK_TKI` | ALK catalytic inhibition | OFF (untreated) / ON (treated) |
+| `EML4`, `ALK` | Fusion oncoprotein present | Both ON in the modelled genotype. Both are regulated nodes, not permanently clamped (decision 16): `HSP90AA1 -> EML4 -> ALK` |
 | `EGF` | EGF stimulation | OFF / ON |
 | `NRG1` | Heregulin stimulation | OFF / ON |
+| `EML4_V3_MT_association` | Fusion retains the V3-type EML4 microtubule-binding region and is microtubule-associated; a structural property of the breakpoint (decision 20) | **OFF in V1** (this model); ON in a V3 sibling |
+
+Perturbations (not input nodes):
+
+| Perturbation | Representation |
+|---|---|
+| ALK TKI | `ALK` clamped OFF at the MaBoSS stage via `simulate_mutation(["ALK"], OFF)` (decision 21). There is no `ALK_TKI` node. Inhibitor-class differences are deferred |
 
 ## Outputs and observables
 

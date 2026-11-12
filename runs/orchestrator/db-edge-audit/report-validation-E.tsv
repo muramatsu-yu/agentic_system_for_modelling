@@ -1,0 +1,13 @@
+SOS1->GRB2	ok	insufficient evidence	medium	sign=none (remove edge); the canonical causal edge is GRB2 -> SOS1. Directness: direct physical	role=n.a.	9e8739dc1f7b
+GRB2->EGFR	ok	contradicted	medium	sign=none (remove edge). If receptor downregulation were ever represented, its sign would be in	role=n.a.	787c2072b9f9
+MAP2K1->RAF1	ok	insufficient evidence	medium	sign=none (remove edge); keep the canonical RAF1 -> MAP2K1. Directness: direct binding only in 	role=n.a.	15203cc11613
+MAPK3->MAP2K1	ok	contradicted	medium	sign=inhibition. Directness: direct (ERK phosphorylation of MEK1 Thr292/Thr286/Thr386; MEK1-spe	role=amplifying/permissive (modulatory negative feedback that attenuates MEK1 and is not shown 	aafcd145aa49
+PLCG1->EGFR	ok	contradicted	medium	sign=none (remove edge). If the researcher chooses to represent the DAG/PKC feedback, its sign 	role=n.a. (if retained as inhibition: attenuating only, not sufficient to switch EGFR off).	e5c1ddf2694d
+PLCG1->SOS1	ok	supported	low	sign=activation (low confidence; optional). Directness: direct (PLC-gamma1 SH3 binding to SOS1 	role=amplifying/permissive (a secondary recruitment route that boosted Ras activity about twofo	2de6ef4c2971
+JAK2->EGFR	ok	supported	medium	sign=activation. Directness: direct (JAK2 tyrosine-phosphorylates EGFR, e.g. Tyr1068). Boolean 	role=amplifying/permissive. In this model JAK2 has no independent cytokine input and is itself 	4172ea7b78cb
+HRAS->SOS1	ok	supported	high	sign=activation. Directness: direct (Ras-GTP binding to the SOS1 REM/Cdc25 allosteric site). Bo	role=amplifying/permissive (requires SOS1 membrane recruitment and autoinhibition relief via GR	e83f2e1a7b56
+EGFR->ERBB2	ok	supported	medium	sign=activation. Directness: direct (ligand-induced EGFR-ERBB2 heterodimerisation and transphos	role=sufficient, conditional on EGFR being ligand-activated. If the EGFR node is ON only in the	07d785b3b0f8
+ERBB2->EGFR	ok	supported	medium	sign=activation. Directness: direct (heterodimer transphosphorylation / hetero-oligomer-depende	role=amplifying/permissive (for wild-type ERBB2, prolongs or enhances ligand-activated EGFR; no	fe7884c76b25
+MAPK1->GRB2	ok	insufficient evidence	medium	sign=none (remove edge); ERK feedback on the adaptor module is represented by MAPK1 -| SOS1 (re	role=n.a.	f40651d06ea9
+MAPK3->GRB2	ok	insufficient evidence	low	sign=none (remove edge); ERK feedback on the adaptor module is represented by MAPK3 -| SOS1 (re	role=n.a.	a6331c1d130e
+GRB2->STAT3	ok	supported	medium	sign=inhibition (with strong caveats below). Directness: indirect via competitive binding to EG	role=amplifying/permissive (attenuating modifier of EGFR -> STAT3 only; not sufficient to switc	0a49bf73ddef

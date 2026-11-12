@@ -1,0 +1,31 @@
+Bounded candidate-edge review task (manual node Condensate_assembly, EML4-ALK V1 Boolean model, topology stage).
+
+neko_session_id: 025c0396-58db-4c89-9821-144a5b7d5880  (max_len=1 base build of the 37 MODEL_SPEC seeds; the base topology for curation; existing candidate reports for this model live under its candidates/ directory)
+
+Biological context: human; generic ALK-positive lung adenocarcinoma (NSCLC) cell driven by EML4-ALK variant 1 (V1); asynchronous stochastic Boolean model (MaBoSS) with readouts for proliferation, apoptosis, ERK/AKT/STAT3 survival signalling and EMT/migration; perturbations ALK TKI, EGF, heregulin (NRG1). The fusion is represented as two nodes: EML4 (partner functions: trimerisation/oligomerisation, microtubule binding, TAPE fragment) and ALK (kinase domain activity). Existing approved-candidate edges: HSP90AA1 -> EML4, EML4 -> ALK. Existing network nodes relevant here: ALK, GRB2, SOS1, HRAS, KRAS, NRAS, PLCG1, PIK3CA, EGFR, ERBB2, ERBB3. Condensate_assembly is a researcher-approved manual non-gene node meaning "EML4-ALK membraneless cytoplasmic granule/foci assembly that concentrates GRB2/SOS1".
+
+The researcher asks to RE-DERIVE the representation from the literature, not to confirm a previous proposal. Questions to answer from evidence:
+ Q1. How does the assembly form? Which fusion features are required (EML4 trimerisation domain, ALK kinase domain, ALK catalytic activity vs active kinase CONFORMATION)? Is V1 specifically shown to form foci?
+ Q2. Are GRB2 and/or SOS1 (a) prerequisites for the 0->1 transition (nucleation), (b) contributors that stabilise/reinforce an assembly initiated by EML4-ALK (multivalent adaptor networks), or (c) primarily recruited downstream clients? State what knockdown/mutant experiments show.
+ Q3. Sequestration: do assemblies sequester GRB2/SOS1 away from transmembrane RTKs (EGFR family etc.) and suppress their signalling, and what happens to this on ALK inhibition (adaptor release, RTK resensitisation)?
+ Q4. Effect of different ALK inhibitors on assembly (dissolution vs persistence/increase; catalytic activity vs conformation), because the model must represent ALK TKI as a perturbation.
+ Q5. Is RAS activation by granule-concentrated GRB2/SOS1 shown (membrane-independent), and is granule formation required for RAS/MAPK output? Are PLCgamma/PI3K pathway components also in foci?
+
+Candidate edges (each needs its OWN report at evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/{SOURCE}__{TARGET}.md, footer edge = the literal triple below with effect "candidate"):
+- ["EML4", "candidate", "Condensate_assembly"]  (EML4 oligomerisation as requirement for assembly)
+- ["ALK", "candidate", "Condensate_assembly"]  (ALK kinase domain activity/active conformation as requirement for assembly; record inhibitor-specific effects)
+- ["GRB2", "candidate", "Condensate_assembly"]  (adaptor contribution to assembly: prerequisite vs reinforcing vs none)
+- ["SOS1", "candidate", "Condensate_assembly"]  (as for GRB2)
+- ["Condensate_assembly", "candidate", "GRB2"]  (recruitment/concentration of an active GRB2 pool; include a section "Sequestration and RTK insulation" for Q3)
+- ["Condensate_assembly", "candidate", "SOS1"]  (recruitment of SOS1 and RAS activation in granules; include Q3 and Q5 evidence)
+
+Known PMIDs (fetch these first, in one metadata batch): 33848463 (Tulpule 2021 Cell, PMC8127962), 34661367 (Sampson 2021 EMBO Rep, PMC8647013, researcher-supplied), 39488530 (Gonzalez-Martinez 2024 Nat Commun, PMC11531495, researcher-supplied), 37149843 (review; background only). FULL TEXT IS NEEDED for Q2 and Q4: retrieve full text for PMC8127962, PMC8647013 and PMC11531495 (one batch) and base adaptor-requirement claims on figures/results described there, stating which section supports each claim. Searches: at most TWO search_articles calls and ONE find_related_articles call for the whole cluster (e.g. for V1-specific foci, adaptor knockdown effects on granule formation). No web search. Do not open any SIF or queue file. Reviews are background only; supporting_pmids must be primary studies where possible, and a review may be supporting only if no primary study addresses the claim (say so).
+
+For each report, use your standard template plus, in the Evidence summary: "Proposed sign for the model: activation | inhibition | none", "Directness: ...", and a line "Role in Boolean rule: necessary (AND) | sufficient (OR) | reinforcing/maintenance | downstream client | not supported". Do not overwrite existing files; read every report back.
+
+Final answer: the pointer lines, then a synthesis of at most 450 words that compares these rule structures against the evidence and states which is best supported and why (cite PMIDs): 
+ R1 Condensate_assembly = EML4 & ALK  (adaptors downstream clients)
+ R2 Condensate_assembly = EML4 & ALK & GRB2 [& SOS1]  (adaptors prerequisites)
+ R3 Condensate_assembly = EML4 & ALK, maintained by GRB2/SOS1 (e.g. = EML4 & (ALK | Condensate_assembly & GRB2)), i.e. adaptors reinforce
+ R4 Condensate_assembly = EML4 only (kinase independent)
+and how sequestration should be expressed (e.g. RTK-driven GRB2/SOS1 terms gated by NOT Condensate_assembly) including what the evidence says happens on TKI. Also list any incomplete edges.

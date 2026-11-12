@@ -1,0 +1,945 @@
+{
+ "add": [
+  {
+   "op": "add",
+   "source": "EML4",
+   "target": "NEK9",
+   "effect": "stimulation",
+   "pmids": [
+    "32184261",
+    "39682703",
+    "38458397",
+    "25740311",
+    "34661367"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/EML4__NEK9.md",
+   "rationale": "manual-literature; AND-combined with EML4_V3_MT_association at the rule stage (decision 20)"
+  }
+ ],
+ "set_effect": [
+  {
+   "op": "set_effect",
+   "source": "MAPK3",
+   "target": "MAP2K1",
+   "db_effect": "stimulation",
+   "effect": "inhibition",
+   "pmids": [
+    "8013650",
+    "25971971",
+    "19219045",
+    "8226933"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__MAP2K1.md",
+   "rationale": "sign corrected by dedicated edge review (decision 22)"
+  },
+  {
+   "op": "set_effect",
+   "source": "MAPK1",
+   "target": "CDKN1B",
+   "db_effect": "stimulation",
+   "effect": "inhibition",
+   "pmids": [
+    "9264403",
+    "23029392",
+    "28116547",
+    "12856081",
+    "10906152",
+    "18237541",
+    "9192873"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__CDKN1B.md",
+   "rationale": "sign corrected by dedicated edge review (decision 22)"
+  },
+  {
+   "op": "set_effect",
+   "source": "RPS6KB1",
+   "target": "PIK3CA",
+   "db_effect": "stimulation",
+   "effect": "inhibition",
+   "pmids": [
+    "11279232",
+    "17709744",
+    "18948408",
+    "17244624",
+    "25813876",
+    "26846849"
+   ],
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RPS6KB1__PIK3CA.md",
+   "rationale": "sign corrected by dedicated edge review (decision 22)"
+  }
+ ],
+ "remove": [
+  {
+   "op": "remove",
+   "source": "ALK",
+   "target": "MYC",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ALK -> STAT3 -> MYC"
+  },
+  {
+   "op": "remove",
+   "source": "HSP90AA1",
+   "target": "PTEN",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "AKT1",
+   "target": "HSP90AA1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__HSP90AA1.md"
+  },
+  {
+   "op": "remove",
+   "source": "STAT3",
+   "target": "HSP90AA1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/STAT3__HSP90AA1.md"
+  },
+  {
+   "op": "remove",
+   "source": "HSP90AA1",
+   "target": "BCL2",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/HSP90AA1__BCL2.md"
+  },
+  {
+   "op": "remove",
+   "source": "CDKN1B",
+   "target": "HSP90AA1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/CDKN1B__HSP90AA1.md"
+  },
+  {
+   "op": "remove",
+   "source": "SOS1",
+   "target": "GRB2",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/SOS1__GRB2.md"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "KRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> KRAS"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "HRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> HRAS"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "NRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> NRAS"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "MAP2K1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1"
+  },
+  {
+   "op": "remove",
+   "source": "MAPK1",
+   "target": "GRB2",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__GRB2.md"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "MAPK3",
+   "target": "GRB2",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK3__GRB2.md"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "MAPK3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK3"
+  },
+  {
+   "op": "remove",
+   "source": "PTEN",
+   "target": "GRB2",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__GRB2.md"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "AKT1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> KRAS -> PIK3CA -> AKT1"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "MTOR",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates GRB2 -> SOS1 -> KRAS -> PIK3CA -> AKT1 -> MTOR"
+  },
+  {
+   "op": "remove",
+   "source": "RPS6KB1",
+   "target": "GRB2",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "JAK2",
+   "target": "GRB2",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/JAK2__GRB2.md"
+  },
+  {
+   "op": "remove",
+   "source": "GRB2",
+   "target": "EGFR",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/GRB2__EGFR.md"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "GRB2",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> GRB2"
+  },
+  {
+   "op": "remove",
+   "source": "SOS1",
+   "target": "MAP2K1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates SOS1 -> KRAS -> RAF1 -> MAP2K1"
+  },
+  {
+   "op": "remove",
+   "source": "SOS1",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "SOS1",
+   "target": "MAPK3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK3"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "SOS1",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "SOS1",
+   "target": "PIK3CA",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates SOS1 -> KRAS -> PIK3CA"
+  },
+  {
+   "op": "remove",
+   "source": "PTEN",
+   "target": "SOS1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__SOS1.md"
+  },
+  {
+   "op": "remove",
+   "source": "SOS1",
+   "target": "AKT1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates SOS1 -> KRAS -> PIK3CA -> AKT1"
+  },
+  {
+   "op": "remove",
+   "source": "SOS1",
+   "target": "MTOR",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates SOS1 -> KRAS -> PIK3CA -> AKT1 -> MTOR"
+  },
+  {
+   "op": "remove",
+   "source": "JAK2",
+   "target": "SOS1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates JAK2 -> PLCG1 -> SOS1"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "SOS1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> GRB2 -> SOS1"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB2",
+   "target": "SOS1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB2 -> GRB2 -> SOS1"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB3",
+   "target": "SOS1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB3 -> GRB2 -> SOS1"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "SOS1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> GRB2 -> SOS1"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "KRAS",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "JAK2",
+   "target": "KRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates JAK2 -> PLCG1 -> SOS1 -> KRAS"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "KRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> GRB2 -> SOS1 -> KRAS"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB2",
+   "target": "KRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB2 -> GRB2 -> SOS1 -> KRAS"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB3",
+   "target": "KRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB3 -> GRB2 -> SOS1 -> KRAS"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "KRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> GRB2 -> SOS1 -> KRAS"
+  },
+  {
+   "op": "remove",
+   "source": "HRAS",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates HRAS -> RAF1 -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "HRAS",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__HRAS.md"
+  },
+  {
+   "op": "remove",
+   "source": "JAK2",
+   "target": "HRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates JAK2 -> PLCG1 -> SOS1 -> HRAS"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "HRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> GRB2 -> SOS1 -> HRAS"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB2",
+   "target": "HRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB2 -> GRB2 -> SOS1 -> HRAS"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB3",
+   "target": "HRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB3 -> GRB2 -> SOS1 -> HRAS"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "HRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> GRB2 -> SOS1 -> HRAS"
+  },
+  {
+   "op": "remove",
+   "source": "JAK2",
+   "target": "NRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates JAK2 -> PLCG1 -> SOS1 -> NRAS"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "NRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> GRB2 -> SOS1 -> NRAS"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB2",
+   "target": "NRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB2 -> GRB2 -> SOS1 -> NRAS"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB3",
+   "target": "NRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB3 -> GRB2 -> SOS1 -> NRAS"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "NRAS",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> GRB2 -> SOS1 -> NRAS"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "RAF1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAP2K1__RAF1.md"
+  },
+  {
+   "op": "remove",
+   "source": "RAF1",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates RAF1 -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "RAF1",
+   "target": "MAPK3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates RAF1 -> MAP2K1 -> MAPK3"
+  },
+  {
+   "op": "remove",
+   "source": "BRAF",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates BRAF -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "BRAF",
+   "target": "MAPK3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates BRAF -> MAP2K1 -> MAPK3"
+  },
+  {
+   "op": "remove",
+   "source": "BRAF",
+   "target": "CCND1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates BRAF -> MAP2K1 -> MAPK1 -> CCND1"
+  },
+  {
+   "op": "remove",
+   "source": "CDKN1B",
+   "target": "BRAF",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "BRAF",
+   "target": "CDKN1B",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "MAP2K1",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "PIK3CA",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "RPS6KB1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates MAP2K1 -> MAPK1 -> RPS6KB1"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "STAT3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "not independent of MAPK1/ERK; direct S727 evidence concerns MAP3K1, a different gene",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAP2K1__STAT3.md"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "MAP2K1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> JAK2 -> RAF1 -> MAP2K1"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB2",
+   "target": "MAP2K1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB2 -> JAK2 -> RAF1 -> MAP2K1"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB3",
+   "target": "MAP2K1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB3 -> JAK2 -> RAF1 -> MAP2K1"
+  },
+  {
+   "op": "remove",
+   "source": "NRG1",
+   "target": "MAP2K1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "BCL2L11",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates MAP2K1 -> MAPK1 -> BCL2L11"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "BAD",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates MAP2K1 -> MAPK1 -> BAD"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "BCL2",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates MAP2K1 -> MAPK1 -> BCL2"
+  },
+  {
+   "op": "remove",
+   "source": "MAP2K1",
+   "target": "MCL1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates MAP2K1 -> MAPK1 -> MCL1"
+  },
+  {
+   "op": "remove",
+   "source": "MAPK1",
+   "target": "MAPK3",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MAPK1__MAPK3.md"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "MAPK1",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "AKT1",
+   "target": "MAPK1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__MAPK1.md"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "NRG1",
+   "target": "MAPK1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1"
+  },
+  {
+   "op": "remove",
+   "source": "MYC",
+   "target": "MAPK1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MYC__MAPK1.md"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "MAPK3",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "AKT1",
+   "target": "MAPK3",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "MAPK3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "MAPK3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3"
+  },
+  {
+   "op": "remove",
+   "source": "NRG1",
+   "target": "MAPK3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "PTEN",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "MTOR",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "independence from AKT1 not established",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__MTOR.md"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "RPS6KB1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "independent of AKT1 but NOT of MTOR; no experiment activates S6K1 with mTOR disabled",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__RPS6KB1.md"
+  },
+  {
+   "op": "remove",
+   "source": "JAK2",
+   "target": "PIK3CA",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates JAK2 -> EGFR -> PIK3CA"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "STAT3",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PIK3CA__STAT3.md"
+  },
+  {
+   "op": "remove",
+   "source": "PLCG1",
+   "target": "PIK3CA",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "PLCG1",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "PIK3CA",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> PIK3CA"
+  },
+  {
+   "op": "remove",
+   "source": "NRG1",
+   "target": "PIK3CA",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates NRG1 -> ERBB2 -> PIK3CA"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "CCND1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates PIK3CA -> AKT1 -> MYC -> CCND1"
+  },
+  {
+   "op": "remove",
+   "source": "PIK3CA",
+   "target": "MYC",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates PIK3CA -> AKT1 -> MYC"
+  },
+  {
+   "op": "remove",
+   "source": "AKT1",
+   "target": "PTEN",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__PTEN.md"
+  },
+  {
+   "op": "remove",
+   "source": "PTEN",
+   "target": "KIF11",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__KIF11.md"
+  },
+  {
+   "op": "remove",
+   "source": "PTEN",
+   "target": "EGFR",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PTEN__EGFR.md"
+  },
+  {
+   "op": "remove",
+   "source": "CASP3",
+   "target": "PTEN",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "AKT1",
+   "target": "RPS6KB1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "not independent of MTOR",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__RPS6KB1.md"
+  },
+  {
+   "op": "remove",
+   "source": "AKT1",
+   "target": "STAT3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "supported but indirect via MTOR; duplicates AKT1 -> MTOR -> STAT3",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__STAT3.md"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB2",
+   "target": "AKT1",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/ERBB2__AKT1.md"
+  },
+  {
+   "op": "remove",
+   "source": "ERBB3",
+   "target": "AKT1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates ERBB3 -> PIK3CA -> AKT1"
+  },
+  {
+   "op": "remove",
+   "source": "AKT1",
+   "target": "CASP3",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/AKT1__CASP3.md"
+  },
+  {
+   "op": "remove",
+   "source": "RPS6KB1",
+   "target": "MTOR",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/RPS6KB1__MTOR.md"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "MTOR",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> PIK3CA -> AKT1 -> MTOR"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "MTOR",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> PIK3CA -> AKT1 -> MTOR"
+  },
+  {
+   "op": "remove",
+   "source": "MTOR",
+   "target": "BCL2",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "JAK2",
+   "target": "ERBB2",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/JAK2__ERBB2.md"
+  },
+  {
+   "op": "remove",
+   "source": "NRG1",
+   "target": "JAK2",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates NRG1 -> ERBB2 -> JAK2"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "STAT3",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> STAT3"
+  },
+  {
+   "op": "remove",
+   "source": "MYC",
+   "target": "STAT3",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/MYC__STAT3.md"
+  },
+  {
+   "op": "remove",
+   "source": "PLCG1",
+   "target": "EGFR",
+   "reason": "reviewed-not-supported",
+   "detail": "dedicated review proposes removal",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/PLCG1__EGFR.md"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "PLCG1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> PLCG1"
+  },
+  {
+   "op": "remove",
+   "source": "EGFR",
+   "target": "CCND1",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGFR -> STAT3 -> CCND1"
+  },
+  {
+   "op": "remove",
+   "source": "EGF",
+   "target": "ERBB2",
+   "reason": "mechanistic-shortcut-policy",
+   "detail": "duplicates EGF -> EGFR -> ERBB2"
+  },
+  {
+   "op": "remove",
+   "source": "MYC",
+   "target": "ERBB2",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "BCL2",
+   "target": "CCND1",
+   "reason": "unreferenced-flag-policy",
+   "detail": "no linked reference; researcher-authorized removal"
+  },
+  {
+   "op": "remove",
+   "source": "BCL2",
+   "target": "MYC",
+   "reason": "researcher-decision",
+   "detail": "dropped by decision 22; not central to the model",
+   "report": "evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/BCL2__MYC.md"
+  }
+ ]
+}

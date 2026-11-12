@@ -1,0 +1,4 @@
+PIK3CA->RPS6KB1	ok	supported	medium	sign=none (remove edge; duplicates the modelled path). Directness: direct at the PDK1-to-S6K1 s	role=amplifying at most; no reviewed experiment shows PI3K switching S6K1 on while mTOR is off.	f67307a9c80e
+AKT1->RPS6KB1	ok	supported	medium	sign=none (remove edge; duplicates the modelled path). Directness: indirect (via TSC2/Rheb and 	role=redundant with the modelled two-step path. Independent of the modelled intermediate: no, n	060c049d3504
+MAP2K1->STAT3	ok	context-dependent	low	sign=none (remove edge; duplicates the modelled path). Directness: indirect; no direct MEK1-STA	role=redundant with MAP2K1 -> MAPK1 -> STAT3, and potentially wrong-signed under MEK inhibition	c891d092c3f0
+PIK3CA->MTOR	ok	insufficient evidence	low	sign=none (remove edge; duplicates the modelled path). Directness: indirect; no direct PIK3CA-m	role=redundant with PIK3CA -> AKT1 -> MTOR. Independent of the modelled intermediate: not estab	18bbaf0a2570

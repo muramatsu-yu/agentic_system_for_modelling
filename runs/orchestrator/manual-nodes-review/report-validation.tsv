@@ -1,0 +1,14 @@
+EML4->Condensate_assembly	ok	supported	high	sign=activation.	role=?	6f7d02e926f2
+ALK->Condensate_assembly	ok	context-dependent	medium	sign=activation.	role=?	c73e38a04e6c
+GRB2->Condensate_assembly	ok	supported	medium	sign=activation.	role=?	6b28aa3471e8
+SOS1->Condensate_assembly	ok	contradicted	medium	sign=none.	role=?	478203c8c525
+Condensate_assembly->GRB2	ok	supported	high	sign=activation of the granule-associated GRB2 pool; simultaneously inhibition of the RTK-acces	role=?	023790e37cff
+Condensate_assembly->SOS1	ok	supported	high	sign=activation of the granule-associated SOS1/RAS-activating pool; simultaneously inhibition o	role=?	5b6d274012f9
+EML4->NEK9	ok	context-dependent	high	sign=activation (the EML4 node, gated on V3-type microtubule association, turns the NEK9 arm ON	role=?	b9456e1c89d5
+EML4->MT_stabilization	ok	context-dependent	medium	sign=activation, but optional/redundant — defensible only as a V3-gated parallel arm; omitting 	role=?	5f097366c997
+NEK7->MT_stabilization	ok	context-dependent	medium	sign=activation (NEK7 active -> MT_stabilization ON) within the V3 microtubule-complex context,	role=?	bcc42ce7092e
+KIF11->MT_stabilization	ok	insufficient evidence	low	sign=none (do not wire KIF11 -> MT_stabilization). If a KIF11 output is wanted, wire KIF11 to t	role=?	c719069469d9
+MT_stabilization->NEK9	ok	contradicted	medium	sign=none (remove edge). If a permissive requirement must be encoded, encode "fusion is microtu	role=?	b6911752ce15
+NEK9->NEK7	ok	supported	high	sign=activation.	role=?	1af3c9be7048
+NEK7->KIF11	ok	supported	high	sign=activation.	role=?	90e6b4010727
+PTEN->KIF11	ok	context-dependent	medium	sign=activation only if KIF11 is interpreted as a mitotic-spindle node; none (remove or render 	role=?	276066adf559

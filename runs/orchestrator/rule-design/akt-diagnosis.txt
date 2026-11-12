@@ -1,0 +1,12 @@
+Untreated baseline, by rule variant (proposal screening only):
+  V0 as proposed, PTEN=1                       AKT1=off MTOR=off MCL1=off CASP3=osc BCL2L11=osc MAPK1=osc CCND1=ON  [cycle 7]
+  V0 as proposed, PTEN=0                       AKT1=off MTOR=off MCL1=off CASP3=osc BCL2L11=osc MAPK1=osc CCND1=ON  [cycle 7]
+  V1 drop CASP3-|AKT1, PTEN=1                  AKT1=off MTOR=off MCL1=off CASP3=osc BCL2L11=osc MAPK1=osc CCND1=ON  [cycle 7]
+  V1 drop CASP3-|AKT1, PTEN=0                  AKT1=osc MTOR=osc MCL1=osc CASP3=osc BCL2L11=osc MAPK1=osc CCND1=ON  [cycle 7]
+  V2 drop CASP3-|AKT1 and PTEN-|AKT1, PTEN=1   AKT1=off MTOR=off MCL1=off CASP3=osc BCL2L11=osc MAPK1=osc CCND1=ON  [cycle 7]
+
+ALK TKI (ALK OFF) under V2, PTEN=1:
+  V2 + TKI                                     AKT1=off MTOR=off MCL1=off CASP3=off BCL2L11=off MAPK1=off CCND1=off [cycle 1]
+
+ALK TKI + EGF under V2, PTEN=1:
+  V2 + TKI + EGF                               AKT1=off MTOR=off MCL1=off CASP3=osc BCL2L11=osc MAPK1=osc CCND1=ON  [cycle 5]

@@ -5,7 +5,7 @@
 Build an asynchronous stochastic Boolean model of the **EML4-ALK variant 1** fusion
 oncoprotein in a generic ALK-positive NSCLC cell, covering ALK canonical downstream
 signalling, the NEK9/NEK7/Eg5 microtubule axis, HSP90 chaperone dependence and
-condensate/GRB2-SOS1 assembly, with readouts for proliferation, apoptosis, survival
+GRB2/SOS1 assembly (condensate representation withdrawn by decision 19), with readouts for proliferation, apoptosis, survival
 signalling and EMT/migration, able to simulate ALK tyrosine-kinase inhibition and
 EGF or HRG stimulation.
 
@@ -14,16 +14,22 @@ branch** and will be built as separate models elsewhere. See MODEL_SPEC.md.
 
 ## Active stage
 
-`topology` — **edge curation applied to a candidate; not reviewed, not approved.**
-Candidate NeKo session `a04af94a-5f64-4857-913d-6d4ca69d2626` (network
-`83ebb101-d410-4c48-b70c-2440f800a23f`, state 11): 37 seeds at max_len=1 with the
-decision-11 policies, then decisions 15-18 applied: 2 manual-literature edges
-(HSP90AA1→EML4, EML4→ALK), 24 literature-derived signs, 76 removals. Result 37 nodes,
-252 edges (191 stimulation / 61 inhibition), 0 sign-ambiguous, one component; SIF
-verified equal to the expected edge set. No intermediate nodes (decision 14 deferral).
-Manual nodes `Condensate_assembly` and `MT_stabilization` not yet added (decisions 8, 12).
-Backend: mcp-biomodelling-servers 2.5.2 / nekomata 1.10.3. Record:
-`runs/orchestrator/edge-curation/SUMMARY.md`.
+`topology` — **round-4 candidate applied and verified; reviewed, NOT approved, NOT exported.**
+Active NeKo session `81cb64aa-9188-4aa3-b5ce-8257ac6c2209` (network
+`2874b546-5701-494c-b398-1213866608fd`, **state 1**): **38 nodes, 117 edges**
+(82 stimulation / 35 inhibition, 0 bimodal, 0 undefined, one weak component).
+Produced from the superseded candidate `a04af94a-5f64-4857-913d-6d4ca69d2626` state 11
+by an edited-derivative SIF import (138 removals plus the manual non-gene nodes
+`EML4_V3_MT_association` and `MT_stabilization`) followed by one `edit_interactions`
+batch of 4 (3 literature-derived sign flips, 1 manual-literature `EML4 -> NEK9`).
+`Condensate_assembly` was withdrawn entirely (d19); `PTEN` was removed (d24).
+Verified `RESULT: MATCH` against the intended edge list
+(`runs/orchestrator/topology-round4/verification.txt`). Backend:
+mcp-biomodelling-servers 2.5.2 / nekomata 1.10.3. Records:
+`runs/orchestrator/topology-round4/` (STAGE-SUMMARY.md, CHANGES.md, state1/).
+
+Decision numbering for d19-d25 does not match row order in DECISIONS.md; resolve via
+`runs/orchestrator/decisions-2026-11-11b/INDEX.md`.
 
 ## Completed work
 
@@ -59,21 +65,42 @@ Backend: mcp-biomodelling-servers 2.5.2 / nekomata 1.10.3. Record:
 | Specialist | Session ID | Stage | Status | Derived from | Handoff | Artifacts |
 |---|---|---|---|---|---|---|
 | network-curator | 21c26abe-b315-45e0-b6ad-7c1c1018bfe6 | topology | superseded | — | pending | Candidate under researcher review, not accepted. NeKo network 5cccb421-7d82-4f76-8cb8-1656d5b27ed9 state 1 (gene-only, 118 nodes/2193 edges); manual nodes refused; invocation runs/network-curator/21c26abe-b315-45e0-b6ad-7c1c1018bfe6/invocation/ab9647da7e7cc01bb; review record runs/orchestrator/topology-dispatch-02/review.md |
-| network-curator | a04af94a-5f64-4857-913d-6d4ca69d2626 | topology | active | — | pending | Fresh build reproducing exploratory base 025c0396-58db-4c89-9821-144a5b7d5880 (37 seeds, max_len=1, decision-11 policies). CANDIDATE curated topology, not accepted. NeKo network 83ebb101-d410-4c48-b70c-2440f800a23f state 11 (37 nodes / 252 edges, 191 stimulation / 61 inhibition, 0 ambiguous, 1 component); edits per decisions 15-18 (2 manual-literature adds, 24 literature-derived set_effect, 76 removals). SIF sha256 df9222cab994b1e877ca9608365e9f3acbd91705503d75b4bb2e84228ac01afc, verified equal to the expected edge set; hashes runs/orchestrator/edge-curation/candidate-a04af94a/server-artifacts.sha256; invocation runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518; manual nodes not yet added; no BNET/handoff |
+| network-curator | a04af94a-5f64-4857-913d-6d4ca69d2626 | topology | superseded | — | pending | Fresh build reproducing exploratory base 025c0396-58db-4c89-9821-144a5b7d5880 (37 seeds, max_len=1, decision-11 policies). CANDIDATE curated topology, not accepted. NeKo network 83ebb101-d410-4c48-b70c-2440f800a23f state 11 (37 nodes / 252 edges, 191 stimulation / 61 inhibition, 0 ambiguous, 1 component); edits per decisions 15-18 (2 manual-literature adds, 24 literature-derived set_effect, 76 removals). SIF sha256 df9222cab994b1e877ca9608365e9f3acbd91705503d75b4bb2e84228ac01afc, verified equal to the expected edge set; hashes runs/orchestrator/edge-curation/candidate-a04af94a/server-artifacts.sha256; invocation runs/network-curator/a04af94a-5f64-4857-913d-6d4ca69d2626/invocation/ad84b7e68eaa4f518; manual nodes not yet added; no BNET/handoff |
+| network-curator | 81cb64aa-9188-4aa3-b5ce-8257ac6c2209 | topology | active | a04af94a-5f64-4857-913d-6d4ca69d2626 | pending | Edited-derivative SIF import (parent_manifest Network.sif.lineage.json, derived_from Network.sif of a04af94a). ROUND-4 CANDIDATE topology, not accepted and not reviewed. NeKo network 2874b546-5701-494c-b398-1213866608fd state 1; 38 nodes / 117 edges (82 stimulation / 35 inhibition, 0 bimodal, 0 undefined, 1 weak component). Built by importing runs/orchestrator/topology-round4/eml4alk-v1-round4.sif (sha256 94b78e0d424dbeeae7a6a8ab01ddbd5107d62a47922db997b4def8c77d35edb4, CHANGES.md alongside) carrying 138 removals and the 2 manual non-gene nodes EML4_V3_MT_association and MT_stabilization, then one atomic edit_interactions batch of 4 (3 literature-derived sign flips MAPK3->MAP2K1, RPS6KB1->PIK3CA, MAPK1->CDKN1B to inhibition; 1 manual-literature add EML4->NEK9). Decisions 19-25. Exported SIF /home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/81cb64aa-9188-4aa3-b5ce-8257ac6c2209/Network.sif sha256 dc221133910444cd03046fc51478d64089fe766b2f0f2fae3e6ce5f4c46148c0, verified RESULT MATCH against runs/orchestrator/rule-design/target-edges-v3.json by runs/orchestrator/topology-round4/verify_topology.py (orchestrator-run, exit 0). Provenance preserved through import: 117/117 edges carry provenance, 112 resource / 3 manual / 2 import, 32 edges retain recorded edit records; only the 2 new non-gene edges read references SIF file. No BNET export, no handoff. |
 
 ## Current artifacts and handoffs
 
-Orchestrator specification inputs: `runs/orchestrator/specification/` (the JSON
-request files for the eight decisions and the declared criterion).
+**Active topology artifacts** (NeKo session `81cb64aa-9188-4aa3-b5ce-8257ac6c2209`,
+state 1). Server originals live in the volatile MCP cache at
+`/home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/81cb64aa-9188-4aa3-b5ce-8257ac6c2209/`;
+immutable repository copies with hashes are at
+`runs/orchestrator/topology-round4/state1/` (`server-artifacts.sha256`):
 
-No specialist artifacts, no MCP sessions and no handoffs exist. The blocked
-network-curator attempt created no session, so it has no registry row; its technical
-record (task, sanitized transcript, tool calls, final report) was preserved by the
-stop hook under
+| Artifact | SHA256 |
+|---|---|
+| `Network.sif` (the topology) | `dc221133910444cd03046fc51478d64089fe766b2f0f2fae3e6ce5f4c46148c0` |
+| `Network.096b22be83d1430db3187b1a14974012.history.json` (curation companion) | `c0a49e63cc156e699dafb028aa0d92ee7362e0b4b33c0ccaa2332e00311bcaf7` |
+| `Network.sif.lineage.json` | `91ee506247060337fa87effa6330608f71a481ed8927d7a8e1ea9f3c8565f3e9` |
+| `source-import.67236d1a42ff44d1a95f25a3f2e70614.json` | `3ed9f38ae8981002fc6326825282f72e28895587c20c6d5b470047e6c5081277` |
+| `Network.sif.neko.json` | `148ce012e06b88d4145edd302399fd0e0a1af90a22226541698a7f3960e7d5bc` |
+| `session_meta.json` | `7c8b828a19917675177aaf785f9d67017c09e7bd35c7cb86da15c1df0a941ca0` |
+
+The server's own `source-import` record confirms `relationship: edited-derivative`,
+source `94b78e0d…` (the built SIF) and `derived_from` `df9222ca…` (the parent SIF).
+These repository copies are an orchestrator capture following the precedent set for
+`a04af94a`; **they are not a `scripts/capture` handoff capture**, because no handoff
+has been exported. There is no `runs/index.json` entry for the topology artifact, and
+the index must not be hand-edited.
+
+**No handoff exists.** No BNET export, no `export_neko_handoff`, no MaBoSS or
+PhysiCell session. Specialist invocation record for the application round:
+`runs/network-curator/81cb64aa-9188-4aa3-b5ce-8257ac6c2209/invocation/a67264789759656e5/`.
+
+*(Historical, superseded.)* Orchestrator specification inputs:
+`runs/orchestrator/specification/`. The earlier blocked network-curator attempt created
+no session and has no registry row; its record is under
 `runs/orchestrator/unbound-invocations/network-curator/a5919e136dcbe0b0d/` with a null
-session. That record is not a scientific capture, is not in `runs/index.json`, and
-authorizes nothing. Orchestrator diagnosis:
-`runs/orchestrator/topology-dispatch-01/blocked.md`.
+session, is not a scientific capture and authorizes nothing.
 
 ## Accepted conclusions
 
@@ -117,42 +144,127 @@ _(none)_
   globally, in project settings, or via a project-wide allow rule. That would give
   the orchestrator modelling tools and destroy stage isolation. Not done, and must
   not be done to work around this fault.
-- `VC1-baseline-tki-response` was worded before the separate-node decision and names
-  a single `EML4_ALK_V1` input; it is to be read as `EML4=ON` and `ALK=ON`. Recorded
-  in MODEL_SPEC.md rather than applied silently.
+- `VC1-baseline-tki-response` is worded against two inputs that no longer exist. It
+  names a single `EML4_ALK_V1` input, to be read as `EML4=ON` and `ALK=ON` (decision 6),
+  and an `ALK_TKI` input that decision 21 replaced with a MaBoSS `ALK` OFF mutation. It
+  is therefore to be read as: untreated = `EML4` ON and `ALK` ON; treated = identical
+  except `ALK` clamped OFF. Recorded in DECISIONS (d21) rather than applied silently;
+  the criterion text itself is rewritten at the Boolean-dynamics stage, together with
+  the readout definitions and thresholds it defers, before the criterion is evaluated.
+- `VALIDATION_CRITERIA.yaml` is still the empty template, so no executable criterion
+  exists. The `scripts/validate` structural analyses cannot run on this topology in any
+  case: they accept 1-25 nodes and require a BNET artifact, while the model has 38 nodes
+  and no authorized BNET export. Validation at this stage means validate-stage reviews,
+  not validator output.
 
 ## Unresolved questions
 
-- Which exact node set OmniPath yields for the NEK9/NEK7/Eg5 and condensate layers,
-  and whether those layers are adequately covered. To be reported by the network
-  curator before curation decisions are taken.
-- Which concrete subset of edges counts as the "important reactions" whose direction
-  and sign go to literature review (2026-10-28 decision). Cannot be named before the
-  topology exists; the curator returns an ordered candidate list and the researcher
-  confirms the subset before any review is dispatched.
-- Whether `ALK_TKI`, `EGF` and `NRG1` exist as usable input nodes in the constructed
-  network or must be added as explicitly authorized manual nodes.
-- How the one-polypeptide constraint (A10) and the wild-type-ALK exclusion (A9) are
-  enforced in the Boolean rules, once the rules exist.
-- Whether NeKo's `add_nodes` accepts the two non-gene identifiers
-  `Condensate_assembly` and `MT_stabilization` (decision 8). It documents gene
-  symbols; the orchestrator cannot test this without creating a modelling session.
-  The curator must confirm and report back. If it rejects them, the decision
-  returns to the researcher and is not silently downgraded to folded rules.
-- The candidate evidence reports for both manual nodes and their edges do not yet
-  exist; neither node may enter the accepted topology before those reports are
-  written and approved.
+Open:
 
+- How the one-polypeptide constraint (A10) and the wild-type-ALK exclusion (A9) are
+  enforced in the Boolean rules. Partly addressed by `EML4 -> ALK` plus
+  `HSP90AA1 -> EML4`, but the rules are not written or approved yet. Note that the
+  ALK-TKI state deliberately holds `EML4` ON with `ALK` OFF, which is physically valid
+  for a drug-bound polypeptide (decision 21).
+- The four readouts (Proliferation, Apoptosis, survival signalling, EMT/migration) are
+  not defined. Each needs an explicit rule, rates, initial probability and an
+  exclusivity argument at the Boolean-dynamics stage, with `readout` provenance.
+- `VC1-baseline-tki-response` must be rewritten against the current node set before it
+  can be evaluated (see Warnings), and no executable criterion exists yet in
+  `VALIDATION_CRITERIA.yaml`.
+- Whether the deferred candidates are ever needed: nodes PTPN11, SHC1, GSK3B, FOXO3
+  (d14), PDPK1 (d23), and the edge MYC -> EML4 (d18).
+
+Resolved during 2026-11-11 and 2026-11-12 (kept for provenance):
+
+- Node coverage of the NEK9/NEK7/Eg5 and condensate layers, and the important-reactions
+  review subset: settled by the edge-curation and audit rounds (d15-d18, d22, d24).
+- `ALK_TKI` as an input node: resolved, there is none; the TKI condition is an `ALK`
+  OFF mutation (d21). `EGF` and `NRG1` exist as input nodes.
+- Whether NeKo `add_nodes` accepts non-gene identifiers: it does not, but SIF import
+  does, and imported non-gene nodes survive BNET export (probe session 13a92616; d12,
+  extended by d20 and d25).
+- Candidate evidence reports for the manual nodes and their edges: written and
+  contract-valid. `Condensate_assembly` was withdrawn entirely (d19); the surviving
+  manual nodes are `EML4_V3_MT_association` and `MT_stabilization` (d20).
 
 ## Next action
 
-**Topology stage, continuing on candidate `a04af94a-5f64-4857-913d-6d4ca69d2626`:**
-1. Manual nodes (decisions 8, 12): define their edges with the researcher (e.g.
-   EML4→Condensate_assembly→GRB2/SOS1; MT_stabilization→NEK9 with V1 OFF per H3; possible
-   NEK7⊣MT_stabilization), write one candidate report per edge, then an edited copy of
-   the candidate SIF with CHANGES.md, imported with parent_manifest/derived_from.
-2. Researcher decisions still open: ALK_TKI representation (not a gene); whether to audit
-   the 231 database-signed edges (implausible records seen, e.g. MAP2K1→RAF1, NRG1→MAP2K1).
+**2026-11-11, third round: researcher decisions 19-23 recorded; topology NOT yet
+applied.** Decisions 19 (no condensate node; A1 rejected, H1 withdrawn), 20 (NEK9 =
+EML4 & EML4_V3_MT_association; MT_stabilization redefined downstream of NEK7), 21 (ALK
+TKI = ALK OFF, no drug node), 22 (apply 119 removals + 3 flips; drop BCL2→MYC; standing
+mechanistic shortcut policy), 23 (no PDPK1; PTEN input; KIF11 leaf) are in DECISIONS.md.
+MODEL_SPEC and ASSUMPTIONS updated. Candidate evidence report for
+EML4_V3_MT_association→NEK9 written (supported, high). Edit list prepared at
+`runs/orchestrator/db-edge-audit/curation-edits-round2.json` (1 add, 3 set_effect,
+120 remove). **Nothing applied to any NeKo session.**
+
+**2026-11-12, round 4 complete: decisions 24-25 recorded; rule design settled; topology
+still NOT applied.** The two blockers below are RESOLVED. PTEN removed as a node, five
+caspase-3 back-edges and MYC⊣BCL2 removed as execution-phase or contradicted,
+MAP2K1⊣SOS1 and nine rule-inert edges removed, MYC→HSP90AA1 retained with a basal term.
+Final target: **38 nodes, 117 edges** (`runs/orchestrator/rule-design/target-edges-v3.json`,
+rules in `proposed-rules-v3.txt`). Screening (`screen-v3-output.txt`, proposal screening
+only) gives a surviving proliferating untreated baseline; growth arrest plus apoptosis
+under ALK TKI with the EML4 moiety persisting; EGF and heregulin rescue under TKI;
+everything off under HSP90 inhibition; and a V3 sibling whose NEK axis stays active
+under TKI. 24 further evidence reports this round, all contract-valid; the retracted
+publication 25220053 appears only in excluded references, never as support.
+Application route C authorized (d25). **Applied and verified 2026-11-12** — see the
+Active stage section. **Next: close the reproducibility-audit findings, obtain
+researcher stage approval of session 81cb64aa-9188-4aa3-b5ce-8257ac6c2209 state 1 and
+its declared outputs, then (and only then) BNET/handoff export and the MaBoSS stage.**
+
+*(Resolved 2026-11-12 — retained for history.)* Two blockers before application:
+1. **Rule screening found the PI3K/AKT arm never activates** in any condition
+   (`PTEN ⊣ PIK3CA` as a hard negation, compounded by `CASP3 ⊣ AKT1`), and apoptosis is
+   engaged in the untreated baseline. See `runs/orchestrator/rule-design/SUMMARY.md`.
+   The earlier AND-gating prescription in `db-edge-audit/RULE-DESIGN-NOTE.md` is
+   **withdrawn as wrong** (it deadlocks positive loops permanently OFF).
+2. **Application route.** No live NeKo session exists; `remove_interaction` has no batch
+   form, so 120 removals need 120 calls in a single dispatch with no rollback. Options
+   and the recommended hybrid are in `runs/orchestrator/db-edge-audit/APPLICATION-ROUTE.md`.
+   Route C needs explicit authorization because decision 12 covered the edited-SIF route
+   only for manual non-gene nodes.
+
+
+**Topology stage, continuing on candidate `a04af94a-5f64-4857-913d-6d4ca69d2626`
+(unchanged, state 11):**
+1. 2026-11-11 re-derivation done at the researcher's request; **awaiting researcher
+   decisions**, nothing applied. Manual nodes and ALK TKI representation:
+   `runs/orchestrator/manual-nodes-review/SUMMARY.md` (14 reports). Previously proposed
+   MT_stabilization→NEK9 is contradicted, so MT_stabilization is downstream of NEK7.
+   ALK TKI is a MaBoSS ALK OFF mutation, with no drug node. Database-signed edge audit
+   (226 remaining of 231): `runs/orchestrator/db-edge-audit/SUMMARY.md` (26 reports):
+   16 removals and 3 sign flips proposed. The current candidate latches ON with all
+   inputs OFF (32/37 nodes, indicative check).
+2. **Second researcher round, 2026-11-11 (supersedes parts of the above).** A
+   researcher-supplied preprint (no PMID; `runs/orchestrator/condensate-revision/`)
+   reports that mesoscale condensation does not drive EML4-ALK signalling and that
+   GRB2/SOS1 sequestration tracks active fusion, not condensation.
+   `Condensate_assembly → SOS1` is withdrawn by the researcher. An adaptor-sequestration
+   gate equal to active fusion is **Boolean-inert** (absorption; `gate_identity.py`), so
+   the node is only worth keeping as a perturbation handle. MODEL_SPEC H1 and
+   ASSUMPTIONS A1 are contradicted in their granule-concentration clause and need
+   revision. MT axis: recommend `NEK9 = EML4 & EML4_V3_MT_association` with a
+   variant-indicator input, which is both the variant-specific rule and the V3 input
+   node, and avoids the latching hazard of a bare source node
+   (`runs/orchestrator/mt-axis-revision/`). Flagged edges: 18 unreferenced authorized
+   for removal, 15 referenced reviewed (batches G1, G2). Shortcuts: all 74 duplicate a
+   modelled same-sign path and all 4 exception candidates (batch H) failed the
+   independence test — `runs/orchestrator/db-edge-audit/SHORTCUT-POLICY.md`.
+3. **Consolidated disposition complete**:
+   `runs/orchestrator/db-edge-audit/FINAL-DISPOSITION.md` and `disposition2.tsv` —
+   129 keep, 119 remove, 3 sign flips, 1 pending (BCL2→MYC); 252 → about 133 edges, all
+   26 previously curated edges preserved. 59 reports this round, all contract-valid.
+   Two constraints recorded: the latch is fixed by AND-gating permissive edges at the
+   rule stage, not by topology (`RULE-DESIGN-NOTE.md`); and edge removals must be
+   applied in the same curation round as the manual nodes, since removing PTEN→KIF11
+   temporarily disconnects the NEK axis. Known limitation: after removal, PI3K-to-S6K1
+   is forced through AKT1 although the evidence says PDK1/Thr229 does not require it.
+2. After the decisions: edited SIF + CHANGES.md for the manual nodes (decision 12), NeKo
+   edits for removals/flips.
 3. Then validate-stage (scientific review + reproducibility audit), researcher approval
    of the exact session/state, and only then BNET/handoff export.
 Deferred candidates: nodes PTPN11, SHC1, GSK3B, FOXO3 (d14); edge MYC→EML4 (d18).

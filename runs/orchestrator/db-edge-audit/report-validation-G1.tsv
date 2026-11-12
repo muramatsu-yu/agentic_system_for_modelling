@@ -1,0 +1,8 @@
+PTEN->GRB2	ok	insufficient evidence	medium	sign=none (remove edge).	role=n.a. (no causal source-to-target regulation established).	85ef284c291a
+PTEN->SOS1	ok	insufficient evidence	medium	sign=none (remove edge).	role=n.a. (no causal source-to-target regulation established).	3c43d5171d35
+PTEN->EGFR	ok	insufficient evidence	medium	sign=none (remove edge).	role=amplifying/permissive at most (damping of a PI3K-dependent feedback amplifier); never suff	7f1f3ffc302b
+HSP90AA1->BCL2	ok	insufficient evidence	low	sign=none (remove edge).	role=amplifying/permissive at most, never sufficient; and because HSP90AA1 is a near-constant p	74946b0345a1
+PIK3CA->STAT3	ok	context-dependent	low	sign=none (remove edge).	role=amplifying/permissive, not sufficient; no source shows PI3K activity alone switching STAT3	a12e73eca93c
+AKT1->STAT3	ok	supported	medium	sign=activation.	role=amplifying/permissive, not sufficient; STAT3 activation in this model should still require	951ae9a13b07
+JAK2->GRB2	ok	contradicted	medium	sign=none (remove edge).	role=n.a.; JAK2 is certainly not sufficient to activate GRB2, and GRB2 recruitment in this mode	0ce85483bab4
+JAK2->ERBB2	ok	context-dependent	medium	sign=none (remove edge) in the current input configuration; the sign would be activation only i	role=amplifying/permissive and not sufficient; JAK2 alone does not activate ERBB2 absent its ow	65ce97b1bc1c

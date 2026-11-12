@@ -1,0 +1,51 @@
+Bounded edge-audit task (database-signed edges, topology stage, EML4-ALK V1 Boolean model).
+
+neko_session_id: 025c0396-58db-4c89-9821-144a5b7d5880  (max_len=1 base build of the 37 MODEL_SPEC seeds, OmniPath, consensus=True; the base topology for curation; these edges are unchanged in the curated candidate)
+
+Biological context: human; generic ALK-positive lung adenocarcinoma (NSCLC) cell driven by the EML4-ALK variant 1 fusion; asynchronous stochastic Boolean model (MaBoSS) with readouts for proliferation, apoptosis, ERK/AKT/STAT3 survival signalling and EMT/migration; perturbations ALK TKI, EGF, heregulin (NRG1). Generic (non-NSCLC) mechanistic evidence is acceptable for canonical signalling edges, but record the context of every source.
+
+Purpose: each edge below carries a CONSENSUS SIGN in OmniPath and would enter the model as database-default, but an orchestrator structural audit flagged it as possibly reverse-direction (downstream acting on upstream, or a binding record read as causal), sign-suspicious (conflicting with a paralog or with canonical biology), or a positive/negative loop that materially changes dynamics. For each edge decide, separately: (1) existence of a causal regulation IN THE STATED DIRECTION source -> target (not just physical binding or complex co-membership); (2) whether the database sign is correct (activation / inhibition); (3) directness (direct vs via intermediates; name them); (4) Boolean role: is the source SUFFICIENT to activate/inhibit the target on its own, or only amplifying/permissive (requires another input), which matters because OR-combined positive loops can latch ON. If the record reflects only binding, the reverse direction, or co-mention, say so and use verdict "contradicted" or "insufficient evidence" with interaction_type "binding" or "unclear". If the sign is context-dependent, use "context-dependent" and say which sign dominates in growth-factor/oncogenic signalling in epithelial cancer cells, if the abstracts allow.
+
+Retrieval rules: start from the linked PMIDs given (from the OmniPath record; where an edge has more than 10, the 10 shown are a curated-source-first sample: state in the report that the review is a sample of N linked references). Fetch metadata in batches of at most 8. At most ONE search_articles call per edge, only if the linked PMIDs do not resolve direction/sign. No web search. Abstract-level access must be stated as such; do not overstate. Do not infer from titles. Do not open any SIF or queue file; everything you need is inline.
+
+Output: one immutable report per edge at evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/{SOURCE}__{TARGET}.md (exact symbols as given), standard template plus required fenced yaml JSON footer. Footer "edge" = the literal triple below including the database effect ("stimulation"/"inhibition"); neko_session_id = the full ID above. supporting_pmids and excluded_pmids disjoint and matching the Supporting/Excluded sections; "supported" requires at least one supporting PMID. In the Evidence summary state explicitly: "Proposed sign for the model: activation | inhibition | none (remove edge)", "Directness: direct | indirect via ...", and "Boolean role: sufficient | amplifying/permissive | n.a.". Do not overwrite any existing file; if a target path exists, stop for that edge and report it. Read every report back after writing. Final answer: only the pointer lines plus any incomplete edges.
+
+Edges (literal [source, database_effect, target]):
+- ["PIK3CA", "stimulation", "RPS6KB1"] linked PMIDs (15 unique; curated-source first, up to 10 shown): 11279232, 18669648, 20068231, 14623952, 15809305, 15854902, 19079619, 19225151, 20097763, 20599721
+- ["AKT1", "stimulation", "RPS6KB1"] linked PMIDs (8 unique): 15149849, 11438723, 25241761, 12183455, 11943559, 21071413, 23331499, 35271311
+- ["MAP2K1", "stimulation", "STAT3"] linked PMIDs (9 unique): 10602027, 12049654, 12681450, 7528668, 7544001, 7568001, 7719937, 7719938, 9305919
+- ["PIK3CA", "stimulation", "MTOR"] linked PMIDs (1 unique): 23888070
+
+DIFFERENT QUESTION FOR THIS CLUSTER — read carefully. These four edges are not suspected
+of being reverse or wrongly signed. Each is a plausible activation whose endpoints are
+ALREADY connected by an explicitly modelled same-sign path:
+
+- PIK3CA -> RPS6KB1   modelled path: PIK3CA -> AKT1 -> MTOR -> RPS6KB1
+- AKT1 -> RPS6KB1     modelled path: AKT1 -> MTOR -> RPS6KB1
+- MAP2K1 -> STAT3     modelled path: MAP2K1 -> MAPK1 -> STAT3
+- PIK3CA -> MTOR      modelled path: PIK3CA -> AKT1 -> MTOR
+
+Project policy is to drop an edge that merely summarises a modelled multi-step path,
+because the direct edge lets signal bypass the intermediate (and therefore bypass
+inhibitor perturbations of that intermediate and any feedback acting on it). An edge is
+RETAINED only if the literature shows an INDEPENDENT DIRECT MECHANISM or a genuinely
+distinct parallel route that does not pass through the named intermediate.
+
+So for each edge the decision question is: does the source regulate the target by a
+mechanism that does NOT require the named intermediate? Examples of what would justify
+retention: PI3K/PDK1 phosphorylating S6K1 at Thr229 independently of mTORC1-Thr389;
+mTORC1-independent or AKT-independent activation shown with a specific inhibitor or a
+kinase-dead intermediate; a direct MEK1-STAT3 interaction independent of ERK. Examples
+that would NOT justify retention: a pathway-level statement that "PI3K signalling
+activates S6K1"; an experiment where the intermediate was active and not controlled for;
+a review summarising the axis.
+
+Use the normal report template and footer. In the Evidence summary, in addition to the
+standard lines, state explicitly: "Independent of the modelled intermediate: yes | no |
+not established", naming the intermediate, and give the specific experiment that settles
+it (inhibitor, kinase-dead mutant, knockdown) or say that no such experiment was found.
+Set "Proposed sign for the model" to "activation (retain as independent route)" only if
+independence is established; otherwise "none (remove edge; duplicates the modelled
+path)". Note that a verdict of "supported" for the interaction existing is compatible
+with proposing removal, because the question here is independence, not existence. Say so
+plainly in the report where that applies.

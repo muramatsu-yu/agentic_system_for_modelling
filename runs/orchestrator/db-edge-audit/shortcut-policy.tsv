@@ -1,0 +1,75 @@
+source	effect	target	n_refs	same_sign_path	shortest	verdict
+ALK	stimulation	MYC	0	yes	ALK -> STAT3 -> MYC	remove-duplicate
+GRB2	stimulation	KRAS	0	yes	GRB2 -> SOS1 -> KRAS	remove-duplicate
+GRB2	stimulation	HRAS	5	yes	GRB2 -> SOS1 -> HRAS	remove-duplicate
+GRB2	stimulation	NRAS	0	yes	GRB2 -> SOS1 -> NRAS	remove-duplicate
+GRB2	stimulation	MAP2K1	0	yes	GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1	remove-duplicate
+GRB2	stimulation	MAPK1	2	yes	GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK1	remove-duplicate
+GRB2	stimulation	MAPK3	0	yes	GRB2 -> SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK3	remove-duplicate
+GRB2	stimulation	AKT1	0	yes	GRB2 -> SOS1 -> KRAS -> PIK3CA -> AKT1	remove-duplicate
+GRB2	stimulation	MTOR	0	yes	GRB2 -> SOS1 -> KRAS -> PIK3CA -> AKT1 -> MTOR	remove-duplicate
+EGF	stimulation	GRB2	4	yes	EGF -> EGFR -> GRB2	remove-duplicate
+SOS1	stimulation	MAP2K1	0	yes	SOS1 -> KRAS -> RAF1 -> MAP2K1	remove-duplicate
+SOS1	stimulation	MAPK1	3	yes	SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK1	remove-duplicate
+SOS1	stimulation	MAPK3	0	yes	SOS1 -> KRAS -> RAF1 -> MAP2K1 -> MAPK3	remove-duplicate
+SOS1	stimulation	PIK3CA	0	yes	SOS1 -> KRAS -> PIK3CA	remove-duplicate
+SOS1	stimulation	AKT1	0	yes	SOS1 -> KRAS -> PIK3CA -> AKT1	remove-duplicate
+SOS1	stimulation	MTOR	0	yes	SOS1 -> KRAS -> PIK3CA -> AKT1 -> MTOR	remove-duplicate
+JAK2	stimulation	SOS1	0	yes	JAK2 -> PLCG1 -> SOS1	remove-duplicate
+EGFR	stimulation	SOS1	13	yes	EGFR -> GRB2 -> SOS1	remove-duplicate
+ERBB2	stimulation	SOS1	2	yes	ERBB2 -> GRB2 -> SOS1	remove-duplicate
+ERBB3	stimulation	SOS1	1	yes	ERBB3 -> GRB2 -> SOS1	remove-duplicate
+EGF	stimulation	SOS1	2	yes	EGF -> EGFR -> GRB2 -> SOS1	remove-duplicate
+JAK2	stimulation	KRAS	0	yes	JAK2 -> PLCG1 -> SOS1 -> KRAS	remove-duplicate
+EGFR	stimulation	KRAS	0	yes	EGFR -> GRB2 -> SOS1 -> KRAS	remove-duplicate
+ERBB2	stimulation	KRAS	0	yes	ERBB2 -> GRB2 -> SOS1 -> KRAS	remove-duplicate
+ERBB3	stimulation	KRAS	0	yes	ERBB3 -> GRB2 -> SOS1 -> KRAS	remove-duplicate
+EGF	stimulation	KRAS	0	yes	EGF -> EGFR -> GRB2 -> SOS1 -> KRAS	remove-duplicate
+HRAS	stimulation	MAPK1	1	yes	HRAS -> RAF1 -> MAP2K1 -> MAPK1	remove-duplicate
+JAK2	stimulation	HRAS	0	yes	JAK2 -> PLCG1 -> SOS1 -> HRAS	remove-duplicate
+EGFR	stimulation	HRAS	2	yes	EGFR -> GRB2 -> SOS1 -> HRAS	remove-duplicate
+ERBB2	stimulation	HRAS	2	yes	ERBB2 -> GRB2 -> SOS1 -> HRAS	remove-duplicate
+ERBB3	stimulation	HRAS	2	yes	ERBB3 -> GRB2 -> SOS1 -> HRAS	remove-duplicate
+EGF	stimulation	HRAS	0	yes	EGF -> EGFR -> GRB2 -> SOS1 -> HRAS	remove-duplicate
+JAK2	stimulation	NRAS	0	yes	JAK2 -> PLCG1 -> SOS1 -> NRAS	remove-duplicate
+EGFR	stimulation	NRAS	0	yes	EGFR -> GRB2 -> SOS1 -> NRAS	remove-duplicate
+ERBB2	stimulation	NRAS	0	yes	ERBB2 -> GRB2 -> SOS1 -> NRAS	remove-duplicate
+ERBB3	stimulation	NRAS	0	yes	ERBB3 -> GRB2 -> SOS1 -> NRAS	remove-duplicate
+EGF	stimulation	NRAS	0	yes	EGF -> EGFR -> GRB2 -> SOS1 -> NRAS	remove-duplicate
+RAF1	stimulation	MAPK1	15	yes	RAF1 -> MAP2K1 -> MAPK1	remove-duplicate
+RAF1	stimulation	MAPK3	5	yes	RAF1 -> MAP2K1 -> MAPK3	remove-duplicate
+BRAF	stimulation	MAPK1	7	yes	BRAF -> MAP2K1 -> MAPK1	remove-duplicate
+BRAF	stimulation	MAPK3	4	yes	BRAF -> MAP2K1 -> MAPK3	remove-duplicate
+BRAF	stimulation	CCND1	0	yes	BRAF -> MAP2K1 -> MAPK1 -> CCND1	remove-duplicate
+MAP2K1	stimulation	RPS6KB1	1	yes	MAP2K1 -> MAPK1 -> RPS6KB1	remove-duplicate
+MAP2K1	stimulation	STAT3	9	yes	MAP2K1 -> MAPK1 -> EGFR -> GRB2 -> STAT3	remove-duplicate
+EGFR	stimulation	MAP2K1	7	yes	EGFR -> JAK2 -> RAF1 -> MAP2K1	remove-duplicate
+ERBB2	stimulation	MAP2K1	0	yes	ERBB2 -> JAK2 -> RAF1 -> MAP2K1	remove-duplicate
+ERBB3	stimulation	MAP2K1	0	yes	ERBB3 -> JAK2 -> RAF1 -> MAP2K1	remove-duplicate
+NRG1	stimulation	MAP2K1	0	yes	NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1	remove-duplicate
+MAP2K1	inhibition	BCL2L11	0	yes	MAP2K1 -> MAPK1 -> BCL2L11	remove-duplicate
+MAP2K1	inhibition	BAD	2	yes	MAP2K1 -> MAPK1 -> BAD	remove-duplicate
+MAP2K1	stimulation	BCL2	0	yes	MAP2K1 -> MAPK1 -> BCL2	remove-duplicate
+MAP2K1	stimulation	MCL1	0	yes	MAP2K1 -> MAPK1 -> MCL1	remove-duplicate
+EGFR	stimulation	MAPK1	5	yes	EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1	remove-duplicate
+EGF	stimulation	MAPK1	1	yes	EGF -> EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1	remove-duplicate
+NRG1	stimulation	MAPK1	0	yes	NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1 -> MAPK1	remove-duplicate
+EGFR	stimulation	MAPK3	0	yes	EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3	remove-duplicate
+EGF	stimulation	MAPK3	3	yes	EGF -> EGFR -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3	remove-duplicate
+NRG1	stimulation	MAPK3	0	yes	NRG1 -> ERBB2 -> JAK2 -> RAF1 -> MAP2K1 -> MAPK3	remove-duplicate
+PIK3CA	stimulation	MTOR	1	yes	PIK3CA -> AKT1 -> MTOR	remove-duplicate
+PIK3CA	stimulation	RPS6KB1	20	yes	PIK3CA -> AKT1 -> MTOR -> RPS6KB1	remove-duplicate
+JAK2	stimulation	PIK3CA	0	yes	JAK2 -> EGFR -> PIK3CA	remove-duplicate
+EGF	stimulation	PIK3CA	1	yes	EGF -> EGFR -> PIK3CA	remove-duplicate
+NRG1	stimulation	PIK3CA	0	yes	NRG1 -> ERBB2 -> PIK3CA	remove-duplicate
+PIK3CA	stimulation	CCND1	0	yes	PIK3CA -> AKT1 -> MYC -> CCND1	remove-duplicate
+PIK3CA	stimulation	MYC	0	yes	PIK3CA -> AKT1 -> MYC	remove-duplicate
+AKT1	stimulation	RPS6KB1	15	yes	AKT1 -> MTOR -> RPS6KB1	remove-duplicate
+ERBB3	stimulation	AKT1	2	yes	ERBB3 -> PIK3CA -> AKT1	remove-duplicate
+EGFR	stimulation	MTOR	0	yes	EGFR -> PIK3CA -> AKT1 -> MTOR	remove-duplicate
+EGF	stimulation	MTOR	4	yes	EGF -> EGFR -> PIK3CA -> AKT1 -> MTOR	remove-duplicate
+NRG1	stimulation	JAK2	0	yes	NRG1 -> ERBB2 -> JAK2	remove-duplicate
+EGF	stimulation	STAT3	10	yes	EGF -> EGFR -> STAT3	remove-duplicate
+EGF	stimulation	PLCG1	5	yes	EGF -> EGFR -> PLCG1	remove-duplicate
+EGFR	stimulation	CCND1	2	yes	EGFR -> STAT3 -> CCND1	remove-duplicate
+EGF	stimulation	ERBB2	11	yes	EGF -> EGFR -> ERBB2	remove-duplicate

@@ -1,0 +1,34 @@
+
+==================== PTEN = 1 ====================
+
+baseline untreated  [cycle length 7]
+   stable ON : ALK EML4 GRB2 STAT3 MYC CCND1
+  oscillating: SOS1 KRAS RAF1 MAP2K1 MAPK1 MAPK3 BCL2L11 CASP3
+  stable OFF : PIK3CA AKT1 MTOR CDKN1B BCL2 MCL1 NEK9 MT_stabilization
+
+ALK TKI (ALK OFF)  [fixed point]
+   stable ON : EML4 CDKN1B
+  oscillating: (none)
+  stable OFF : ALK GRB2 SOS1 KRAS RAF1 MAP2K1 MAPK1 MAPK3 PIK3CA AKT1 MTOR STAT3 MYC CCND1 BCL2 BCL2L11 MCL1 CASP3 NEK9 MT_stabilization
+
+ALK TKI + EGF  [cycle length 5]
+   stable ON : EML4 GRB2 STAT3 MYC CCND1
+  oscillating: SOS1 KRAS RAF1 MAP2K1 MAPK1 MAPK3 BCL2L11 CASP3
+  stable OFF : ALK PIK3CA AKT1 MTOR CDKN1B BCL2 MCL1 NEK9 MT_stabilization
+
+==================== PTEN = 0 ====================
+
+baseline untreated  [cycle length 7]
+   stable ON : ALK EML4 GRB2 STAT3 MYC CCND1
+  oscillating: SOS1 KRAS RAF1 MAP2K1 MAPK1 MAPK3 PIK3CA BCL2L11 CASP3
+  stable OFF : AKT1 MTOR CDKN1B BCL2 MCL1 NEK9 MT_stabilization
+
+ALK TKI (ALK OFF)  [fixed point]
+   stable ON : EML4 CDKN1B
+  oscillating: (none)
+  stable OFF : ALK GRB2 SOS1 KRAS RAF1 MAP2K1 MAPK1 MAPK3 PIK3CA AKT1 MTOR STAT3 MYC CCND1 BCL2 BCL2L11 MCL1 CASP3 NEK9 MT_stabilization
+
+ALK TKI + EGF  [cycle length 5]
+   stable ON : EML4 GRB2 STAT3 MYC CCND1
+  oscillating: SOS1 KRAS RAF1 MAP2K1 MAPK1 MAPK3 PIK3CA BCL2L11 CASP3
+  stable OFF : ALK AKT1 MTOR CDKN1B BCL2 MCL1 NEK9 MT_stabilization

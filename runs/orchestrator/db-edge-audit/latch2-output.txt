@@ -1,0 +1,4 @@
+P1 evidence edits only, all activators sufficient: edges=236; self-sustaining with EGF/NRG1/ALK OFF = 30 ['AKT1', 'BAD', 'BCL2', 'BCL2L11', 'BRAF', 'CASP3', 'CCND1', 'EGFR', 'EML4', 'ERBB2', 'ERBB3', 'GRB2', 'HRAS', 'HSP90AA1', 'JAK2', 'KRAS', 'MAP2K1', 'MAPK1', 'MAPK3', 'MCL1', 'MTOR', 'MYC', 'NRAS', 'PIK3CA', 'PLCG1', 'PTEN', 'RAF1', 'RPS6KB1', 'SOS1', 'STAT3']
+P2 P1 + reviewer 'permissive' edges + HSP90 client edges not sufficient: edges=236; self-sustaining with EGF/NRG1/ALK OFF = 27 ['AKT1', 'BAD', 'BCL2', 'BCL2L11', 'BRAF', 'CASP3', 'CCND1', 'ERBB2', 'ERBB3', 'GRB2', 'HRAS', 'JAK2', 'KRAS', 'MAP2K1', 'MAPK1', 'MAPK3', 'MCL1', 'MTOR', 'MYC', 'NRAS', 'PIK3CA', 'PLCG1', 'PTEN', 'RAF1', 'RPS6KB1', 'SOS1', 'STAT3']
+P3 P2 + shortcut and flag removal: edges=129; self-sustaining with EGF/NRG1/ALK OFF = 3 ['BAD', 'BCL2L11', 'CASP3']
+P2b P2 + flag removal only (shortcuts kept): edges=203; self-sustaining = 3 ['BAD', 'BCL2L11', 'CASP3']

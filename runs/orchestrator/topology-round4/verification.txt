@@ -1,0 +1,24 @@
+# Verification record — topology round 4, session 81cb64aa-9188-4aa3-b5ce-8257ac6c2209 state 1
+# Produced by the orchestrator (the network-curator subagent has no shell and could not run this).
+# Date (UTC): 2026-11-12T09:38:43+00:00
+
+## Inputs
+intended: runs/orchestrator/rule-design/target-edges-v3.json
+actual  : /home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/81cb64aa-9188-4aa3-b5ce-8257ac6c2209/Network.sif
+repo copy of actual: runs/orchestrator/topology-round4/state1/Network.sif
+
+## sha256
+46be272ba6aaf2c64dc3598625bfd46124e9d1178310fd5223210dcf0ea41224  runs/orchestrator/rule-design/target-edges-v3.json
+dc221133910444cd03046fc51478d64089fe766b2f0f2fae3e6ce5f4c46148c0  /home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/81cb64aa-9188-4aa3-b5ce-8257ac6c2209/Network.sif
+dc221133910444cd03046fc51478d64089fe766b2f0f2fae3e6ce5f4c46148c0  runs/orchestrator/topology-round4/state1/Network.sif
+94b78e0d424dbeeae7a6a8ab01ddbd5107d62a47922db997b4def8c77d35edb4  runs/orchestrator/topology-round4/eml4alk-v1-round4.sif
+df9222cab994b1e877ca9608365e9f3acbd91705503d75b4bb2e84228ac01afc  runs/orchestrator/edge-curation/candidate-a04af94a/Network.sif
+
+## command
+python3 -I runs/orchestrator/topology-round4/verify_topology.py runs/orchestrator/rule-design/target-edges-v3.json /home/cyoko/.cache/mcp-biomodelling/artifacts/NeKo/81cb64aa-9188-4aa3-b5ce-8257ac6c2209/Network.sif
+
+## stdout
+intended 117 edges; actual 117 edges
+missing 0; unexpected 0; sign-mismatched 0
+RESULT: MATCH
+## exit status: 0

@@ -1,0 +1,35 @@
+Bounded edge-audit task (database-signed edges, topology stage, EML4-ALK V1 Boolean model).
+
+neko_session_id: 025c0396-58db-4c89-9821-144a5b7d5880  (max_len=1 base build of the 37 MODEL_SPEC seeds, OmniPath, consensus=True; the base topology for curation; these edges are unchanged in the curated candidate)
+
+Biological context: human; generic ALK-positive lung adenocarcinoma (NSCLC) cell driven by the EML4-ALK variant 1 fusion; asynchronous stochastic Boolean model (MaBoSS) with readouts for proliferation, apoptosis, ERK/AKT/STAT3 survival signalling and EMT/migration; perturbations ALK TKI, EGF, heregulin (NRG1). Generic (non-NSCLC) mechanistic evidence is acceptable for canonical signalling edges, but record the context of every source.
+
+Purpose: each edge below carries a CONSENSUS SIGN in OmniPath and would enter the model as database-default, but an orchestrator structural audit flagged it as possibly reverse-direction (downstream acting on upstream, or a binding record read as causal), sign-suspicious (conflicting with a paralog or with canonical biology), or a positive/negative loop that materially changes dynamics. For each edge decide, separately: (1) existence of a causal regulation IN THE STATED DIRECTION source -> target (not just physical binding or complex co-membership); (2) whether the database sign is correct (activation / inhibition); (3) directness (direct vs via intermediates; name them); (4) Boolean role: is the source SUFFICIENT to activate/inhibit the target on its own, or only amplifying/permissive (requires another input), which matters because OR-combined positive loops can latch ON. If the record reflects only binding, the reverse direction, or co-mention, say so and use verdict "contradicted" or "insufficient evidence" with interaction_type "binding" or "unclear". If the sign is context-dependent, use "context-dependent" and say which sign dominates in growth-factor/oncogenic signalling in epithelial cancer cells, if the abstracts allow.
+
+Retrieval rules: start from the linked PMIDs given (from the OmniPath record; where an edge has more than 10, the 10 shown are a curated-source-first sample: state in the report that the review is a sample of N linked references). Fetch metadata in batches of at most 8. At most ONE search_articles call per edge, only if the linked PMIDs do not resolve direction/sign. No web search. Abstract-level access must be stated as such; do not overstate. Do not infer from titles. Do not open any SIF or queue file; everything you need is inline.
+
+Output: one immutable report per edge at evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/{SOURCE}__{TARGET}.md (exact symbols as given), standard template plus required fenced yaml JSON footer. Footer "edge" = the literal triple below including the database effect ("stimulation"/"inhibition"); neko_session_id = the full ID above. supporting_pmids and excluded_pmids disjoint and matching the Supporting/Excluded sections; "supported" requires at least one supporting PMID. In the Evidence summary state explicitly: "Proposed sign for the model: activation | inhibition | none (remove edge)", "Directness: direct | indirect via ...", and "Boolean role: sufficient | amplifying/permissive | n.a.". Do not overwrite any existing file; if a target path exists, stop for that edge and report it. Read every report back after writing. Final answer: only the pointer lines plus any incomplete edges.
+
+Edges (literal [source, database_effect, target]):
+- ["SOS1", "stimulation", "GRB2"] linked PMIDs (77 unique; curated-source first, up to 10 shown): 22427012, 28166272, 8188688, 8479541, 8816480, 14679214, 16906159, 8493579, 8810325, 18778683
+- ["GRB2", "stimulation", "EGFR"] linked PMIDs (69 unique; curated-source first, up to 10 shown): 11726515, 12577067, 1322798, 14679214, 16799092, 7518560, 7527043, 8662998, 8810325, 8887653
+- ["MAP2K1", "stimulation", "RAF1"] linked PMIDs (36 unique; curated-source first, up to 10 shown): 11604401, 16093354, 7731720, 8157000, 8394352, 8621729, 17724343, 17979178, 19197339, 23934108
+- ["MAPK3", "stimulation", "MAP2K1"] linked PMIDs (16 unique; curated-source first, up to 10 shown): 10748187, 8226933, 8626767, 11134045, 19219045, 19541618, 25971971, 8013650, 19197339, 12644307
+- ["PLCG1", "stimulation", "EGFR"] linked PMIDs (21 unique; curated-source first, up to 10 shown): 9207933, 12601080, 15144186, 1689310, 7682059, 8657103, 8885868, 14568990, 16273093, 7693694
+- ["PLCG1", "stimulation", "SOS1"] linked PMIDs (8 unique; curated-source first, up to 10 shown): 10913276, 17474147, 9020117, 12084069, 16713569, 10940929, 15953601, 7629168
+- ["JAK2", "stimulation", "EGFR"] linked PMIDs (14 unique; curated-source first, up to 10 shown): 10635327, 16799092, 17016520, 17389395, 18669648, 18691976, 9363897, 15284024, 10459005, 23838182
+- ["HRAS", "stimulation", "SOS1"] linked PMIDs (21 unique; curated-source first, up to 10 shown): 12628188, 9690470, 11560935, 15507210, 17084389, 18454158, 19141281, 20133692, 9447984, 16713569
+- ["EGFR", "stimulation", "ERBB2"] linked PMIDs (40 unique; curated-source first, up to 10 shown): 16207817, 21044682, 11500516, 12354693, 1706616, 17389395, 17426253, 11500850, 16843263, 10572067
+- ["ERBB2", "stimulation", "EGFR"] linked PMIDs (45 unique; curated-source first, up to 10 shown): 16207817, 21044682, 10635327, 16799092, 17016520, 17389395, 18669648, 18691976, 9363897, 11500516
+- ["MAPK1", "stimulation", "GRB2"] linked PMIDs (1 unique; curated-source first, up to 10 shown): 8994038
+- ["MAPK3", "stimulation", "GRB2"] linked PMIDs (0 unique; curated-source first, up to 10 shown): none
+- ["GRB2", "inhibition", "STAT3"] linked PMIDs (12 unique; curated-source first, up to 10 shown): 14498832, 14963038, 7680434, 7741752, 8071311, 8140422, 8378774, 8378775, 8397445, 8524316
+
+Additional notes for this cluster (RTK / adaptor / RAS-MAPK):
+- SOS1 -> GRB2 and GRB2 -> EGFR: likely complex-binding records; state whether any causal activation in this direction exists.
+- MAPK3 -> MAP2K1 (stimulation): the paralog edge MAPK1 -| MAP2K1 was already set to inhibition from a dedicated review (ERK feedback phosphorylation of MEK1 T292). State whether MAPK3 -> MAP2K1 activation is supported or the sign should match.
+- MAP2K1 -> RAF1: state whether MEK activates RAF1 or the record reflects binding/scaffolding or the reverse (RAF1 -> MAP2K1 is canonical).
+- PLCG1 -> EGFR: consider PLCgamma/DAG/PKC phosphorylation of EGFR (e.g. T654), which is usually inhibitory.
+- HRAS -> SOS1: RAS-GTP allosteric activation of SOS is a positive feedback; state whether it is sufficient alone (without GRB2/RTK recruitment) or amplifying.
+- EGFR -> ERBB2 and ERBB2 -> EGFR: heterodimer transactivation; state whether either receptor can activate the other without ligand (relevant because the pair forms a positive 2-cycle).
+- MAPK3 -> GRB2 has no linked reference: you may use ONE search; otherwise verdict "insufficient evidence".

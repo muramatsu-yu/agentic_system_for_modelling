@@ -1,0 +1,8 @@
+V1 (V3bp=0), EML4=1 — settled NEK9 by initial value:
+  init=0:  (a) source=0   (b) EML4&V3bp=0   (d) const0=0
+  init=1:  (a) source=1   (b) EML4&V3bp=0   (d) const0=0
+V3 sibling (V3bp=1), EML4=1:
+  init=0:  (b) EML4&V3bp=1
+  init=1:  (b) EML4&V3bp=1
+V3 sibling under HSP90 inhibition (EML4=0, V3bp=1):
+  (b) EML4&V3bp=0  <- axis correctly switches off with the fusion

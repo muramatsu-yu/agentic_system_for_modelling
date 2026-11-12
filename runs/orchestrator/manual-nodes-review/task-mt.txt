@@ -1,0 +1,29 @@
+Bounded candidate-edge review task (manual node MT_stabilization and the NEK9/NEK7/Eg5 axis, EML4-ALK V1 Boolean model, topology stage).
+
+neko_session_id: 025c0396-58db-4c89-9821-144a5b7d5880  (max_len=1 base build of the 37 MODEL_SPEC seeds; the base topology for curation; existing candidate reports for this model live under its candidates/ directory)
+
+Biological context: human; generic ALK-positive lung adenocarcinoma (NSCLC) cell driven by EML4-ALK variant 1 (V1); asynchronous stochastic Boolean model with readouts incl. EMT/migration. The fusion is represented as two nodes: EML4 (partner functions incl. the N-terminal microtubule-binding region) and ALK (kinase activity). Existing network nodes: NEK9, NEK7, KIF11 (Eg5), PTEN; NEK9 currently has no inputs and KIF11 no outputs. MT_stabilization is a researcher-approved manual non-gene node (cell state). A previous orchestrator proposal was MT_stabilization -> NEK9 (with V1 OFF) and a possible NEK7 -| MT_stabilization; the researcher believes the causal direction is instead EML4(V3 microtubule-binding region) -> NEK9/NEK7 localisation/activity -> microtubule stabilisation -> migration. RE-DERIVE the causal structure from evidence; do not assume either version.
+
+Questions to answer from evidence:
+ Q1. What is upstream and what is downstream: does EML4-ALK V3 microtubule association recruit/activate NEK9 (and NEK7), and does NEK9 -> NEK7 (-> Eg5 S1033) cause microtubule stabilisation, or does microtubule stabilisation act on NEK9?
+ Q2. Which steps are V3-specific (microtubule association of the fusion; recruitment of NEK9/NEK7) and which are generic (NEK9 -> NEK7 -> Eg5 signalling; Eg5-S1033D making V1 cells more mesenchymal)? Is V1 shown NOT to associate with interphase microtubules, and NOT to recruit NEK9/NEK7?
+ Q3. Is microtubule stabilisation itself (e.g. acetylated tubulin, nocodazole resistance) shown to be NEK9/NEK7-dependent, or only morphology/migration? Is Eg5 required for stabilisation or only for morphology?
+ Q4. Evidence for an inhibitory relation (e.g. mitotic NEK6/NEK7 phosphorylation of EML4 reducing microtubule affinity) and whether it applies to interphase fusion biology.
+ Q5. ALK-activity independence of this axis (relevant to ALK TKI perturbation).
+
+Candidate edges (each its OWN report at evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/candidates/{SOURCE}__{TARGET}.md, footer edge = literal triple with effect "candidate"):
+- ["EML4", "candidate", "NEK9"]  (fusion microtubule-binding region recruits/activates NEK9; state V3-specificity and V1 status explicitly)
+- ["EML4", "candidate", "MT_stabilization"]  (direct stabilisation by microtubule-bound fusion independent of NEKs, if any)
+- ["NEK7", "candidate", "MT_stabilization"]  (NEK7 requirement for stabilisation; include Q4 inhibitory evidence in Conflicting section)
+- ["KIF11", "candidate", "MT_stabilization"]  (Eg5 role: stabilisation vs morphology only)
+- ["MT_stabilization", "candidate", "NEK9"]  (the previously proposed direction; evaluate honestly)
+Database edges in the current network (canonical reports at evidence/reports/025c0396-58db-4c89-9821-144a5b7d5880/{SOURCE}__{TARGET}.md; footer edge = literal triple incl. database effect "stimulation"):
+- ["NEK9", "stimulation", "NEK7"] linked PMIDs (8): 12840024, 18452278, 18691976, 32294979, 20562859, 32707033, 33961781, 19369195
+- ["NEK7", "stimulation", "KIF11"] linked PMIDs (4): 29276125, 30737284, 26615533, 29899413
+- ["PTEN", "stimulation", "KIF11"] linked PMIDs (1): 27492783  (check whether this is a causal activation relevant to interphase Eg5, or something else; it currently makes Eg5 activity PTEN-dependent and independent of NEK7)
+
+Known PMIDs for the candidates (fetch first): 32184261 (O'Regan 2020 J Cell Sci, PMC7240300, researcher-supplied), 34661367 (Sampson 2021 EMBO Rep, PMC8647013, researcher-supplied; V3 but not V1 relocalises to microtubules under some inhibitors), 38458397 (Pashley 2024 JBC, Eg5 S1033/NEK7), 39682703 (Papageorgiou 2024 Cells, microtubule association required), 31409757 (Adib 2019, NEK6/7 phosphorylation of EML4). FULL TEXT IS NEEDED for Q1-Q3: retrieve PMC7240300, PMC11061729 (38458397) and PMC11639804 (39682703) in one batch and state which result supports each claim. Searches: at most TWO search_articles calls and ONE find_related_articles call for the candidate set (e.g. V1 microtubule association, Richards et al. trimerisation/microtubule binding), plus at most one search per database edge if its linked PMIDs do not resolve it. No web search. Do not open any SIF or queue file. Metadata batches of at most 8.
+
+For each report add to the Evidence summary: "Proposed sign for the model: activation | inhibition | none (remove edge)", "Directness: ...", "Variant specificity: V3-specific | generic | unknown", and "Status in V1 base model: active | present-but-inactive | omit". Do not overwrite existing files; read every report back.
+
+Final answer: the pointer lines, then a synthesis of at most 450 words giving the most defensible causal chain (as a signed edge list), which parts are V3-specific, whether MT_stabilization should be upstream or downstream of NEK9/NEK7/Eg5, and whether in the V1 base model the axis should be (a) wired but inactive (state the switch: which edge/input is absent or OFF in V1), or (b) deferred entirely; cite PMIDs. List any incomplete edges.
