@@ -78,3 +78,42 @@ Known limitations arising from the above and from decision 23:
   autoregulation; the term exists because HSP90 is an abundant chaperone whose basal
   level is not set by MYC, and because making HSP90AA1 depend solely on MYC produced an
   unsupported fusion-destabilisation cascade under ALK inhibition (see above).
+
+## Graded mechanisms intentionally omitted from the binary model (researcher, 2026-11-13)
+
+These are **model-scope choices, not claims that the mechanisms do not occur**. Each is
+biologically supported; none can be represented faithfully in a two-state Boolean node
+without introducing an artefact, so each is omitted from both the rules and the
+topology rather than encoded as a hard switch.
+
+| Mechanism | Evidence status | Why omitted | Artefact avoided |
+|---|---|---|---|
+| **MYC → HSP90AA1** (transcriptional induction of HSP90AA1 via a c-Myc site in the proximal promoter, plus indirect FBXL6-mediated stabilisation) | **Supported**, medium confidence: `evidence/reports/025c0396-…/MYC__HSP90AA1.md`, supporting 14724288, 32576198 | HSP90 is abundant and its basal level is not set by MYC. The real contribution is a graded increase on top of a sufficient basal pool, which a binary node cannot express. Encoding it as the sole activator produced an unsupported `ALK OFF → MYC OFF → HSP90 OFF → fusion destabilisation` cascade; encoding it with a self-maintaining term (`HSP90AA1 = HSP90AA1 \| MYC`) introduced an artificial latch and a self-edge with no topological support | Both the destabilisation cascade and the latch |
+| **RPS6KB1 ⊣ PIK3CA** (S6K1 attenuates PI3K signalling by phosphorylating IRS1) | **Contradicted as stimulation; supported as damping**: `evidence/reports/025c0396-…/RPS6KB1__PIK3CA.md`, reviewed Boolean role "amplifying/permissive (a damping negative modifier)" | The mechanism runs through IRS1, which is **not a node**, and the reviewed context is insulin/nutrient signalling; whether ALK/ERBB-driven PI3K runs through IRS proteins is not established. As a hard negation it let ERK activity alone switch PI3K off, which the evidence does not support | A hard OFF where only attenuation is supported |
+
+| **AKT1 ⊣ RAF1** (AKT phosphorylates RAF1 at the inhibitory Ser259) | **Supported as existing; graded in strength**: `AKT1__RAF1.r2.md`, context-dependent, medium | A dose titration showed only high-dose IGF-I activated AKT fast and strongly enough to suppress RAF via Ser259, while low-dose stayed fully mitogenic — an explicit activation threshold. EGF-stimulated epithelial and NSCLC cells show sustained **concurrent** ERK and AKT | As a hard negation it made EGF stimulation switch ERK permanently OFF, breaking the A4 bypass |
+| **AKT1 ⊣ BRAF** | **Weakly supported**: `AKT1__BRAF.md`, context-dependent, low | SGK inhibits B-Raf more strongly than AKT; AKT prefers FKHR; the effect is multi-site and progressive; the B-Raf-unique site is mainly a PKA site in vivo. AKT is at best a partial, shared modulator | Same ERK-suppression artefact |
+| **MYC → BCL2L11** (c-Myc occupies the BIM promoter; direct and constitutive) | **Supported but sensitising, not sufficient**: `MYC__BCL2L11.md`, context-dependent, medium | BIM is constitutively available and restrained rather than induced (`candidates/survival_signalling__BCL2L11.md`, supported, high). Every MYC activator in this topology is itself suppressed by ALK TKI, so a necessary MYC conjunct would force BIM OFF **exactly** under TKI | Would have abolished TKI-induced, BIM-dependent apoptosis — the opposite of the documented mechanism |
+
+`HSP90AA1` is therefore an **input node**: ON under normal conditions, switched OFF to
+simulate HSP90 inhibition. It has no incoming edges and no self-edge.
+
+`BCL2L11` has **no activator** and is a de-repression node:
+`BCL2L11 = !(AKT1 | BCL2 | MAPK1 | MAPK3 | MCL1)`, the same form already used for BAD.
+Direct restraints are ERK1/2 phosphorylation of BIM-EL at Ser69 driving proteasomal
+degradation, and sequestration by MCL1/BCL2; the AKT contribution is indirect, via
+FOXO3, which is **not** a node in this model.
+
+## Accepted structural features (researcher, 2026-11-13)
+
+- **`PLCG1` is a terminal node with no outgoing edges and this is accepted as-is.** Its
+  effectors (PKC, RASGRP, IP3/Ca2+) are not modelled and no readout currently reads it,
+  so the PLCγ layer is represented as a receptor-proximal marker rather than a
+  signalling route. Recorded in response to scientific review finding L1; it is not a
+  defect to be fixed before approval.
+
+## New assumption introduced 2026-11-13 (decision 26)
+
+| ID | Assumption | Evidence | Status | Consequence if false |
+|---|---|---|---|---|
+| A12 | The BIM de-repression mechanism of targeted-kinase-inhibitor killing, established in **EGFR-mutant** NSCLC, transfers to **ALK-rearranged** NSCLC | TKI kills EGFR-mutant NSCLC through BIM accumulation, BIM knockdown blocks it (PMID 17973572); dominant route is post-translational stabilisation after loss of ERK Ser69 phosphorylation (PMID 25915848, 25432173, 25299770). **No ALK-rearranged primary study was retrieved** | proposed | The modelled apoptotic response to ALK TKI would rest on the wrong effector, and the TKI arm of VC1-r2 would be satisfied for the wrong mechanistic reason |

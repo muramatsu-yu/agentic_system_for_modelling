@@ -1,0 +1,17 @@
+Pairwise exclusivity over the readouts' direct regulators:
+
+  Proliferation + Apoptosis: NOT exclusive. Counterexample: STAT3=1, BCL2L11=1
+  Proliferation + EMT_migration: NOT exclusive. Counterexample: STAT3=1, NEK7=1
+  Apoptosis + EMT_migration: NOT exclusive. Counterexample: BCL2L11=1, NEK7=1
+
+  all three simultaneously: possible — STAT3=1, BCL2L11=1, NEK7=1
+
+
+=== Variant B: Proliferation gated on not being committed to apoptosis ===
+
+  Proliferation + Apoptosis: EXCLUSIVE (proved by exhaustive enumeration)
+  Proliferation + EMT_migration: not exclusive — STAT3=1, NEK7=1
+  Apoptosis + EMT_migration: not exclusive — BCL2L11=1, NEK7=1
+  Proliferation alone reachable: yes
+  Apoptosis alone reachable: yes
+  EMT_migration alone reachable: yes

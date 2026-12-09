@@ -1,4 +1,9 @@
-{
+{"enabledPlugins": {
+  "neko@marcorusc": false,
+  "maboss@marcorusc": false,
+  "physicell@marcorusc": false,
+  "biomass@marcorusc": false
+},
   "permissions": {
     "allow": []
   },

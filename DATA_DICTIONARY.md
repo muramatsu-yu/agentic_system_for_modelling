@@ -8,8 +8,11 @@ Identifiers are HGNC gene symbols except where marked non-gene. Gene nodes denot
 activity of the gene product in this cell context, not mRNA or protein abundance.
 Created 2026-11-12 in response to scientific review finding F1.
 
-**Three node meanings are UNRESOLVED and require researcher decisions** before rules or
-readouts are written over them: `MT_stabilization`, `NEK9` and `HSP90AA1`.
+Node meanings resolved by the researcher on 2026-11-13 (scientific review finding F1):
+`NEK9` and `NEK7` denote the **active kinase state**; `HSP90AA1` is an **input** denoting
+chaperone availability. `MT_stabilization` is defined below; its rule depends on a
+mechanism review of whether microtubule association is required for NEK activation or
+only for localisation.
 
 | Name | Type | Biological meaning | Unit | Source | Version | Notes |
 |---|---|---|---|---|---|---|
@@ -30,7 +33,7 @@ readouts are written over them: `MT_stabilization`, `NEK9` and `HSP90AA1`.
 | `ERBB3` | gene | Activity of ERBB3 in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 3, out-degree 4 |
 | `GRB2` | gene | Activity of GRB2 in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 4, out-degree 2 |
 | `HRAS` | gene | Activity of HRAS in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 3 |
-| `HSP90AA1` | gene | **UNRESOLVED (scientific review F1).** Modelled as chaperone availability for clients. All functional evidence comes from pan-HSP90 inhibitors, so assigning it to the HSP90AA1 gene is a modelling convention, not a literature finding. Researcher decision required | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 5 |
+| `HSP90AA1` | gene (input) | **Chaperone availability for client proteins.** ON under normal conditions, switched OFF to simulate HSP90 inhibition (researcher, 2026-11-13). No incoming edges and no self-edge. Caveat retained: all functional evidence comes from pan-HSP90 inhibitors, so attributing it to the HSP90AA1 gene is a modelling convention, not a literature finding. `MYC -> HSP90AA1` is supported but omitted as a graded mechanism (see ASSUMPTIONS) | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 5 |
 | `JAK2` | gene | Activity of JAK2 in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 3, out-degree 5 |
 | `KIF11` | gene | Eg5 kinesin. Terminal leaf (d23); see scientific review F5 on the bypassed Eg5 step | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | terminal leaf; in-degree 1, out-degree 0 |
 | `KRAS` | gene | Activity of KRAS in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 3 |
@@ -41,8 +44,8 @@ readouts are written over them: `MT_stabilization`, `NEK9` and `HSP90AA1`.
 | `MTOR` | gene | Activity of MTOR in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 2 |
 | `MT_stabilization` | non-gene state | **UNRESOLVED (scientific review F1).** Either acetylated-tubulin/nocodazole-resistant microtubule stabilisation, or a proxy for elongated mesenchymal morphology. Only the latter is firmly NEK7-dependent in full-text-verified work. Researcher decision required | dimensionless Boolean (0/1) | manual (decision 20) | NeKo state 1 | terminal leaf; in-degree 1, out-degree 0 |
 | `MYC` | gene | Activity of MYC in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 6, out-degree 4 |
-| `NEK7` | gene | NEK7 kinase activity downstream of NEK9 | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 2 |
-| `NEK9` | gene | **UNRESOLVED (scientific review F1).** Either NEK9 recruited to interphase microtubules (evidence confidence high) or NEK9 catalytically active (medium). Researcher decision required | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 2, out-degree 1 |
+| `NEK7` | gene | **Active NEK7 kinase state** (researcher, 2026-11-13), downstream of active NEK9. Supported by constitutively active (Y97A) and kinase-dead (D179N) experiments | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 2 |
+| `NEK9` | gene | **Active NEK9 kinase state** (researcher, 2026-11-13), not mere presence or recruitment. Caveat: in the EML4-ALK literature the measured readout is usually recruitment/complex assembly; catalytic activation is inferred, so this reading is stronger than the direct evidence for it | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 2, out-degree 1 |
 | `NRAS` | gene | Activity of NRAS in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 1, out-degree 3 |
 | `NRG1` | gene (ligand input) | Heregulin/NRG1 stimulation | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | input (no regulators); in-degree 0, out-degree 2 |
 | `PIK3CA` | gene | Activity of PIK3CA in the modelled cell context | dimensionless Boolean (0/1) | OmniPath via NeKo | NeKo state 1 | in-degree 7, out-degree 1 |

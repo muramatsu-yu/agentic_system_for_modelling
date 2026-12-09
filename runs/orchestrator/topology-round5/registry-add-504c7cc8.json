@@ -1,0 +1,9 @@
+{
+  "Specialist": "network-curator",
+  "Session ID": "504c7cc8-21d3-471f-898e-28a6c96b4394",
+  "Stage": "topology",
+  "Status": "active",
+  "Derived from": "81cb64aa-9188-4aa3-b5ce-8257ac6c2209",
+  "Handoff": "pending",
+  "Artifacts": "ROUND-5 CANDIDATE topology, not accepted and not reviewed. NeKo network 39bf5327-2e4c-4088-908a-b7a3a62674ec state 5; 38 nodes / 112 edges (80 stimulation / 32 inhibition, 0 bimodal, 0 undefined, 1 weak component). Byte-identical re-import of 81cb64aa state 1 (server-recorded relationship byte-identical, source and derived_from sha256 both dc221133910444cd03046fc51478d64089fe766b2f0f2fae3e6ce5f4c46148c0, parent_manifest 81cb64aa Network.sif.lineage.json), then five remove_interaction calls under decision 26, one history state each: MYC->HSP90AA1, RPS6KB1->PIK3CA, AKT1->RAF1, AKT1->BRAF, MYC->BCL2L11. Exported SIF sha256 87784041b15e1c886e377366c7509eaa4ef74d8bc77ccc6ef0124a874f6233cb, verified RESULT MATCH against runs/orchestrator/rule-design/target-edges-v6.json (orchestrator-run, exit 0). Repository copies with hashes runs/orchestrator/topology-round5/state5/. A standalone BNET was exported FOR VERIFICATION ONLY (sha256 914819af72af59438bc8639c03193b19baafd98c9ff82735c0f89ec9f331bde1); it is not a handoff and grants no approval. BLOCKING: the BNET exporter OR-combines same-sign activators, so 5 nodes (NEK9, AKT1, EGFR, ERBB2, RAF1) emit disjunctions where the intended rules are conjunctions; as exported the BNET fails VC1 and falsifies H3. No handoff exported."
+}

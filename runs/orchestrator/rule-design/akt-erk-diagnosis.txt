@@ -1,0 +1,10 @@
+v4 as proposed:
+  untreated                                            AKT1=osc  RAF1=osc  BRAF=osc  MAP2K1=osc  MAPK1=osc  MYC=ON   CCND1=ON   CASP3=off
+  untreated + EGF                                      AKT1=ON   RAF1=off  BRAF=off  MAP2K1=off  MAPK1=off  MYC=ON   CCND1=ON   CASP3=off
+
+Cause test — AKT1 inhibiting RAF1/BRAF are hard negations:
+  drop AKT1-|RAF1 and AKT1-|BRAF, untreated            AKT1=osc  RAF1=osc  BRAF=osc  MAP2K1=osc  MAPK1=osc  MYC=ON   CCND1=ON   CASP3=off
+  drop AKT1-|RAF1 and AKT1-|BRAF, + EGF                AKT1=ON   RAF1=osc  BRAF=osc  MAP2K1=osc  MAPK1=osc  MYC=ON   CCND1=ON   CASP3=off
+
+For contrast, v3 (with RPS6KB1-|PIK3CA still present):
+  v3 untreated + EGF                                   AKT1=osc  RAF1=osc  BRAF=osc  MAP2K1=osc  MAPK1=osc  MYC=ON   CCND1=ON   CASP3=off
